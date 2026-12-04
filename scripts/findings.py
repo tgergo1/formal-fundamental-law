@@ -28,6 +28,9 @@ FIGURE = {
     "Citizenship and rights": ["rights"],
     "Deadlines": ["deadlines"],
     "Consistency": [],
+    "Collisions between provisions": ["collisions"],
+    "Overlaps and cheaper routes": ["issues"],
+    "Self-reference and self-defeating rules": ["issues"],
 }
 
 

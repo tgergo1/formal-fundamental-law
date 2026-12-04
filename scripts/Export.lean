@@ -122,10 +122,37 @@ def specialOrder : Json := toJson <| [Regime.normal, .war, .emergency, .danger].
     ("decreesOverrideWithoutVote", toJson (decreeOverridesStatute r false)),
     ("decreesOverrideWithVote", toJson (decreeOverridesStatute r true))]
 
+open Collisions Deontic in
+def collisionsJ : Json :=
+  let rule (r : Rule) : Json :=
+    let s := spec r
+    Json.mkObj [("name", nm r), ("src", s.src), ("who", nm s.who), ("mode", nm s.mode),
+      ("acts", toJson (s.acts.map nm)),
+      ("cond", toJson (s.cond.map fun l => Json.mkObj [("fact", nm l.fact), ("holds", toJson l.holds)]))]
+  Json.mkObj [("rules", toJson (Rule.all.map rule)),
+    ("pairsChecked", toJson (pairs Rule.all).length),
+    ("found", toJson (found.map fun f => Json.mkObj [("first", nm f.first), ("second", nm f.second),
+      ("kind", nm f.kind), ("settled", nm f.settled)]))]
+
+def overlapsJ : Json := Json.mkObj [
+  ("functions", toJson (Overlaps.Function.all.map fun f => Json.mkObj [("name", nm f),
+    ("line", nm (Overlaps.line f)),
+    ("holders", toJson ((Overlaps.holders f).map fun g =>
+      Json.mkObj [("organ", nm g.organ), ("src", g.src)]))])),
+  ("leaks", toJson (Overlaps.leaks.map fun l => Json.mkObj [("clause", l.clause), ("says", l.says),
+    ("other", l.other), ("adds", l.adds), ("fix", nm l.fix)])),
+  ("twoThirdsUnderOrdinaryActs", toJson ((Offices.twoThirdsOffices.filter fun o =>
+    decide (Overlaps.detailedRules o = some .ordinary)).map nm)),
+  ("raisableThresholds", toJson ((Decision.all.filter Overlaps.thresholdCanBeRaised).map nm)),
+  ("latestFirstSitting", toJson ([0, 90, 365, 1000].map fun k =>
+    Json.mkObj [("stateLasts", toJson k), ("day", toJson (Paradoxes.latestFirstSitting (some (1, k))))])),
+  ("latestFirstSittingNormal", toJson (Paradoxes.latestFirstSitting none))]
+
 def main : IO Unit :=
   IO.println <| (Json.mkObj [
     ("seats", toJson (199 : Nat)), ("decisions", decisions), ("offices", offices),
     ("duties", duties), ("hierarchy", hierarchy), ("coverage", coverage), ("census", census),
     ("rights", rights), ("powers", powers), ("referendum", referendum),
     ("legislation", legislation), ("succession", succession),
-    ("specialOrder", specialOrder)]).pretty 100
+    ("specialOrder", specialOrder),
+    ("collisions", collisionsJ), ("overlaps", overlapsJ)]).pretty 100

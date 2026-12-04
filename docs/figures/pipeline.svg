@@ -30,12 +30,12 @@
 <text x="770.0" y="175.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">agree, in both directions</text>
 <rect x="28.0" y="280.0" width="216.0" height="108.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
 <text x="40.0" y="302.5" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">The model</text>
-<text x="40.0" y="321.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">19 files of definitions, each citing</text>
+<text x="40.0" y="321.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">23 files of definitions, each citing</text>
 <text x="40.0" y="337.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">its article</text>
 <path d="M247.0,334.0 L266.0,334.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
 <rect x="270.0" y="280.0" width="216.0" height="108.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
 <rect x="270.0" y="286.0" width="4.0" height="96.0" fill="#257de0" rx="2"/>
-<text x="286.0" y="302.5" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">203 theorems</text>
+<text x="286.0" y="302.5" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">248 theorems</text>
 <text x="286.0" y="321.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">checked by the Lean kernel on</text>
 <text x="286.0" y="337.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">every build</text>
 <path d="M489.0,334.0 L508.0,334.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>

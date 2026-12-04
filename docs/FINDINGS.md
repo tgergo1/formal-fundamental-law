@@ -164,4 +164,50 @@ Figures: [deadlines](figures/deadlines.svg)
 
 | # | Finding | Theorem | File |
 |---|---|---|---|
-| 57 | The rules are jointly satisfiable: one scenario covering a full parliamentary term passes all of them. | [`scenario_lawful`](../FundamentalLaw/Consistency.lean#L74) | Consistency.lean |
+| 57 | The rules are jointly satisfiable: one scenario covering a full parliamentary term passes all of them. | [`scenario_lawful`](../FundamentalLaw/Consistency.lean#L77) | Consistency.lean |
+
+## Collisions between provisions
+
+Figures: [collisions](figures/collisions.svg)
+
+| # | Finding | Theorem | File |
+|---|---|---|---|
+| 58 | A pair check over 50 rules read from the text (who must, must not or may do what, and when) covers 1,225 pairs and finds 40 collisions. The text itself settles 23, a narrower rule settles 13, and 4 are left open. | [`census`](../FundamentalLaw/Collisions.lean#L409)<br>[`all_collisions`](../FundamentalLaw/Collisions.lean#L362)<br>[`rules_count`](../FundamentalLaw/Collisions.lean#L126) | Collisions.lean |
+| 59 | Every reported collision is real in this sense: a situation exists in which both rules apply at once. The verdict on a pair does not depend on the order of the two rules. | [`every_collision_has_a_situation`](../FundamentalLaw/Collisions.lean#L433)<br>[`order_does_not_matter`](../FundamentalLaw/Collisions.lean#L441) | Collisions.lean |
+| 60 | Of the 40 collisions, 20 are contradictions (a duty against a ban, or two duties that exclude each other), 18 set a power against a ban, and 2 set a duty against discretion. | [`kinds_census`](../FundamentalLaw/Collisions.lean#L449) | Collisions.lean |
+| 61 | Open: a caretaker Government may make decrees only on the authorisation of an Act (22(1)), while in a state of war or emergency, and after asking for one, the Government may make decrees without Parliament's authorisation (53(1)a, 54(1)). Neither provision mentions the other. | [`open_collisions`](../FundamentalLaw/Collisions.lean#L424) | Collisions.lean |
+| 62 | Open: Parliament must carry out a binding referendum (8(1)) and must bring domestic law into line with treaties (Q(2)), and may not pass an Act that conflicts with the Fundamental Law (T(3)). The text says what gives way only for European Union law (E(2)). | [`open_collisions`](../FundamentalLaw/Collisions.lean#L424) | Collisions.lean |
+| 63 | Thirteen collisions are settled only by the maxim that the narrower rule prevails, which the text never states. Examples: the President "sends" a law to the Court (6(4)) but "may" do so in the list of powers (9(3)i); rights are regulated by Act (I(3)) but soldiers' status and digital data handling by decree (45(7), XXVI(2)). | [`all_collisions`](../FundamentalLaw/Collisions.lean#L362)<br>[`census`](../FundamentalLaw/Collisions.lean#L409) | Collisions.lean |
+| 64 | The Speaker must sign a law within five days and must wait for the Court, which has thirty. If the Court takes more than five days, no lawful day meets the Speaker's deadline, and no provision sets a new one. | [`speaker_deadline_cannot_be_kept`](../FundamentalLaw/Collisions.lean#L469)<br>[`court_may_take_longer`](../FundamentalLaw/Collisions.lean#L475) | Collisions.lean |
+
+## Overlaps and cheaper routes
+
+Figures: [issues](figures/issues.svg)
+
+| # | Finding | Theorem | File |
+|---|---|---|---|
+| 65 | Art. 29 and Art. 42 give the same three functions, in the same words, to the prosecution service and to the National Asset Recovery and Protection Office. The line between them is left to an ordinary Act, and the two heads reach office by different routes. | [`prosecution_is_duplicated`](../FundamentalLaw/Overlaps.lean#L86)<br>[`two_prosecutors_two_routes`](../FundamentalLaw/Overlaps.lean#L95) | Overlaps.lean |
+| 66 | Six functions are each held by more than one organ, and only one of the six dividing lines is drawn in the Fundamental Law itself. Four organs are entitled to direct the Defence Forces. | [`shared_functions`](../FundamentalLaw/Overlaps.lean#L103)<br>[`four_directors_of_the_defence_forces`](../FundamentalLaw/Overlaps.lean#L111) | Overlaps.lean |
+| 67 | Seven closed lists or "only" clauses meet a provision that adds to them without referring back. Three need a reading to reconcile, three are special rules, and one is a gap: the rules on who leads the Government do not list the eight-year limit. | [`leaks_census`](../FundamentalLaw/Overlaps.lean#L152) | Overlaps.lean |
+| 68 | The Commissioner for Fundamental Rights, the deputies and the President of the State Audit Office are elected by two-thirds of all MPs, but their detailed rules are left to an ordinary Act: 133 votes to elect, as few as 51 to regulate. | [`two_thirds_offices_under_ordinary_acts`](../FundamentalLaw/Overlaps.lean#L183)<br>[`electing_and_regulating_need_different_majorities`](../FundamentalLaw/Overlaps.lean#L189) | Overlaps.lean |
+| 69 | The debt brake's method of calculation is set by an ordinary Act, passed by the same majority the brake binds. For any debt and GDP some method complies, so the brake holds only as far as the Court limits the choice of method. | [`some_method_always_complies`](../FundamentalLaw/Overlaps.lean#L207)<br>[`yardstick_set_by_the_majority_it_binds`](../FundamentalLaw/Overlaps.lean#L211) | Overlaps.lean |
+| 70 | If the Prime Minister ties confidence to a two-thirds bill, 67 of 199 MPs defeat the bill and the Government with it, although a motion of no confidence needs 100. | [`third_topples_government_on_tied_vote`](../FundamentalLaw/Overlaps.lean#L224) | Overlaps.lean |
+| 71 | In a House with an even number of seats, exactly half of the MPs is enough to survive a confidence vote and not enough to be elected Prime Minister. With an odd number, as today, the two tests agree. | [`half_survives_but_does_not_elect`](../FundamentalLaw/Overlaps.lean#L238)<br>[`no_difference_in_an_odd_house`](../FundamentalLaw/Overlaps.lean#L244) | Overlaps.lean |
+| 72 | The standing orders, adopted by two-thirds of the MPs present (as few as 67), can require a qualified majority for nine kinds of decision that have none in the text, ordinary Acts included. | [`standing_orders_can_entrench`](../FundamentalLaw/Overlaps.lean#L262) | Overlaps.lean |
+
+## Self-reference and self-defeating rules
+
+Figures: [issues](figures/issues.svg)
+
+| # | Finding | Theorem | File |
+|---|---|---|---|
+| 73 | The Avowal declares the 1949 Constitution invalid; closing point 2 adopts the Fundamental Law on its basis, point 26 repeals it, and points 19, 20 and 25 keep applying parts of it. No reading makes the Avowal and point 2 literally true together. | [`no_literal_reading`](../FundamentalLaw/Paradoxes.lean#L53)<br>[`three_provisions_against_the_avowal`](../FundamentalLaw/Paradoxes.lean#L59) | Paradoxes.lean |
+| 74 | If the limit of three elections or twelve years is a "condition of election" (4(3)e), a third mandate ends when it is won, a second one can end in mid-term, and 67 MPs can declare it. | [`third_mandate_ends_when_won`](../FundamentalLaw/Paradoxes.lean#L86)<br>[`twelve_years_end_a_mandate_mid_term`](../FundamentalLaw/Paradoxes.lean#L93)<br>[`sixty_seven_votes_unseat`](../FundamentalLaw/Paradoxes.lean#L98) | Paradoxes.lean |
+| 75 | Each reading of the term limits leaves a provision with nothing to do: if they are conditions of election, 20(2)h repeats 20(2)g; if they are not, closing point 39 protects mandates that were never at risk. On the first reading a second presidential term also ends when it is won. | [`no_reading_without_surplus`](../FundamentalLaw/Paradoxes.lean#L146)<br>[`closing39_presupposes_the_condition_reading`](../FundamentalLaw/Paradoxes.lean#L107)<br>[`second_presidential_term_ends_when_won`](../FundamentalLaw/Paradoxes.lean#L123)<br>[`eight_years_one_event_two_grounds`](../FundamentalLaw/Paradoxes.lean#L140) | Paradoxes.lean |
+| 76 | The eight-year limit caps the Prime Minister's mandate, not the time in office: after resigning, a caretaker stays until a successor is elected, and the text sets no time limit for that. | [`caretaker_outlasts_the_limit`](../FundamentalLaw/Paradoxes.lean#L174) | Paradoxes.lean |
+| 77 | Living in public spaces is forbidden (XXII(3)), while the State only "strives" to provide housing and shelter. The State can meet its duty while a person has no lawful place to be; the ban can be obeyed exactly when a home or a shelter place exists. | [`ban_without_guaranteed_alternative`](../FundamentalLaw/Paradoxes.lean#L205)<br>[`obeyable_iff_alternative`](../FundamentalLaw/Paradoxes.lean#L210) | Paradoxes.lean |
+| 78 | MPs cannot be instructed (4(1)), so every duty the text places on Parliament can fail by lawful votes. Where the duty needs two-thirds, a willing majority of 132 cannot discharge it. | [`every_duty_can_fail_lawfully`](../FundamentalLaw/Paradoxes.lean#L226)<br>[`majority_cannot_discharge_a_two_thirds_duty`](../FundamentalLaw/Paradoxes.lean#L232) | Paradoxes.lean |
+| 79 | Art. C(2) forbids aiming at the exclusive possession of power. An amendment handing the amending power to one actor is reachable under Art. S, and the Court, confined to procedure by 24(5), finds no violation. | [`c2_has_no_forum`](../FundamentalLaw/Paradoxes.lean#L251) | Paradoxes.lean |
+| 80 | Art. 55(2) lets the President convene a dissolved Parliament in wartime, although such a Parliament keeps its mandate (3(1)). Either the sentence adds nothing, or whether Parliament meets is the President's choice. | [`dissolved_parliament_dilemma`](../FundamentalLaw/Paradoxes.lean#L283) | Paradoxes.lean |
+| 81 | A Parliament that has lost an election can declare a state of war with two-thirds of all MPs before the new one sits. The first sitting then waits until 30 days after the state ends, and the text sets no limit on how long it lasts. | [`outgoing_parliament_can_stay`](../FundamentalLaw/Paradoxes.lean#L305)<br>[`first_sitting_has_no_upper_bound`](../FundamentalLaw/Paradoxes.lean#L310)<br>[`normally_thirty_days`](../FundamentalLaw/Paradoxes.lean#L315) | Paradoxes.lean |
+| 82 | In a state of war or emergency a decree may suspend any Act, so the only limit left on a decree is the Fundamental Law itself. | [`war_decree_bound_only_by_the_fundamental_law`](../FundamentalLaw/Paradoxes.lean#L337)<br>[`normally_every_act_binds`](../FundamentalLaw/Paradoxes.lean#L341) | Paradoxes.lean |

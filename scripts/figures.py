@@ -1436,6 +1436,10 @@ MODULE = [
     ("Citizenship", "suspension of citizenship"),
     ("Rights", "suspension and stated priorities"),
     ("Duties", "deadlines and their consequences"),
+    ("Deontic", "a generic collision checker for rules"),
+    ("Collisions", "50 rules from the text, every pair checked"),
+    ("Overlaps", "shared functions, closed lists, cheaper routes"),
+    ("Paradoxes", "self-reference and duties that cannot be met"),
     ("Consistency", "one lawful scenario through all the rules"),
 ]
 
@@ -1503,11 +1507,205 @@ def fig_pipeline():
     f.close(y2 + h + 4)
     save(f, "pipeline")
 
+# ---------------------------------------------------------------------------
+# Collisions between provisions
+# ---------------------------------------------------------------------------
+NOTES = json.load(open(os.path.join(ROOT, "docs", "data", "collision_notes.json"), encoding="utf-8"))
+KIND = {"contradiction": "duty against ban", "powerVsBan": "power against ban",
+        "dutyVsDiscretion": "duty against discretion"}
+
+
+def short_src(src):
+    src = re.sub(r",? \d(st|nd|rd)(–\d(st|nd|rd))? sentence", "", src)
+    return src.replace("closing point", "closing")
+
+
+def fig_collisions():
+    C = D["collisions"]
+    rule = {r["name"]: r for r in C["rules"]}
+    found = C["found"]
+    by = {k: [f for f in found if f["settled"] == k] for k in ("open_", "bySpecialty", "byTheText")}
+    assert sum(len(v) for v in by.values()) == len(found)
+    assert "all_collisions" in THEOREMS and "open_collisions" in THEOREMS and "census" in THEOREMS
+    f = Fig(1000, 0, f"{len(found)} collisions between provisions, and what settles them",
+            f"{len(rule)} rules read from the text, every pair checked in Lean. Two rules collide when "
+            "they address the same actor and act, can apply in the same situation, and pull apart.",
+            "Lean: all_collisions, census, open_collisions, every_collision_has_a_situation, "
+            "order_does_not_matter (FundamentalLaw/Collisions.lean). The choice and encoding of the "
+            "rules is a reading of the text.")
+    # tiles
+    tiles = [
+        (f'{C["pairsChecked"]:,}', "pairs of rules checked", None),
+        (str(len(found)), "pairs collide", None),
+        (str(len(by["byTheText"])), "settled by the text", "ok"),
+        (str(len(by["bySpecialty"])), "settled only by reading the narrower rule as an exception", "warn"),
+        (str(len(by["open_"])), "left open", "gap"),
+    ]
+    x, y, w = 28, 112, 181
+    for big, label, st in tiles:
+        f.rect(x, y, w, 84, PLANE, rx=8)
+        f.text(x + 14, y + 38, big, 30, INK, 650)
+        tx = x + 14
+        if st == "ok":
+            f.mark_ok(x + 21, y + 56, 6.5); tx = x + 34
+        elif st == "gap":
+            f.mark_gap(x + 21, y + 56, 6.5); tx = x + 34
+        elif st == "warn":
+            f.circle(x + 21, y + 56, 6.5, WARN); tx = x + 34
+        f.wrap(tx, y + 60, label, w - (tx - x) - 10, 11.5, INK, 600, 1.3)
+        x += w + 9.75
+    y += 84 + 34
+
+    def section(title, sub, y):
+        f.text(28, y, title, 14.5, INK, 650)
+        f.wrap(28, y + 18, sub, 944, 12, INK2)
+        return y + 18 + f.wrap_height(sub, 944, 12) + 4
+
+    def rows(items, y, mark):
+        for it in items:
+            a, b = rule[it["first"]], rule[it["second"]]
+            note = NOTES["notes"][it["first"] + "|" + it["second"]]
+            la, lb = NOTES["rules"][a["name"]], NOTES["rules"][b["name"]]
+            ha = f.wrap_height(la, 300, 12, 600, 1.3)
+            hb = f.wrap_height(lb, 300, 12, 600, 1.3)
+            hn = f.wrap_height(note, 478, 12, 400, 1.38) + 16
+            h = max(ha + hb + 12, hn) + 14
+            f.line(28, y, 972, y, GRID)
+            cy = y + 22
+            if mark == "gap":
+                f.mark_gap(38, cy - 4, 6.5)
+            else:
+                f.circle(38, cy - 4, 6.5, WARN)
+            f.text(56, cy, short_src(a["src"]), 11.5, INK2, 600)
+            f.wrap(160, cy, la, 300, 12, INK, 600, 1.3)
+            cy2 = cy + ha + 6
+            f.text(56, cy2, short_src(b["src"]), 11.5, INK2, 600)
+            f.wrap(160, cy2, lb, 300, 12, INK, 600, 1.3)
+            kind = "two duties that exclude each other" if a["mode"] == b["mode"] == "must" else KIND[it["kind"]]
+            f.text(494, y + 22, kind.upper(), 10, INK2, 650, spacing="0.5")
+            f.wrap(494, y + 39, note, 478, 12, INK, 400, 1.38)
+            y += h
+        f.line(28, y, 972, y, GRID)
+        return y
+
+    y = section("Left open by the text",
+                "Neither rule refers to the other and neither is the narrower one.", y)
+    y = rows(by["open_"], y + 6, "gap") + 34
+    y = section("Settled only by specialty",
+                "No cross-reference, but one rule covers a narrower situation. The Fundamental Law never "
+                "states that the narrower rule prevails; that is the reader's maxim.", y)
+    y = rows(by["bySpecialty"], y + 6, "warn") + 34
+    y = section("Settled by the text",
+                "One provision refers to the other, or states the rule for the overlap in so many words.", y)
+    y += 8
+    col_w = 236
+    for i, it in enumerate(by["byTheText"]):
+        cx = 28 + (i % 4) * col_w
+        cyy = y + 14 + (i // 4) * 24
+        f.mark_ok(cx + 7, cyy - 4, 5.5)
+        f.text(cx + 20, cyy, short_src(rule[it["first"]]["src"]) + "  and  " +
+               short_src(rule[it["second"]]["src"]), 12, INK)
+    y += 14 + ((len(by["byTheText"]) + 3) // 4) * 24
+    f.close(y)
+    save(f, "collisions")
+
+
+def fig_issues():
+    O = D["overlaps"]
+    pros = [fn for fn in O["functions"] if fn["line"] == "ordinaryAct"]
+    assert len(pros) == 3 and all([h["organ"] for h in fn["holders"]] == ["prosecution", "assetOffice"]
+                                  for fn in pros)
+    assert O["twoThirdsUnderOrdinaryActs"] == ["ombudsman", "ombudsmanDeputy", "auditOfficePresident"]
+    n_raise = len(O["raisableThresholds"])
+    n_card = len(D["census"]["cardinalMentions"])
+    stay = {r["stateLasts"]: r["day"] for r in O["latestFirstSitting"]}
+    assert O["latestFirstSittingNormal"] == 30 and stay[365] == 395
+    cards = [
+        ("Invalid, and the legal basis", "Avowal · closing 2, 26, 19, 20, 25",
+         "The Avowal declares the 1949 Constitution invalid. Closing point 2 adopts the Fundamental Law "
+         "on its basis, point 26 repeals it, and three more points keep applying parts of it. No "
+         "reading makes the Avowal and point 2 literally true together.", "no_literal_reading"),
+        ("A third mandate ends when it is won", "XXIII(2) · 4(3)e · closing 39",
+         "A mandate ends when \"the conditions of election\" cease. If the three-election limit is such "
+         "a condition, winning a third election ends the mandate, and 67 MPs can declare it. Closing "
+         "point 39 shields only the mandates held on 1 October 2026.", "third_mandate_ends_when_won"),
+        ("An outgoing Parliament can stay", "3(1) · 49(2) · 53(4) · 55(1)",
+         "A state of war or emergency declared after an election, before the new Parliament sits, "
+         f"postpones the first sitting until 30 days after it ends: day {stay[365]} if it lasts a "
+         "year, against day 30 normally. The outgoing Parliament can declare it with 133 votes and is "
+         "the body that ends it.", "outgoing_parliament_can_stay"),
+        ("A caretaker outlasts the eight-year limit", "16(3) · 20(2)h · 22(2)",
+         "The limit counts time with a mandate. A Prime Minister who resigns stays on as caretaker "
+         "until a successor is elected, and the text sets no time limit for that.",
+         "caretaker_outlasts_the_limit"),
+        ("Two public prosecutors", "29 · 42",
+         "The prosecution service and the Asset Recovery and Protection Office are each \"the public "
+         "prosecutor\", with the same rights over investigations and in court. Where one ends and the "
+         "other begins is left to an ordinary Act.", "prosecution_is_duplicated"),
+        ("A third can bring the Government down", "21(2) · 21(4)",
+         "If the Prime Minister ties confidence to a two-thirds bill, 67 of 199 defeat the bill and "
+         "the Government with it. A motion of no confidence needs 100.",
+         "third_topples_government_on_tied_vote"),
+        ("The debt brake's yardstick", "36(4)–(5) · 37(6)",
+         "How debt and GDP are counted is set by an ordinary Act, passed by the same majority the "
+         "brake is meant to bind. For any level of debt, some method of counting complies.",
+         "some_method_always_complies"),
+        ("In war, only the Fundamental Law binds a decree", "52(1) · 52(5) · 53(1)",
+         "A decree may suspend \"some Acts\". None is exempt, including the Act that defines the "
+         "Government's extraordinary measures.", "war_decree_bound_only_by_the_fundamental_law"),
+        ("A ban with no guaranteed way to obey it", "XXII(1)–(3)",
+         "Living in public spaces is forbidden. The State must only \"strive\" to offer housing and "
+         "shelter, so it can meet its duty while a person has no lawful place to be.",
+         "ban_without_guaranteed_alternative"),
+        ("A prohibition with no forum", "C(2) · S(2) · 24(5)",
+         "Nobody may aim at the exclusive possession of power. An amendment that hands it to one actor "
+         "is reachable under Art. S, and the Court may check procedure only.", "c2_has_no_forum"),
+        ("Elected by two-thirds, regulated by a majority", "30(5) · 43(4)",
+         "The Commissioner for Fundamental Rights and the President of the State Audit Office need "
+         "133 votes to elect. Their detailed rules are left to an ordinary Act: 51 votes.",
+         "two_thirds_offices_under_ordinary_acts"),
+        ("Duties of Parliament that no MP owes", "4(1) · 8(1) · 36(1)",
+         "MPs cannot be instructed, so every duty of Parliament can fail lawfully. Where it needs "
+         f"two-thirds, a willing majority cannot discharge it, and {n_card} paragraphs reserve matters "
+         "to cardinal Acts.", "every_duty_can_fail_lawfully"),
+        ("Standing orders can raise the bar", "5(6)–(7)",
+         f"Two-thirds of those present, as few as 67, can require a qualified majority for any of {n_raise} "
+         "kinds of decision that have none, ordinary Acts included.", "standing_orders_can_entrench"),
+        ("A dissolved Parliament in wartime", "3(1) · 55(2)",
+         "A dissolved Parliament keeps its mandate, yet the President \"may\" convene it in wartime. "
+         "Either that sentence adds nothing, or whether Parliament meets is the President's choice.",
+         "dissolved_parliament_dilemma"),
+    ]
+    for c in cards:
+        assert c[3] in THEOREMS, c[3]
+    f = Fig(1000, 0, "Fourteen issues the pair check cannot see",
+            "Self-reference, rules that defeat themselves, one function given to two organs, and results "
+            "that a lower threshold can reach. Each card names the articles and the theorem.",
+            "Lean: FundamentalLaw/Paradoxes.lean, FundamentalLaw/Overlaps.lean. Each statement holds for "
+            "the text as modelled; several depend on a reading, which the theorem states.")
+    cw, gap = 466, 12
+    y = 116
+    for i in range(0, len(cards), 2):
+        pair = cards[i:i + 2]
+        hs = [f.wrap_height(c[0], cw - 32, 13.5, 600, 1.3) + f.wrap_height(c[2], cw - 32, 12, 400, 1.4)
+              for c in pair]
+        h = max(hs) + 74
+        for j, (title, arts, body, thm) in enumerate(pair):
+            x = 28 + j * (cw + gap)
+            f.rect(x, y, cw, h, SURFACE, rx=8, stroke=AXIS, sw=1.2)
+            f.text(x + 16, y + 22, arts, 11, INK2, 650)
+            ty = f.wrap(x + 16, y + 44, title, cw - 32, 13.5, INK, 600, 1.3)
+            ty = f.wrap(x + 16, ty + 4, body, cw - 32, 12, INK, 400, 1.4)
+            f.text(x + 16, y + h - 14, thm, 11, INK2)
+        y += h + gap
+    f.close(y - gap + 4)
+    save(f, "issues")
+
 
 FIGS = [fig_overview, fig_pipeline, fig_thresholds, fig_blocs, fig_offices, fig_powermap,
         fig_legislation, fig_president, fig_formation, fig_amendment, fig_special_order,
         fig_hierarchy, fig_coverage, fig_deadlines, fig_referendum, fig_rights, fig_crossrefs,
-        fig_proofmap]
+        fig_collisions, fig_issues, fig_proofmap]
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

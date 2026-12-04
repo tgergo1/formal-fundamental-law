@@ -17,6 +17,9 @@ import FundamentalLaw.Rights
 import FundamentalLaw.Duties
 import FundamentalLaw.PowerMap
 import FundamentalLaw.Coverage
+import FundamentalLaw.Collisions
+import FundamentalLaw.Overlaps
+import FundamentalLaw.Paradoxes
 
 /-!
 # Consistency and a worked scenario
@@ -141,3 +144,17 @@ end FL.Consistency
 #print axioms FL.PowerMap.within_reach_of_a_majority
 #print axioms FL.PowerMap.dividing_line
 #print axioms FL.Coverage.coverage
+#print axioms FL.Collisions.all_collisions
+#print axioms FL.Collisions.census
+#print axioms FL.Collisions.open_collisions
+#print axioms FL.Collisions.every_collision_has_a_situation
+#print axioms FL.Overlaps.prosecution_is_duplicated
+#print axioms FL.Overlaps.some_method_always_complies
+#print axioms FL.Overlaps.third_topples_government_on_tied_vote
+#print axioms FL.Overlaps.standing_orders_can_entrench
+#print axioms FL.Paradoxes.no_literal_reading
+#print axioms FL.Paradoxes.third_mandate_ends_when_won
+#print axioms FL.Paradoxes.caretaker_outlasts_the_limit
+#print axioms FL.Paradoxes.c2_has_no_forum
+#print axioms FL.Paradoxes.outgoing_parliament_can_stay
+#print axioms FL.Paradoxes.every_duty_can_fail_lawfully

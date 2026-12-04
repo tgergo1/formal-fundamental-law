@@ -20,4 +20,8 @@ import FundamentalLaw.Rights
 import FundamentalLaw.Duties
 import FundamentalLaw.PowerMap
 import FundamentalLaw.Coverage
+import FundamentalLaw.Deontic
+import FundamentalLaw.Collisions
+import FundamentalLaw.Overlaps
+import FundamentalLaw.Paradoxes
 import FundamentalLaw.Consistency

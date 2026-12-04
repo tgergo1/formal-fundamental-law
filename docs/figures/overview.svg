@@ -23,7 +23,7 @@
 <text x="518.4" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">each matched to the</text>
 <text x="518.4" y="161.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">model</text>
 <rect x="663.2" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
-<text x="677.2" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">203</text>
+<text x="677.2" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">248</text>
 <text x="677.2" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">theorems</text>
 <text x="677.2" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">checked by the Lean</text>
 <text x="677.2" y="161.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">kernel</text>
