@@ -1,0 +1,334 @@
+# Hungary's Fundamental Law, formalised in Lean 4
+
+A machine-checked model of *Magyarország Alaptörvénye*: who can decide what, with how many
+votes, within what deadline, and what happens when the text gives no answer.
+
+The rules of the constitution are written as Lean definitions, each citing its article. Claims
+about them are stated as theorems, and the Lean kernel checks every proof. The model follows the
+consolidated text in force from 1 October 2026 (Nemzeti Jogszabálytár, `2011-4301-02-00`).
+
+![The model at a glance: 147 articles, 763 provisions, 141 cross-references, 28 threshold phrases, 203 theorems, no sorry and no added axioms](docs/figures/overview.svg)
+
+**Contents**
+
+- [How it works](#how-it-works)
+- [Build and regenerate](#build-and-regenerate)
+- [What the model shows](#what-the-model-shows)
+  - [Votes and thresholds](#votes-and-thresholds)
+  - [Who fills which office](#who-fills-which-office)
+  - [Amending the Fundamental Law](#amending-the-fundamental-law)
+  - [Making a law](#making-a-law)
+  - [The President](#the-president)
+  - [Forming a Government](#forming-a-government)
+  - [The special legal order](#the-special-legal-order)
+  - [The hierarchy of legal rules](#the-hierarchy-of-legal-rules)
+  - [The referendum](#the-referendum)
+  - [Rights](#rights)
+  - [Deadlines](#deadlines)
+  - [Parliament, the Court, the budget, citizenship](#parliament-the-court-the-budget-citizenship)
+  - [The text itself](#the-text-itself)
+- [Repository layout](#repository-layout)
+- [Modelling choices](#modelling-choices)
+- [Limits](#limits)
+
+All 57 findings, each linked to the theorem that proves it, are in
+[docs/FINDINGS.md](docs/FINDINGS.md).
+
+## How it works
+
+![Pipeline: the official text is parsed into a Lean index, Lean proves the index and the model agree, and the figures are drawn from tables exported by evaluating the same definitions](docs/figures/pipeline.svg)
+
+Three things keep the model honest.
+
+1. **The text is indexed mechanically.** `scripts/extract.py` parses the official text into
+   `FundamentalLaw/Generated/Census.lean`: every article, paragraph and point, every internal
+   cross-reference, every voting-threshold phrase.
+2. **Lean checks the model against that index.** `TextAudit.lean` proves that every threshold
+   phrase in the text has a matching decision in the model, and that every qualified majority in
+   the model has a matching phrase in the text. A missing or invented two-thirds rule breaks the
+   build.
+3. **Rules are definitions, not axioms.** Nothing is assumed. `Consistency.lean` prints the axioms
+   behind the main results: only Lean's standard `propext`, `Quot.sound` and `Classical.choice`,
+   or none.
+
+The figures on this page are generated too. `scripts/Export.lean` evaluates the Lean definitions
+and writes `docs/data/model.json`; `scripts/figures.py` draws from that file and stops with an
+error if a table no longer matches what a figure says.
+
+## Build and regenerate
+
+```sh
+# Lean 4.25.0 (see lean-toolchain); no Mathlib, no other dependencies
+lake build
+```
+
+To regenerate everything derived from the text and the model:
+
+```sh
+python3 scripts/extract.py                                    # text  -> Generated/Census.lean
+lake build                                                    # check all proofs
+lake env lean --run scripts/Export.lean > docs/data/model.json   # model -> tables
+python3 scripts/figures.py                                    # tables -> docs/figures/*.svg
+python3 scripts/findings.py                                   # docs/FINDINGS.md
+```
+
+The Python scripts use only the standard library.
+
+## What the model shows
+
+Theorem names are given in `code`. Numbers are for a Parliament of 199 seats, the current size;
+the general theorems hold for any size.
+
+### Votes and thresholds
+
+The text uses four kinds of majority. Two of them depend on how many MPs are in the chamber, so
+"two-thirds" can mean 67 votes or 133.
+
+![Fewest yes votes for each of the four majority types, and the 36 modelled decisions under each](docs/figures/thresholds.svg)
+
+- A cardinal law can pass with **67 of 199** votes, fewer than it takes to elect a Prime
+  Minister. `cardinal_min_199`, `cardinal_without_absolute_majority`
+- All 28 voting-threshold phrases in the text match the model one to one.
+  `every_phrase_is_modelled`, `every_qualified_decision_is_in_text`
+
+![What a bloc of 40, 50, 51, 67, 100 or 133 MPs can do on its own](docs/figures/blocs.svg)
+
+- A blocking third must **attend and vote no**. Staying away blocks nothing, and only a bloc of
+  half the seats can deny a quorum. `blocks_twoThirdsAll_iff`, `quorum_denial`
+- If the other 99 stay away, 100 MPs carry everything except the decisions that need two-thirds
+  of all MPs. `tier_100_boycott`
+- **A year-long boycott defeats itself.** The majority alone can find that absent MPs lost their
+  mandates (Art. 4(3)f, 4(4)). On one reading it then holds two-thirds of the sitting members.
+  `boycott_trap_199`
+
+### Who fills which office
+
+The two-thirds rules protect fewer offices than they seem to, because the President is elected by
+plurality in the second round.
+
+![Diagram: 100 votes elect the Speaker, the Prime Minister and the President, and through them reach judges, ministers, the central bank governor and regulators; 133 votes are needed for eight other offices](docs/figures/powermap.svg)
+
+- A bare majority can staff the presidency, the Government, every new judgeship, the National
+  Bank and the regulators. `within_reach_of_a_majority`, `plurality_elects_president`
+- Eight offices need two-thirds of all MPs and have **no stand-in named in the text**, so 67 MPs
+  voting no can leave them empty. `blockable_offices_have_no_stand_in`,
+  `third_blocks_two_thirds_office`
+- For five offices Parliament can vote only on the President's nominee. `president_gatekeeps`
+
+![Table of 19 offices: who chooses, who nominates, term, re-election, and who steps in when the office is empty](docs/figures/offices.svg)
+
+- Every fixed term granted by two-thirds outlasts the Parliament that granted it.
+  `every_fixed_term_outlasts_parliament`
+- The text is silent on re-election for five of the two-thirds offices, including the Prosecutor
+  General. `silent_on_reelection`
+
+### Amending the Fundamental Law
+
+![Flow of an amendment: proposal, a vote of 133, signatures, a procedural-only review, and two consequences: the override pattern and self-amendment](docs/figures/amendment.svg)
+
+- Only Parliament amends. The electorate can neither propose nor vote on an amendment.
+  `only_parliament_adopts`
+- Two-thirds can enact **any content**, and a procedurally valid amendment enters into force
+  whatever anyone else does. `two_thirds_can_enact_anything`, `valid_amendment_unstoppable`
+- The Court's ruling on an amendment depends only on the procedural record.
+  `court_blind_to_content`
+- A statute the Court struck down, or the result of a binding referendum, can be re-enacted as an
+  amendment. `override`, `two_thirds_can_override_a_referendum`
+- The amendment rule can amend itself: two lawful steps lead to a rule under which one MP amends
+  everything. `path_to_single_actor`
+
+### Making a law
+
+![Four lawful paths for a law on the President's desk, taking 10, 40, 20 and 50 days](docs/figures/legislation.svg)
+
+- The President has exactly four lawful courses of action and at most two interventions.
+  `lawful_sequences`, `president_at_most_two_interventions`
+- The Speaker's, the President's and the Court's deadlines add up to at most **50 days**.
+  `president_and_court_delay_at_most_50_days`
+- A referral on substance that the Court rejects uses up the political veto.
+  `referral_forecloses_veto`
+
+### The President
+
+![Election of the President in two rounds, and a table of who holds the President's powers in four situations](docs/figures/president.svg)
+
+- One valid vote can win the second round, and a tie restarts the process with no limit.
+  `round2_single_vote`, `round2_tie_fails`
+- If the Speaker cannot act, nobody holds the President's powers. Read literally, nobody holds
+  them during removal proceedings either, and those have no time limit.
+  `gap_speaker_unavailable`, `gap_during_removal`, `suspension_has_no_time_limit`
+- A simple majority can move the President's powers to the Speaker by finding a "temporary
+  impediment". Removal needs 133 votes and the Court. `impediment_cheaper_than_removal`
+- The Government cannot block the President's checks: 15 of the 27 powers in Art. 9 need no
+  countersignature. `checks_need_no_countersignature`, `countersignature_census`
+
+### Forming a Government
+
+![Timeline: three rejected nominees on days 0, 15 and 30 give the President the right to dissolve Parliament on day 41](docs/figures/formation.svg)
+
+- Parliament can only elect the President's nominee. `prime_minister_is_a_nominee`
+- A President can force a new election after any election. `president_can_force_dissolution`
+- The President has no discretionary power to dissolve. `dissolution_only_on_triggers`
+- The eight-year limit on Prime Ministers has no interim rule and no nomination deadline, and it
+  can fall in mid-term. `eight_year_limit_gap`, `limit_can_fall_mid_term`
+
+### The special legal order
+
+![Timelines for a state of war, a state of emergency and a state of danger, showing when Parliament votes](docs/figures/special-order.svg)
+
+- One vote of 133 MPs declaring a state of war suspends general elections for any length of
+  time. Parliament's term then has no upper bound. `war_suspends_elections_indefinitely`,
+  `term_unbounded`
+- A state of danger needs **one** authorisation, which 67 MPs can give, for any length.
+  `danger_one_authorisation`
+- Nothing stops the Government from declaring a new state of danger the day after one lapses.
+  `danger_redeclaration`
+- By asking for a state of war or emergency, the Government gets statute-overriding decrees for up
+  to 60 days without a vote. `initiation_gives_sixty_days`
+- Under Art. 56 four officeholders can declare a state of war without Parliament, and three if
+  the presidency is vacant. `president_can_declare_war`, `three_people_when_presidency_vacant`
+
+### The hierarchy of legal rules
+
+![Hasse diagram of eight kinds of legal rule, with two unranked pairs](docs/figures/hierarchy.svg)
+
+- Six separate articles rank the legal rules, and together they form a consistent strict order.
+  `hierarchy_is_strict_order`
+- Two pairs are left unranked. `unranked_pairs`
+- A cardinal law has no higher rank than an ordinary statute. `cardinal_has_no_higher_rank`
+
+### The referendum
+
+![Every split of the electorate into yes, no and abstain, coloured by whether the referendum result is binding](docs/figures/referendum.svg)
+
+- A binding result needs more than a quarter of all electors on the winning side.
+  `binding_needs_quarter`
+- Opponents do better by staying home than by voting no. `no_show_paradox`,
+  `boycott_always_works`
+- Only 200,000 electors can force a referendum. `only_electors_can_force`
+
+### Rights
+
+Rights clauses are kept as uninterpreted predicates: the model does not say what "dignity" or
+"proportionate" means, and the theorems hold for every reading.
+
+![The rights that cannot be suspended, and the priorities the text states between rights](docs/figures/rights.svg)
+
+- Under every interpretation, dignity, the torture ban and the core of criminal process keep
+  their protection even in a state of war. `dignity_never_suspended`
+- The priorities the text states never run in a circle. `priorities_acyclic`
+- Read literally, the child's right to protection outranks human dignity, yet it can be suspended
+  while the torture ban cannot. `child_protection_outranks_dignity`,
+  `top_ranked_right_is_suspendable`
+- The text alone does not decide rights cases. `interpretation_decides`
+
+### Deadlines
+
+![Twenty deadlines, with who owes the act, the time allowed, and what the text says if it is missed](docs/figures/deadlines.svg)
+
+- 13 of 20 deadlines have no consequence in the text. `deadlines_without_consequence`
+- If the President does not sign a law, the remedies are removal or a finding of "temporary
+  impediment". `pocket_veto_cures`
+- Only the President can convene a new Parliament's first sitting. `constituent_sitting_has_no_fallback`
+
+### Parliament, the Court, the budget, citizenship
+
+- There is always a Parliament, including after dissolution. `always_a_parliament`
+- Nobody can be elected an MP more than three times. The limit counts elections, not years, and
+  the transitional rule leaves open whether earlier elections count. `at_most_three_mandates`,
+  `three_short_parliaments`, `transitional_counting_matters`
+- Individuals reach the Constitutional Court only through their own case. `no_actio_popularis`
+- Court members aged 70 or more on 1 October 2026 all leave on the same day. `simultaneous_exit`
+- Read literally, Art. 36(5) adds nothing to Art. 36(4). `cumulative_reading_ignores_36_5`,
+  `readings_differ`
+- If no feasible budget lowers the debt ratio, Parliament cannot lawfully pass one, and the
+  President gains a dissolution trigger. `debt_trap_gives_dissolution`
+- Only dual citizens can have their citizenship suspended. Art. G(3) is consistent with itself
+  only if "deprived" means permanent loss. `sole_citizens_cannot_be_suspended`,
+  `G3_consistent_only_if_deprivation_is_permanent`
+- A local council can be dissolved by simple majority against the Court's opinion.
+  `council_dissolved_against_court_opinion`
+
+### The text itself
+
+![Arc diagram of the 141 internal cross-references between the 147 articles](docs/figures/crossrefs.svg)
+
+- Every cross-reference resolves. `all_refs_resolve`
+- Closing point 23 refers to three special legal orders that the body of the text no longer
+  contains. `closing_23_names_abolished_regimes`
+- Closing point 3 says the transitional rules are points 8 to 26; they now run to point 39.
+  `closing_points_beyond_declared_range`
+- Closing point 34 is the only place that mentions "a new Constitution".
+  `new_constitution_mentioned_once`
+
+![Grid of all 147 articles, coloured by whether they are modelled, kept abstract, or covered by structural checks only](docs/figures/coverage.svg)
+
+## Repository layout
+
+```
+FundamentalLaw/            the model and its theorems (Lean 4)
+  Generated/Census.lean    index of the text, generated by scripts/extract.py
+FundamentalLaw.lean        root file; imports every module
+source/                    plain text of the Fundamental Law as indexed
+scripts/extract.py         text -> Census.lean
+scripts/Export.lean        model -> docs/data/model.json
+scripts/figures.py         model.json -> docs/figures/*.svg   (figlib.py: drawing helpers)
+scripts/findings.py        docs/data/findings.json -> docs/FINDINGS.md
+docs/FINDINGS.md           all findings with links to their theorems
+docs/figures/              the figures on this page
+docs/data/                 exported tables and the list of findings
+```
+
+![Number of theorems in each Lean file](docs/figures/proofmap.svg)
+
+| File | Articles | Content |
+|---|---|---|
+| `Generated/Census.lean` | all | Generated index of the text |
+| `TextAudit.lean` | all | Structure, cross-references, thresholds against the model |
+| `Coverage.lean` | all | Which articles are modelled |
+| `Basic.lean` | 5(5)–(6), T(4), S(2), … | Votes, quorum, four majority types, 36 decision types |
+| `Thresholds.lean` | 5, T, S | Hierarchy of majorities, winning and blocking coalitions |
+| `Parliament.lean` | 2–5, XXIII(2) | Continuity, calendar, MP term limit, losing a mandate by absence |
+| `Legislation.lean` | 6 | Bill procedure, the President's interventions, maximum delay |
+| `Amendment.lean` | S, 8(3)a, 24(5)–(6) | Amendment procedure, procedural-only review, self-amendment |
+| `Referendum.lean` | 8 | Initiative, excluded subjects, validity and result |
+| `President.lean` | 10–14, closing 34 | Election, removal, succession, transitional term |
+| `Powers.lean` | 9 | The President's powers and the countersignature |
+| `Government.lean` | 3(3), 16, 20–22 | PM election, eight-year limit, no-confidence, formation, dissolution |
+| `Offices.lean` | 5, 10–11, 16, 23–26, 29–30, 41–44 | 19 offices: selection, proposer, term, renewal, age, stand-in |
+| `PowerMap.lean` | | What a bare majority can staff, and what needs two-thirds |
+| `Court.lean` | 24, closing 35–36 | Petitioners, review types, composition, override pattern |
+| `Budget.lean` | 36–37, 44 | Debt rule, budget deadline, interim spending |
+| `SpecialOrder.lean` | 48–56 | State of war, emergency and danger; decrees; elections |
+| `Hierarchy.lean` | T, 15, 18, 23, 32, 41 | Hierarchy of legal rules |
+| `LocalGov.lean` | 32, 35 | Substitute decrees, dissolution of councils |
+| `Citizenship.lean` | G, XIV, XXIII | Suspension of citizenship and its effects |
+| `Rights.lean` | I–XXXI, 52 | Rights as uninterpreted predicates; suspension; stated priorities |
+| `Duties.lean` | | Twenty deadlines and what the text says if they are missed |
+| `Consistency.lean` | | A full lawful scenario checked against all the rules; axiom audit |
+
+## Modelling choices
+
+- **Parameters, not guesses.** The number of MPs is a parameter (a cardinal law sets it; examples
+  use 199). Factual conditions such as "danger of war" or "temporarily impeded" are plain
+  booleans. The content of an amendment is an arbitrary type.
+- **Two readings where the text allows two.** Ambiguous passages are modelled as an explicit
+  `Reading` type, and a theorem shows where the readings differ.
+- **Rights stay abstract.** Theorems about rights quantify over every interpretation.
+- **Every definition cites its article**, in the numbering of the official text.
+
+## Limits
+
+- The model encodes what the Fundamental Law itself says. Cardinal laws and the standing orders
+  add detail: how vacancies are refilled, who stands in for an officeholder, the Court's quorum.
+  Several findings about gaps would change once those are added.
+- A finding is a property of the text as modelled. It is not a claim about how the institutions
+  behave or how the Constitutional Court would read the text, and it is not legal advice.
+- Time is coarse: days and months, no calendar.
+- The parser reads this one text. Its output for the cross-references and thresholds was checked
+  by hand against the source.
+
+## Source
+
+The text in `source/` is the consolidated Fundamental Law as published by the Nemzeti
+Jogszabálytár (njt.hu), identifier `2011-4301-02-00`, in force from 1 October 2026.

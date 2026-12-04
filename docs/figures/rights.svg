@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 648" width="1000" height="648" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Rights: two scales that do not line up">
+<title>Rights: two scales that do not line up</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="647" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">Rights: two scales that do not line up</text>
+<text x="28" y="66" font-size="14" fill="#666666">The text states a few priorities between rights (arrows: the upper right prevails) and, separately, lists the rights no special legal order</text>
+<text x="28" y="85" font-size="14" fill="#666666">may suspend (dark frame). Rights stay uninterpreted in the model.</text>
+<rect x="330.0" y="124.0" width="340.0" height="62.0" fill="#fff4d6" rx="8" stroke="#e0b64a" stroke-width="1.2"/>
+<text x="500.0" y="148.0" font-size="13" fill="#191919" font-weight="650" text-anchor="middle">The child&#x27;s right to protection and care</text>
+<text x="500.0" y="166.0" font-size="11.2" fill="#191919" font-weight="400" text-anchor="middle">Art. XVI(1): precedes every other right except life</text>
+<text x="500.0" y="180.0" font-size="11.2" fill="#b97f00" font-weight="650" text-anchor="middle">but can itself be suspended</text>
+<rect x="20.0" y="226.0" width="644.0" height="100.0" fill="none" rx="10" stroke="#191919" stroke-width="1.8"/>
+<text x="32.0" y="246.0" font-size="10.5" fill="#191919" font-weight="700" text-anchor="start" letter-spacing="0.5">CANNOT BE SUSPENDED, EVEN IN A STATE OF WAR (ART. 52(2))</text>
+<rect x="30.0" y="260.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="105.0" y="281.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Life</text>
+<text x="105.0" y="298.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. II</text>
+<rect x="188.0" y="260.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="263.0" y="281.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Human dignity</text>
+<text x="263.0" y="298.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. II</text>
+<rect x="346.0" y="260.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="421.0" y="281.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Ban on torture</text>
+<text x="421.0" y="298.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. III</text>
+<rect x="504.0" y="260.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="579.0" y="281.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Core of criminal process</text>
+<text x="579.0" y="298.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. XXVIII(2)-(6)</text>
+<rect x="680.0" y="260.0" width="140.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="750.0" y="281.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Private life and home</text>
+<text x="750.0" y="298.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. VI(1)</text>
+<rect x="828.0" y="260.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="903.0" y="281.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Dignity of communities</text>
+<text x="903.0" y="298.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. IX(5)</text>
+<rect x="560.0" y="420.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="635.0" y="441.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Expression</text>
+<text x="635.0" y="458.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. IX(1)</text>
+<rect x="718.0" y="420.0" width="110.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="773.0" y="441.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Assembly</text>
+<text x="773.0" y="458.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. VIII(1)</text>
+<rect x="30.0" y="420.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="105.0" y="441.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Local identity</text>
+<text x="105.0" y="458.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. XXVII(1)</text>
+<rect x="30.0" y="524.0" width="150.0" height="50.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="105.0" y="545.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="middle">Choice of residence</text>
+<text x="105.0" y="562.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">Art. XXVII(1)</text>
+<path d="M903.0,312.0 C903.0,364.0 635.0,364.0 635.0,416.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M263.0,312.0 C263.0,364.0 635.0,364.0 635.0,416.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M105.0,472.0 C105.0,496.0 105.0,496.0 105.0,520.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M750.0,312.0 C750.0,364.0 773.0,364.0 773.0,416.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M750.0,312.0 C750.0,364.0 635.0,364.0 635.0,416.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M500.0,186 V210 M196,210 H978 M196,210 v10 M978,210 v10" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="590.0" y="204.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">prevails over all of these, and over every right below</text>
+<text x="30.0" y="204.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">Life: unranked</text>
+<text x="230.0" y="436.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">No priority stated, and suspendable:</text>
+<rect x="230.0" y="446.0" width="85.1" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="272.5" y="460.1" font-size="11.5" fill="#191919" font-weight="500" text-anchor="middle">Fair hearing</text>
+<rect x="321.1" y="446.0" width="109.3" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="375.7" y="460.1" font-size="11.5" fill="#191919" font-weight="500" text-anchor="middle">Non-refoulement</text>
+<rect x="436.4" y="446.0" width="55.5" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="464.1" y="460.1" font-size="11.5" fill="#191919" font-weight="500" text-anchor="middle">Liberty</text>
+<rect x="230.0" y="472.0" width="64.2" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="262.1" y="486.1" font-size="11.5" fill="#191919" font-weight="500" text-anchor="middle">Property</text>
+<rect x="300.2" y="472.0" width="63.4" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="331.9" y="486.1" font-size="11.5" fill="#191919" font-weight="500" text-anchor="middle">The vote</text>
+<rect x="369.7" y="472.0" width="97.0" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="418.2" y="486.1" font-size="11.5" fill="#191919" font-weight="500" text-anchor="middle">all other rights</text>
+<rect x="230.0" y="524.0" width="742.0" height="50.0" fill="#fff4d6" rx="8"/>
+<text x="244.0" y="544.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">Read literally, the child&#x27;s right outranks human dignity, yet it can be suspended in a special legal order while the ban on</text>
+<text x="244.0" y="560.3" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">torture, which it outranks, cannot. The stated priorities never form a circle.</text>
+<line x1="28" y1="595" x2="972" y2="595" stroke="#e7e7e7"/>
+<text x="28" y="617" font-size="11.5" fill="#666666">Lean: non_suspendable_rights, dignity_never_suspended, priorities_acyclic, child_protection_is_top, child_protection_outranks_dignity,</text>
+<text x="28" y="632" font-size="11.5" fill="#666666">top_ranked_right_is_suspendable, life_and_child_protection_unranked, interpretation_decides</text>
+</svg>

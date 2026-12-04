@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 763" width="1000" height="763" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="The special legal order: how often Parliament must vote">
+<title>The special legal order: how often Parliament must vote</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="762" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">The special legal order: how often Parliament must vote</text>
+<text x="28" y="66" font-size="14" fill="#666666">Each row is a lawful course of events over 120 days. A dot is a vote of Parliament; a square is the Government acting alone.</text>
+<line x1="300.0" y1="124.0" x2="300.0" y2="532.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="300.0" y="118.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="middle">day 0</text>
+<line x1="456.0" y1="124.0" x2="456.0" y2="532.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="456.0" y="118.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="middle">day 30</text>
+<line x1="612.0" y1="124.0" x2="612.0" y2="532.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="612.0" y="118.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="middle">day 60</text>
+<line x1="768.0" y1="124.0" x2="768.0" y2="532.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="768.0" y="118.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="middle">day 90</text>
+<line x1="924.0" y1="124.0" x2="924.0" y2="532.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="924.0" y="118.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="middle">day 120</text>
+<text x="28.0" y="146.0" font-size="13.5" fill="#191919" font-weight="650" text-anchor="start">State of war</text>
+<text x="28.0" y="162.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start" font-style="italic">hadiállapot, Art. 49</text>
+<text x="28.0" y="178.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">one vote of 133, then no end date</text>
+<rect x="300.0" y="144.0" width="655.2" height="12.0" fill="#d9d9d6" rx="6"/>
+<path d="M955.2,150.0 h14" fill="none" stroke="#d9d9d6" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M960.4,150.0 L981.2,150.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<circle cx="300.0" cy="150.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="476.8" y="164.0" width="200.3" height="20.0" fill="#4a4a4a" rx="10.0"/>
+<text x="577.0" y="178.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">no general election while it lasts</text>
+<text x="28.0" y="230.0" font-size="13.5" fill="#191919" font-weight="650" text-anchor="start">State of emergency</text>
+<text x="28.0" y="246.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start" font-style="italic">szükségállapot, Art. 50</text>
+<text x="28.0" y="262.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">133 votes again every 30 days</text>
+<rect x="302.0" y="228.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<circle cx="300.0" cy="234.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="458.0" y="228.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<circle cx="456.0" cy="234.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="614.0" y="228.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<circle cx="612.0" cy="234.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="770.0" y="228.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<circle cx="768.0" cy="234.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="924.0" cy="234.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<rect x="476.8" y="248.0" width="200.3" height="20.0" fill="#4a4a4a" rx="10.0"/>
+<text x="577.0" y="262.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">no general election while it lasts</text>
+<text x="28.0" y="314.0" font-size="13.5" fill="#191919" font-weight="650" text-anchor="start">State of danger</text>
+<text x="28.0" y="330.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start" font-style="italic">veszélyhelyzet, Art. 51</text>
+<text x="28.0" y="346.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">the Government alone for 30 days, then one</text>
+<text x="28.0" y="361.5" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">authorisation</text>
+<rect x="300.0" y="312.0" width="154.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<rect x="458.0" y="312.0" width="497.2" height="12.0" fill="#d9d9d6" rx="6"/>
+<path d="M960.4,318.0 L981.2,318.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="293.5" y="311.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<circle cx="456.0" cy="318.0" r="7.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="468.0" y="306.0" font-size="11.2" fill="#191919" font-weight="600" text-anchor="start">67 votes can be enough, for any length</text>
+<rect x="476.8" y="332.0" width="94.0" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="523.8" y="346.0" font-size="11" fill="#191919" font-weight="500" text-anchor="middle">elections go on</text>
+<text x="28.0" y="398.0" font-size="13.5" fill="#191919" font-weight="650" text-anchor="start">State of danger, declared again</text>
+<text x="28.0" y="414.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start" font-style="italic">Art. 51(1)-(2)</text>
+<text x="28.0" y="430.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">a new 30 days each time, with no vote at all</text>
+<rect x="302.0" y="396.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<rect x="293.5" y="395.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<rect x="458.0" y="396.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<rect x="449.5" y="395.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<rect x="614.0" y="396.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<rect x="605.5" y="395.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<rect x="770.0" y="396.0" width="152.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<rect x="761.5" y="395.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<rect x="917.5" y="395.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<rect x="476.8" y="416.0" width="94.0" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="523.8" y="430.0" font-size="11" fill="#191919" font-weight="500" text-anchor="middle">elections go on</text>
+<text x="28.0" y="482.0" font-size="13.5" fill="#191919" font-weight="650" text-anchor="start">Before any declaration</text>
+<text x="28.0" y="498.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start" font-style="italic">Art. 54</text>
+<text x="28.0" y="514.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">the Government has asked for a declaration</text>
+<rect x="300.0" y="480.0" width="312.0" height="12.0" fill="#d9d9d6" rx="6"/>
+<rect x="293.5" y="479.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<line x1="612.0" y1="474.0" x2="612.0" y2="498.0" stroke="#191919" stroke-width="2" stroke-linecap="butt"/>
+<text x="620.0" y="490.0" font-size="11.2" fill="#191919" font-weight="400" text-anchor="start">decrees lapse on day 60, or when Parliament decides</text>
+<rect x="312.0" y="500.0" width="258.3" height="20.0" fill="#4a4a4a" rx="10.0"/>
+<text x="441.2" y="514.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">decrees override statutes without any vote</text>
+<line x1="28.0" y1="534.0" x2="972.0" y2="534.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="40.0" cy="554.0" r="7.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="54.0" y="558.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">vote of two-thirds of all MPs (133)</text>
+<circle cx="290.0" cy="554.0" r="7.5" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="304.0" y="558.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">vote of two-thirds of MPs present (67 or more)</text>
+<rect x="599.5" y="547.5" width="13.0" height="13.0" fill="#191919" rx="2" stroke="#ffffff" stroke-width="2"/>
+<text x="620.0" y="558.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">the Government acts alone</text>
+<rect x="28.0" y="582.0" width="464.0" height="111.1" fill="#f6f6f4" rx="8"/>
+<text x="42.0" y="606.0" font-size="12.8" fill="#191919" font-weight="650" text-anchor="start">If Parliament cannot meet (Art. 56)</text>
+<text x="42.0" y="626.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">The President declares the state of war or emergency, once the Speaker,</text>
+<text x="42.0" y="642.3" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">the President of the Constitutional Court and the Prime Minister all find</text>
+<text x="42.0" y="658.6" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">Parliament impeded. Each of the three can stop it. If the presidency is</text>
+<text x="42.0" y="674.9" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">vacant the Speaker acts as President, so three people are enough.</text>
+<rect x="508.0" y="582.0" width="464.0" height="111.1" fill="#f6f6f4" rx="8"/>
+<text x="522.0" y="606.0" font-size="12.8" fill="#191919" font-weight="650" text-anchor="start">What no special legal order can touch (Art. 52)</text>
+<text x="522.0" y="626.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">The Fundamental Law itself cannot be suspended. Life, dignity, the ban on</text>
+<text x="522.0" y="642.3" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">torture and the core of criminal procedure keep their full protection. Every</text>
+<text x="522.0" y="658.6" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">other right can be suspended or restricted beyond the ordinary test.</text>
+<line x1="28" y1="710" x2="972" y2="710" stroke="#e7e7e7"/>
+<text x="28" y="732" font-size="11.5" fill="#666666">Lean: war_suspends_elections_indefinitely, term_unbounded, emergency_period_bounded, danger_one_authorisation, danger_redeclaration, danger_keeps_elections,</text>
+<text x="28" y="747" font-size="11.5" fill="#666666">initiation_gives_sixty_days, president_can_declare_war, each_of_three_can_stop_it, three_people_when_presidency_vacant</text>
+</svg>

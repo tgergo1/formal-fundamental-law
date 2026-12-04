@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 888" width="1000" height="888" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="The offices: who fills them, for how long, and who steps in">
+<title>The offices: who fills them, for how long, and who steps in</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="887" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">The offices: who fills them, for how long, and who steps in</text>
+<text x="28" y="66" font-size="14" fill="#666666">One row per office that the Fundamental Law itself fills. Grey text means the text is silent; a cardinal law may say more.</text>
+<text x="28.0" y="118.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Office</text>
+<text x="262.0" y="118.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Chosen by</text>
+<text x="488.0" y="118.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Nominee from</text>
+<text x="598.0" y="118.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Term</text>
+<text x="742.0" y="118.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Re-election</text>
+<text x="852.0" y="118.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">If the office is empty</text>
+<line x1="28.0" y1="128.0" x2="972.0" y2="128.0" stroke="#c2c2c2" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="168.0" font-size="14" fill="#191919" font-weight="650" text-anchor="start">Within reach of a bare majority of 100</text>
+<text x="318.6" y="168.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">directly, or through the President and the Prime Minister it elects</text>
+<line x1="631.3" y1="188.0" x2="631.3" y2="405.0" stroke="#b9d3f3" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="28.0" y="207.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">President of the Republic</text>
+<rect x="262.0" y="192.5" width="192.5" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="358.3" y="206.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: 2/3, then plurality</text>
+<text x="488.0" y="207.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">a fifth of MPs</text>
+<rect x="598.0" y="198.0" width="41.7" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="645.7" y="207.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">5 y</text>
+<text x="742.0" y="207.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">once</text>
+<circle cx="859.0" cy="202.5" r="6.5" fill="#0aac23"/>
+<path d="M856.1,202.5 L858.4,205.0 L862.1,200.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="872.0" y="207.0" font-size="12.2" fill="#191919" font-weight="400" text-anchor="start">Speaker (14(1))</text>
+<line x1="28.0" y1="216.0" x2="972.0" y2="216.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="234.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Prime Minister</text>
+<rect x="262.0" y="219.5" width="172.0" height="20.0" fill="#00b894" rx="10.0"/>
+<text x="348.0" y="233.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: over half of all</text>
+<text x="488.0" y="234.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">President</text>
+<text x="598.0" y="234.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">none</text>
+<text x="742.0" y="234.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">8 years in all</text>
+<circle cx="859.0" cy="229.5" r="6.5" fill="#0aac23"/>
+<path d="M856.1,229.5 L858.4,232.0 L862.1,227.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="872.0" y="234.0" font-size="12.2" fill="#191919" font-weight="400" text-anchor="start">caretaker (22)</text>
+<line x1="28.0" y1="243.0" x2="972.0" y2="243.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="261.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Ministers</text>
+<rect x="262.0" y="246.5" width="149.8" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="336.9" y="260.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">President, countersigned</text>
+<text x="488.0" y="261.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Prime Minister</text>
+<text x="598.0" y="261.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">none</text>
+<text x="742.0" y="261.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="256.5" r="6.5" fill="#0aac23"/>
+<path d="M856.1,256.5 L858.4,259.0 L862.1,254.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="872.0" y="261.0" font-size="12.2" fill="#191919" font-weight="400" text-anchor="start">caretaker (22)</text>
+<line x1="28.0" y1="270.0" x2="972.0" y2="270.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="288.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Speaker of Parliament</text>
+<rect x="262.0" y="273.5" width="178.5" height="20.0" fill="#f2a600" rx="10.0"/>
+<text x="351.2" y="287.5" font-size="11.2" fill="#0b0b0b" font-weight="600" text-anchor="middle">Parliament: simple majority</text>
+<text x="488.0" y="288.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="598.0" y="288.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">none</text>
+<text x="742.0" y="288.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="283.5" r="6.5" fill="#0aac23"/>
+<path d="M856.1,283.5 L858.4,286.0 L862.1,281.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="872.0" y="288.0" font-size="12.2" fill="#191919" font-weight="400" text-anchor="start">deputy (14(3))</text>
+<line x1="28.0" y1="297.0" x2="972.0" y2="297.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="315.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Judges</text>
+<rect x="262.0" y="300.5" width="100.0" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="312.0" y="314.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">President alone</text>
+<text x="488.0" y="315.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="598.0" y="315.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">none</text>
+<text x="742.0" y="315.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="852.0" y="315.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<line x1="28.0" y1="324.0" x2="972.0" y2="324.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="342.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Governor of the National Bank</text>
+<rect x="262.0" y="327.5" width="149.8" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="336.9" y="341.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">President, countersigned</text>
+<text x="488.0" y="342.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="333.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="342.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="342.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="852.0" y="342.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<line x1="28.0" y1="351.0" x2="972.0" y2="351.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="369.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Fiscal Council President</text>
+<rect x="262.0" y="354.5" width="100.0" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="312.0" y="368.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">President alone</text>
+<text x="488.0" y="369.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="360.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="369.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="369.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="852.0" y="369.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<line x1="28.0" y1="378.0" x2="972.0" y2="378.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="396.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Heads of regulators</text>
+<rect x="262.0" y="381.5" width="96.9" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="310.5" y="395.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">Prime Minister</text>
+<text x="488.0" y="396.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="598.0" y="396.0" font-size="11.8" fill="#666666" font-weight="400" text-anchor="start">none</text>
+<text x="742.0" y="396.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<text x="852.0" y="396.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<line x1="28.0" y1="405.0" x2="972.0" y2="405.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="436.0" font-size="14" fill="#191919" font-weight="650" text-anchor="start">Out of reach without two-thirds (133)</text>
+<text x="310.3" y="436.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">67 MPs voting no can leave each of these empty, and the text names no stand-in</text>
+<line x1="631.3" y1="456.0" x2="631.3" y2="673.0" stroke="#b9d3f3" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="28.0" y="475.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Constitutional Court members (15)</text>
+<rect x="262.0" y="460.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="474.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="475.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="466.0" width="75.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="679.0" y="475.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">9 y</text>
+<text x="742.0" y="475.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">no</text>
+<circle cx="859.0" cy="470.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="467.8" x2="861.7" y2="473.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="473.2" x2="861.7" y2="467.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="475.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="484.0" x2="972.0" y2="484.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="502.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">President of the Kúria</text>
+<rect x="262.0" y="487.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="501.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="502.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">President</text>
+<rect x="598.0" y="493.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="502.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="502.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">no</text>
+<circle cx="859.0" cy="497.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="494.8" x2="861.7" y2="500.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="500.2" x2="861.7" y2="494.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="502.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="511.0" x2="972.0" y2="511.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="529.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Head of court administration (OBH)</text>
+<rect x="262.0" y="514.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="528.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="529.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">President</text>
+<rect x="598.0" y="520.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="529.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="529.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">no</text>
+<circle cx="859.0" cy="524.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="521.8" x2="861.7" y2="527.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="527.2" x2="861.7" y2="521.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="529.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="538.0" x2="972.0" y2="538.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="556.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Prosecutor General</text>
+<rect x="262.0" y="541.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="555.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="556.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">President</text>
+<rect x="598.0" y="547.0" width="75.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="679.0" y="556.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">9 y</text>
+<text x="742.0" y="556.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="551.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="548.8" x2="861.7" y2="554.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="554.2" x2="861.7" y2="548.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="556.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="565.0" x2="972.0" y2="565.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="583.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Commissioner for Fund. Rights</text>
+<rect x="262.0" y="568.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="582.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="583.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">President</text>
+<rect x="598.0" y="574.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="583.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="583.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="578.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="575.8" x2="861.7" y2="581.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="581.2" x2="861.7" y2="575.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="583.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="592.0" x2="972.0" y2="592.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="610.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Deputy commissioners</text>
+<rect x="262.0" y="595.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="609.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="610.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="601.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="610.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="610.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="605.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="602.8" x2="861.7" y2="608.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="608.2" x2="861.7" y2="602.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="610.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="619.0" x2="972.0" y2="619.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="637.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">State Audit Office President</text>
+<rect x="262.0" y="622.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="636.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="637.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="628.0" width="100.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="704.0" y="637.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">12 y</text>
+<text x="742.0" y="637.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="632.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="629.8" x2="861.7" y2="635.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="635.2" x2="861.7" y2="629.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="637.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="646.0" x2="972.0" y2="646.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="664.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Asset Recovery Office head</text>
+<rect x="262.0" y="649.5" width="180.7" height="20.0" fill="#257de0" rx="10.0"/>
+<text x="352.4" y="663.5" font-size="11.2" fill="#ffffff" font-weight="600" text-anchor="middle">Parliament: two-thirds of all</text>
+<text x="488.0" y="664.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="655.0" width="50.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="654.0" y="664.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">6 y</text>
+<text x="742.0" y="664.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="659.5" r="6.5" fill="#dc3c3d"/>
+<line x1="856.3" y1="656.8" x2="861.7" y2="662.2" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="856.3" y1="662.2" x2="861.7" y2="656.8" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="872.0" y="664.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">nobody named</text>
+<line x1="28.0" y1="673.0" x2="972.0" y2="673.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="704.0" font-size="14" fill="#191919" font-weight="650" text-anchor="start">Filled by others</text>
+<line x1="631.3" y1="724.0" x2="631.3" y2="806.0" stroke="#b9d3f3" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="28.0" y="743.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">President of the Const. Court</text>
+<rect x="262.0" y="728.5" width="160.4" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="342.2" y="742.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">The Court&#x27;s own members</text>
+<text x="488.0" y="743.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="734.0" width="25.0" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="637.3" y="743.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">3 y</text>
+<text x="742.0" y="743.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">yes</text>
+<text x="852.0" y="743.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<line x1="28.0" y1="752.0" x2="972.0" y2="752.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="770.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Members of Parliament</text>
+<rect x="262.0" y="755.5" width="49.7" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="286.9" y="769.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">Voters</text>
+<text x="488.0" y="770.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="761.0" width="33.3" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="637.3" y="770.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">4 y</text>
+<text x="742.0" y="770.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">3 elections</text>
+<text x="852.0" y="770.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<line x1="28.0" y1="779.0" x2="972.0" y2="779.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="797.0" font-size="12.5" fill="#191919" font-weight="500" text-anchor="start">Mayors</text>
+<rect x="262.0" y="782.5" width="49.7" height="20.0" fill="#f1f1ef" rx="10.0"/>
+<text x="286.9" y="796.5" font-size="11.2" fill="#191919" font-weight="500" text-anchor="middle">Voters</text>
+<text x="488.0" y="797.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<rect x="598.0" y="788.0" width="41.7" height="9.0" fill="#8a8a8a" rx="2"/>
+<text x="645.7" y="797.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">5 y</text>
+<text x="742.0" y="797.0" font-size="12.2" fill="#666666" font-weight="400" text-anchor="start">not said</text>
+<circle cx="859.0" cy="792.5" r="6.5" fill="#0aac23"/>
+<path d="M856.1,792.5 L858.4,795.0 L862.1,790.2" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="872.0" y="797.0" font-size="12.2" fill="#191919" font-weight="400" text-anchor="start">incumbent (35(3))</text>
+<line x1="28.0" y1="806.0" x2="972.0" y2="806.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="631.3" y="823.0" font-size="11" fill="#666666" font-weight="400" text-anchor="middle">4 y: one Parliament</text>
+<line x1="28" y1="850" x2="972" y2="850" stroke="#e7e7e7"/>
+<text x="28" y="872" font-size="11.5" fill="#666666">Lean: Offices.rules, within_reach_of_a_majority, out_of_reach_of_a_majority, blockable_offices_have_no_stand_in, president_gatekeeps, silent_on_reelection</text>
+</svg>

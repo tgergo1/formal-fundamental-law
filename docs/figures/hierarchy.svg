@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 684" width="1000" height="684" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="The hierarchy of legal rules">
+<title>The hierarchy of legal rules</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="683" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">The hierarchy of legal rules</text>
+<text x="28" y="66" font-size="14" fill="#666666">An arrow from A to B means the text says A may not conflict with B. The picture is computed from six separate articles; Lean proves</text>
+<text x="28" y="85" font-size="14" fill="#666666">they never rank two kinds of rule in a circle.</text>
+<path d="M186.0,298.0 C186.0,280.0 320.0,280.0 320.0,262.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M320.0,556.0 C320.0,538.0 320.0,538.0 320.0,520.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M454.0,384.0 C454.0,366.0 186.0,366.0 186.0,348.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M454.0,384.0 C454.0,366.0 454.0,366.0 454.0,348.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M454.0,298.0 C454.0,280.0 320.0,280.0 320.0,262.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M186.0,384.0 C186.0,366.0 186.0,366.0 186.0,348.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M186.0,384.0 C186.0,366.0 454.0,366.0 454.0,348.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M320.0,470.0 C320.0,452.0 454.0,452.0 454.0,434.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M320.0,470.0 C320.0,452.0 186.0,452.0 186.0,434.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M320.0,212.0 C320.0,194.0 320.0,194.0 320.0,176.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="28.0" y="197.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Art. T(3)</text>
+<text x="28.0" y="283.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Art. 15(4), 41(5)</text>
+<text x="28.0" y="369.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Art. 18(3)</text>
+<text x="28.0" y="455.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Art. 23(4)</text>
+<text x="28.0" y="541.0" font-size="11.5" fill="#666666" font-weight="600" text-anchor="start">Art. 32(3)</text>
+<rect x="212.0" y="128.0" width="216.0" height="44.0" fill="#257de0" rx="8"/>
+<text x="320.0" y="154.5" font-size="12.8" fill="#ffffff" font-weight="600" text-anchor="middle">Fundamental Law</text>
+<rect x="212.0" y="214.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="320.0" y="240.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">Statute</text>
+<rect x="78.0" y="300.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="186.0" y="326.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">Government decree</text>
+<rect x="346.0" y="300.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="454.0" y="326.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">National Bank Governor&#x27;s decree</text>
+<rect x="78.0" y="386.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="186.0" y="412.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">Prime Minister&#x27;s decree</text>
+<rect x="346.0" y="386.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="454.0" y="412.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">Ministerial decree</text>
+<rect x="212.0" y="472.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="320.0" y="498.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">Regulator&#x27;s decree</text>
+<rect x="212.0" y="558.0" width="216.0" height="44.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="320.0" y="584.5" font-size="12.8" fill="#191919" font-weight="600" text-anchor="middle">Local government decree</text>
+<line x1="297.0" y1="322.0" x2="343.0" y2="322.0" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="4 3"/>
+<circle cx="320.0" cy="322.0" r="8" fill="#dc3c3d"/>
+<line x1="316.6" y1="318.6" x2="323.4" y2="325.4" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="316.6" y1="325.4" x2="323.4" y2="318.6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="297.0" y1="408.0" x2="343.0" y2="408.0" stroke="#dc3c3d" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="4 3"/>
+<circle cx="320.0" cy="408.0" r="8" fill="#dc3c3d"/>
+<line x1="316.6" y1="404.6" x2="323.4" y2="411.4" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="316.6" y1="411.4" x2="323.4" y2="404.6" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="612.0" y="124.0" width="360.0" height="88.9" fill="#e9f7ec" rx="8"/>
+<circle cx="632.0" cy="144.0" r="7.5" fill="#0aac23"/>
+<path d="M628.6,144.0 L631.2,146.8 L635.6,141.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="648.0" y="148.5" font-size="12.8" fill="#191919" font-weight="650" text-anchor="start">Consistent</text>
+<text x="648.0" y="167.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">The order is irreflexive, asymmetric and transitive.</text>
+<text x="648.0" y="183.3" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">The Fundamental Law is above everything and a</text>
+<text x="648.0" y="199.6" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">local decree below everything.</text>
+<rect x="612.0" y="222.9" width="360.0" height="121.4" fill="#fdeeee" rx="8"/>
+<circle cx="632.0" cy="242.9" r="7.5" fill="#dc3c3d"/>
+<line x1="628.9" y1="239.7" x2="635.1" y2="246.0" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="628.9" y1="246.0" x2="635.1" y2="239.7" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="648.0" y="247.4" font-size="12.8" fill="#191919" font-weight="650" text-anchor="start">Two pairs are left unranked</text>
+<text x="648.0" y="265.9" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">Government decree against the National Bank</text>
+<text x="648.0" y="282.1" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">Governor&#x27;s decree, and Prime Minister&#x27;s decree</text>
+<text x="648.0" y="298.4" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">against a ministerial decree. A minister&#x27;s decree</text>
+<text x="648.0" y="314.7" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">must yield to both members of the first pair, which</text>
+<text x="648.0" y="331.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">may disagree.</text>
+<rect x="612.0" y="354.3" width="360.0" height="88.9" fill="#e9f7ec" rx="8"/>
+<circle cx="632.0" cy="374.3" r="7.5" fill="#0aac23"/>
+<path d="M628.6,374.3 L631.2,377.1 L635.6,371.6" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="648.0" y="378.8" font-size="12.8" fill="#191919" font-weight="650" text-anchor="start">A cardinal law is not a higher rank</text>
+<text x="648.0" y="397.3" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">It is a statute adopted by two-thirds of those present</text>
+<text x="648.0" y="413.6" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">(Art. T(4)). Nothing in the text puts it above an</text>
+<text x="648.0" y="429.8" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">ordinary statute.</text>
+<rect x="612.0" y="453.1" width="360.0" height="105.1" fill="#f6f6f4" rx="8"/>
+<circle cx="632.0" cy="473.1" r="7.5" fill="#257de0"/>
+<path d="M632.0,469.4 L632.0,473.1 L635.1,474.6" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="648.0" y="477.6" font-size="12.8" fill="#191919" font-weight="650" text-anchor="start">A special legal order removes one arrow</text>
+<text x="648.0" y="496.1" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">In a state of war or emergency, and in a state of</text>
+<text x="648.0" y="512.4" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">danger once authorised, a Government decree may</text>
+<text x="648.0" y="528.7" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">override statutes (Art. 53(1)). The Fundamental Law</text>
+<text x="648.0" y="545.0" font-size="11.8" fill="#191919" font-weight="400" text-anchor="start">stays on top.</text>
+<line x1="28" y1="631" x2="972" y2="631" stroke="#e7e7e7"/>
+<text x="28" y="653" font-size="11.5" fill="#666666">Lean: hierarchy_is_strict_order, top_and_bottom, unranked_pairs, minister_below_two_unranked, cardinal_has_no_higher_rank,</text>
+<text x="28" y="668" font-size="11.5" fill="#666666">special_order_unranks_decree_and_statute, fundamental_law_stays_on_top</text>
+</svg>

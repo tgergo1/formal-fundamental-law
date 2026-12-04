@@ -1,0 +1,481 @@
+[
+ {
+  "n": 1,
+  "section": "The text itself",
+  "text": "Every one of the 141 internal cross-references resolves.",
+  "theorems": [
+   "all_refs_resolve"
+  ]
+ },
+ {
+  "n": 2,
+  "section": "The text itself",
+  "text": "Closing point 23 refers to three special legal orders (rendkívüli állapot, megelőző védelmi helyzet, váratlan támadás) that the body of the text no longer contains.",
+  "theorems": [
+   "closing_23_names_abolished_regimes"
+  ]
+ },
+ {
+  "n": 3,
+  "section": "The text itself",
+  "text": "Closing point 3 says the transitional rules are in points 8–26; they now run to point 39.",
+  "theorems": [
+   "closing_points_beyond_declared_range"
+  ]
+ },
+ {
+  "n": 4,
+  "section": "The text itself",
+  "text": "Closing point 34 is the only place that mentions \"a new Constitution\". It ties the next President's term to its entry into force, capped at five years. The text does not say what a new Constitution is or how it is adopted.",
+  "theorems": [
+   "new_constitution_mentioned_once",
+   "transitional_term_at_most_five_years"
+  ]
+ },
+ {
+  "n": 5,
+  "section": "Amendment power",
+  "text": "Only Parliament can amend. The electorate can neither propose nor vote on an amendment.",
+  "theorems": [
+   "only_parliament_adopts"
+  ]
+ },
+ {
+  "n": 6,
+  "section": "Amendment power",
+  "text": "Two-thirds of all MPs (133 of 199) can enact any content, and a procedurally valid amendment enters into force whatever anyone else does.",
+  "theorems": [
+   "two_thirds_can_enact_anything",
+   "valid_amendment_unstoppable"
+  ]
+ },
+ {
+  "n": 7,
+  "section": "Amendment power",
+  "text": "The Constitutional Court's ruling on an amendment depends only on the procedural record.",
+  "theorems": [
+   "court_blind_to_content"
+  ]
+ },
+ {
+  "n": 8,
+  "section": "Amendment power",
+  "text": "The amendment rule can amend itself: two lawful steps lead to a rule under which one MP amends everything.",
+  "theorems": [
+   "path_to_single_actor"
+  ]
+ },
+ {
+  "n": 9,
+  "section": "Amendment power",
+  "text": "Procedural defects are cured if nobody petitions within 30 days.",
+  "theorems": [
+   "defects_cured_by_silence"
+  ]
+ },
+ {
+  "n": 10,
+  "section": "Amendment power",
+  "text": "A law the Court struck down, or the result of a binding referendum, can be overridden by an amendment.",
+  "theorems": [
+   "override",
+   "two_thirds_can_override_a_referendum"
+  ]
+ },
+ {
+  "n": 11,
+  "section": "Voting thresholds and what each bloc can do",
+  "text": "\"Two-thirds of those present\" can be 67 of 199 MPs.",
+  "theorems": [
+   "cardinal_min_199"
+  ]
+ },
+ {
+  "n": 12,
+  "section": "Voting thresholds and what each bloc can do",
+  "text": "A bare majority of 100 can do everything except the two-thirds-of-all decisions if the others stay away: cardinal laws, standing orders, stripping an MP's mandate, finding the President incapable.",
+  "theorems": [
+   "tier_100_boycott"
+  ]
+ },
+ {
+  "n": 13,
+  "section": "Voting thresholds and what each bloc can do",
+  "text": "A blocking third must attend and vote no. Only a bloc of half the seats can deny a quorum.",
+  "theorems": [
+   "blocks_twoThirdsAll_iff",
+   "quorum_denial"
+  ]
+ },
+ {
+  "n": 14,
+  "section": "Voting thresholds and what each bloc can do",
+  "text": "**A year-long boycott is self-defeating.** A majority facing a total boycott can find that the absent MPs lost their mandates (4(3)f, 4(4)). If \"the MPs\" means sitting members, it then holds two-thirds until the seats are refilled.",
+  "theorems": [
+   "boycott_trap",
+   "boycott_trap_199"
+  ]
+ },
+ {
+  "n": 15,
+  "section": "Parliament and elections",
+  "text": "There is always a Parliament, including after dissolution.",
+  "theorems": [
+   "always_a_parliament"
+  ]
+ },
+ {
+  "n": 16,
+  "section": "Parliament and elections",
+  "text": "Nobody can be elected an MP more than three times. The limit counts elections, so three short Parliaments use it up.",
+  "theorems": [
+   "at_most_three_mandates",
+   "three_short_parliaments"
+  ]
+ },
+ {
+  "n": 17,
+  "section": "Parliament and elections",
+  "text": "The transitional rule does not say whether earlier elections count towards the three.",
+  "theorems": [
+   "transitional_counting_matters"
+  ]
+ },
+ {
+  "n": 18,
+  "section": "Parliament and elections",
+  "text": "One vote of 133 MPs declaring a state of war suspends general elections for any length of time, and Parliament's term has no upper bound.",
+  "theorems": [
+   "war_suspends_elections_indefinitely",
+   "term_unbounded"
+  ]
+ },
+ {
+  "n": 19,
+  "section": "Legislation",
+  "text": "The President has at most two interventions on a law, and exactly four lawful courses of action.",
+  "theorems": [
+   "president_at_most_two_interventions",
+   "lawful_sequences"
+  ]
+ },
+ {
+  "n": 20,
+  "section": "Legislation",
+  "text": "The President and the Court together can delay a law by at most 50 days.",
+  "theorems": [
+   "president_and_court_delay_at_most_50_days"
+  ]
+ },
+ {
+  "n": 21,
+  "section": "Legislation",
+  "text": "If the President simply does not sign, the text's remedy is removal (two-thirds), or a simple-majority finding of \"temporary impediment\".",
+  "theorems": [
+   "pocket_veto_cures"
+  ]
+ },
+ {
+  "n": 22,
+  "section": "President",
+  "text": "The two-thirds first round is only a first try: a plurality wins the second round, so a bare majority elects the President.",
+  "theorems": [
+   "plurality_elects_president"
+  ]
+ },
+ {
+  "n": 23,
+  "section": "President",
+  "text": "Whether the second round needs a quorum is open.",
+  "theorems": [
+   "round2_quorum_is_open"
+  ]
+ },
+ {
+  "n": 24,
+  "section": "President",
+  "text": "At most five candidates. One valid vote can win the second round.",
+  "theorems": [
+   "at_most_five_candidates",
+   "round2_single_vote"
+  ]
+ },
+ {
+  "n": 25,
+  "section": "President",
+  "text": "Succession gaps: no one acts if the Speaker cannot, and (read literally) no one acts during removal proceedings, which have no time limit.",
+  "theorems": [
+   "gap_speaker_unavailable",
+   "gap_during_removal",
+   "suspension_has_no_time_limit"
+  ]
+ },
+ {
+  "n": 26,
+  "section": "President",
+  "text": "A simple majority can move the President's powers to the Speaker by finding a \"temporary impediment\".",
+  "theorems": [
+   "impediment_cheaper_than_removal"
+  ]
+ },
+ {
+  "n": 27,
+  "section": "President",
+  "text": "The Government cannot block any of the President's checks, and individual pardon needs no countersignature.",
+  "theorems": [
+   "checks_need_no_countersignature",
+   "pardon_needs_no_countersignature"
+  ]
+ },
+ {
+  "n": 28,
+  "section": "Government",
+  "text": "Parliament can only elect the President's nominee as Prime Minister. A President can force a new election after any election by nominating someone Parliament rejects for 40 days.",
+  "theorems": [
+   "prime_minister_is_a_nominee",
+   "president_can_force_dissolution"
+  ]
+ },
+ {
+  "n": 29,
+  "section": "Government",
+  "text": "The eight-year limit on Prime Ministers has no interim or deadline rule, and can fall in mid-term.",
+  "theorems": [
+   "eight_year_limit_gap",
+   "limit_can_fall_mid_term"
+  ]
+ },
+ {
+  "n": 30,
+  "section": "Government",
+  "text": "The President has no discretionary dissolution power.",
+  "theorems": [
+   "dissolution_only_on_triggers"
+  ]
+ },
+ {
+  "n": 31,
+  "section": "Offices",
+  "text": "Eight offices are filled by two-thirds of all MPs with no stand-in named in the text, so a third of Parliament can leave them empty.",
+  "theorems": [
+   "blockable_offices_have_no_stand_in",
+   "third_blocks_two_thirds_office"
+  ]
+ },
+ {
+  "n": 32,
+  "section": "Offices",
+  "text": "For five offices Parliament can only vote on the President's nominee.",
+  "theorems": [
+   "president_gatekeeps"
+  ]
+ },
+ {
+  "n": 33,
+  "section": "Offices",
+  "text": "Every fixed term outlasts the Parliament that granted it.",
+  "theorems": [
+   "every_fixed_term_outlasts_parliament"
+  ]
+ },
+ {
+  "n": 34,
+  "section": "Offices",
+  "text": "The text is silent on re-election for five two-thirds offices, including the Prosecutor General.",
+  "theorems": [
+   "silent_on_reelection"
+  ]
+ },
+ {
+  "n": 35,
+  "section": "Offices",
+  "text": "A bare majority can staff the presidency, the Government, new judges and the National Bank's Governor. It cannot staff the Constitutional Court, the Prosecutor General or the audit office.",
+  "theorems": [
+   "within_reach_of_a_majority",
+   "out_of_reach_of_a_majority"
+  ]
+ },
+ {
+  "n": 36,
+  "section": "Constitutional Court",
+  "text": "No actio popularis: individuals reach the Court only through their own case.",
+  "theorems": [
+   "no_actio_popularis"
+  ]
+ },
+ {
+  "n": 37,
+  "section": "Constitutional Court",
+  "text": "A conflict with the Fundamental Law leads to annulment; a conflict with a treaty only may.",
+  "theorems": [
+   "treaty_conflict_is_discretionary"
+  ]
+ },
+ {
+  "n": 38,
+  "section": "Constitutional Court",
+  "text": "Members aged 70 or more on 1 October 2026 all leave on the same day, and each seat needs two-thirds to refill.",
+  "theorems": [
+   "simultaneous_exit",
+   "minority_can_block_judges"
+  ]
+ },
+ {
+  "n": 39,
+  "section": "Special legal order",
+  "text": "A state of danger: the Government alone for 30 days, then one authorisation by 67 MPs covers any extension.",
+  "theorems": [
+   "danger_one_authorisation"
+  ]
+ },
+ {
+  "n": 40,
+  "section": "Special legal order",
+  "text": "Nothing stops the Government from declaring a new state of danger the day after one lapses.",
+  "theorems": [
+   "danger_redeclaration"
+  ]
+ },
+ {
+  "n": 41,
+  "section": "Special legal order",
+  "text": "By initiating the declaration of a state of war or emergency, the Government gets statute-overriding decrees for up to 60 days without a vote.",
+  "theorems": [
+   "initiation_gives_sixty_days"
+  ]
+ },
+ {
+  "n": 42,
+  "section": "Special legal order",
+  "text": "If Parliament is impeded, four officeholders (three when the presidency is vacant) can declare a state of war. Each of the three who find Parliament impeded has a veto.",
+  "theorems": [
+   "president_can_declare_war",
+   "each_of_three_can_stop_it"
+  ]
+ },
+ {
+  "n": 43,
+  "section": "Hierarchy of legal rules",
+  "text": "The six articles that rank legal rules form a consistent strict order.",
+  "theorems": [
+   "hierarchy_is_strict_order"
+  ]
+ },
+ {
+  "n": 44,
+  "section": "Hierarchy of legal rules",
+  "text": "Two pairs are unranked: Government decree against National Bank decree, and Prime Minister's decree against ministerial decree.",
+  "theorems": [
+   "unranked_pairs"
+  ]
+ },
+ {
+  "n": 45,
+  "section": "Budget",
+  "text": "Read literally, Art. 36(5) adds nothing to Art. 36(4). It has an effect only if it replaces 36(4) while debt is above half of GDP.",
+  "theorems": [
+   "cumulative_reading_ignores_36_5",
+   "readings_differ"
+  ]
+ },
+ {
+  "n": 46,
+  "section": "Budget",
+  "text": "If no feasible budget lowers the debt ratio, Parliament cannot lawfully pass one, and after 31 March the President may dissolve it.",
+  "theorems": [
+   "debt_trap_gives_dissolution"
+  ]
+ },
+ {
+  "n": 47,
+  "section": "Referendum",
+  "text": "A binding result needs more than a quarter of all electors on the winning side.",
+  "theorems": [
+   "binding_needs_quarter"
+  ]
+ },
+ {
+  "n": 48,
+  "section": "Referendum",
+  "text": "Opponents do better by staying home than by voting no.",
+  "theorems": [
+   "no_show_paradox",
+   "boycott_always_works"
+  ]
+ },
+ {
+  "n": 49,
+  "section": "Referendum",
+  "text": "The constitution, the election laws and dissolution are excluded subjects.",
+  "theorems": [
+   "rules_of_the_game_excluded"
+  ]
+ },
+ {
+  "n": 50,
+  "section": "Citizenship and rights",
+  "text": "Only dual citizens can have their citizenship suspended. A suspended person cannot vote, can be expelled, and cannot return as of right.",
+  "theorems": [
+   "sole_citizens_cannot_be_suspended",
+   "effects_of_suspension"
+  ]
+ },
+ {
+  "n": 51,
+  "section": "Citizenship and rights",
+  "text": "Art. G(3) is consistent with itself only if \"deprived\" means permanent loss.",
+  "theorems": [
+   "G3_consistent_only_if_deprivation_is_permanent"
+  ]
+ },
+ {
+  "n": 52,
+  "section": "Citizenship and rights",
+  "text": "The priorities the text states between rights never run in a circle.",
+  "theorems": [
+   "priorities_acyclic"
+  ]
+ },
+ {
+  "n": 53,
+  "section": "Citizenship and rights",
+  "text": "Read literally, the child's right to protection outranks human dignity, yet it can be suspended in a special legal order while the torture ban cannot.",
+  "theorems": [
+   "child_protection_outranks_dignity",
+   "top_ranked_right_is_suspendable"
+  ]
+ },
+ {
+  "n": 54,
+  "section": "Citizenship and rights",
+  "text": "The text alone does not decide rights cases.",
+  "theorems": [
+   "interpretation_decides"
+  ]
+ },
+ {
+  "n": 55,
+  "section": "Deadlines",
+  "text": "Thirteen of twenty deadlines have no consequence in the text. Only the three time limits of the special legal order enforce themselves.",
+  "theorems": [
+   "deadlines_without_consequence",
+   "self_enforcing"
+  ]
+ },
+ {
+  "n": 56,
+  "section": "Deadlines",
+  "text": "Only the President can convene a new Parliament's first sitting, with no fallback.",
+  "theorems": [
+   "constituent_sitting_has_no_fallback"
+  ]
+ },
+ {
+  "n": 57,
+  "section": "Consistency",
+  "text": "The rules are jointly satisfiable: one scenario covering a full parliamentary term passes all of them.",
+  "theorems": [
+   "scenario_lawful"
+  ]
+ }
+]

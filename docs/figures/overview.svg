@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 204" width="1000" height="204" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="The model at a glance">
+<title>The model at a glance</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="203" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">The model at a glance</text>
+<rect x="28.0" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
+<text x="42.0" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">147</text>
+<text x="42.0" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">articles of the text</text>
+<text x="42.0" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">numbered without</text>
+<text x="42.0" y="161.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">gaps</text>
+<rect x="186.8" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
+<text x="200.8" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">763</text>
+<text x="200.8" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">provisions</text>
+<text x="200.8" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">articles, paragraphs</text>
+<text x="200.8" y="161.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">and points</text>
+<rect x="345.6" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
+<text x="359.6" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">141</text>
+<text x="359.6" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">cross-references</text>
+<text x="359.6" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">every one resolves</text>
+<rect x="504.4" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
+<text x="518.4" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">28</text>
+<text x="518.4" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">threshold phrases</text>
+<text x="518.4" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">each matched to the</text>
+<text x="518.4" y="161.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">model</text>
+<rect x="663.2" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
+<text x="677.2" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">203</text>
+<text x="677.2" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">theorems</text>
+<text x="677.2" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">checked by the Lean</text>
+<text x="677.2" y="161.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">kernel</text>
+<rect x="822.0" y="64.0" width="150.0" height="116.0" fill="#f6f6f4" rx="8"/>
+<text x="836.0" y="106.0" font-size="34" fill="#191919" font-weight="650" text-anchor="start">0</text>
+<text x="836.0" y="128.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">sorry, added axioms</text>
+<text x="836.0" y="146.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">nothing is assumed</text>
+</svg>

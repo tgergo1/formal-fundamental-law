@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 709" width="1000" height="709" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Where the 203 theorems are">
+<title>Where the 203 theorems are</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="708" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">Where the 203 theorems are</text>
+<text x="28" y="66" font-size="14" fill="#666666">Theorems per Lean file. Every one is checked by the Lean kernel on each build, with no sorry and no axioms beyond Lean&#x27;s standard</text>
+<text x="28" y="85" font-size="14" fill="#666666">three.</text>
+<text x="28.0" y="136.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">TextAudit.lean</text>
+<rect x="170.0" y="126.0" width="177.3" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="354.3" y="136.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">13</text>
+<text x="520.0" y="136.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the text&#x27;s structure, cross-references and thresholds against the model</text>
+<line x1="28.0" y1="144.0" x2="972.0" y2="144.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="160.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Coverage.lean</text>
+<rect x="170.0" y="150.0" width="27.3" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="204.3" y="160.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">2</text>
+<text x="520.0" y="160.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">which of the 147 articles are modelled</text>
+<line x1="28.0" y1="168.0" x2="972.0" y2="168.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="184.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Basic.lean</text>
+<rect x="170.0" y="174.0" width="0.0" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="177.0" y="184.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">0</text>
+<text x="520.0" y="184.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">votes, quorum, majorities, decisions</text>
+<line x1="28.0" y1="192.0" x2="972.0" y2="192.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="208.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Thresholds.lean</text>
+<rect x="170.0" y="198.0" width="272.7" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="449.7" y="208.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">20</text>
+<text x="520.0" y="208.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">what each bloc size can pass or block</text>
+<line x1="28.0" y1="216.0" x2="972.0" y2="216.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="232.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Parliament.lean</text>
+<rect x="170.0" y="222.0" width="177.3" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="354.3" y="232.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">13</text>
+<text x="520.0" y="232.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">continuity, term limits, losing a mandate</text>
+<line x1="28.0" y1="240.0" x2="972.0" y2="240.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="256.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Legislation.lean</text>
+<rect x="170.0" y="246.0" width="163.6" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="340.6" y="256.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">12</text>
+<text x="520.0" y="256.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the President&#x27;s interventions on a law</text>
+<line x1="28.0" y1="264.0" x2="972.0" y2="264.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="280.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Amendment.lean</text>
+<rect x="170.0" y="270.0" width="122.7" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="299.7" y="280.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">9</text>
+<text x="520.0" y="280.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">amending the Fundamental Law</text>
+<line x1="28.0" y1="288.0" x2="972.0" y2="288.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="304.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Referendum.lean</text>
+<rect x="170.0" y="294.0" width="109.1" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="286.1" y="304.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">8</text>
+<text x="520.0" y="304.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">initiative, subjects, validity</text>
+<line x1="28.0" y1="312.0" x2="972.0" y2="312.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="328.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">President.lean</text>
+<rect x="170.0" y="318.0" width="300.0" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="477.0" y="328.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">22</text>
+<text x="520.0" y="328.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">election, removal, succession</text>
+<line x1="28.0" y1="336.0" x2="972.0" y2="336.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="352.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Powers.lean</text>
+<rect x="170.0" y="342.0" width="81.8" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="258.8" y="352.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">6</text>
+<text x="520.0" y="352.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the President&#x27;s powers and the countersignature</text>
+<line x1="28.0" y1="360.0" x2="972.0" y2="360.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="376.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Government.lean</text>
+<rect x="170.0" y="366.0" width="150.0" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="327.0" y="376.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">11</text>
+<text x="520.0" y="376.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">formation, no-confidence, dissolution</text>
+<line x1="28.0" y1="384.0" x2="972.0" y2="384.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="400.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Offices.lean</text>
+<rect x="170.0" y="390.0" width="190.9" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="367.9" y="400.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">14</text>
+<text x="520.0" y="400.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">19 offices: selection, term, stand-in</text>
+<line x1="28.0" y1="408.0" x2="972.0" y2="408.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="424.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">PowerMap.lean</text>
+<rect x="170.0" y="414.0" width="68.2" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="245.2" y="424.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">5</text>
+<text x="520.0" y="424.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">what a bare majority can staff</text>
+<line x1="28.0" y1="432.0" x2="972.0" y2="432.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="448.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Court.lean</text>
+<rect x="170.0" y="438.0" width="122.7" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="299.7" y="448.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">9</text>
+<text x="520.0" y="448.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the Constitutional Court</text>
+<line x1="28.0" y1="456.0" x2="972.0" y2="456.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="472.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Budget.lean</text>
+<rect x="170.0" y="462.0" width="122.7" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="299.7" y="472.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">9</text>
+<text x="520.0" y="472.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the debt rule and the budget deadline</text>
+<line x1="28.0" y1="480.0" x2="972.0" y2="480.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="496.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">SpecialOrder.lean</text>
+<rect x="170.0" y="486.0" width="177.3" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="354.3" y="496.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">13</text>
+<text x="520.0" y="496.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">war, emergency, danger</text>
+<line x1="28.0" y1="504.0" x2="972.0" y2="504.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="520.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Hierarchy.lean</text>
+<rect x="170.0" y="510.0" width="109.1" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="286.1" y="520.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">8</text>
+<text x="520.0" y="520.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the ranking of legal rules</text>
+<line x1="28.0" y1="528.0" x2="972.0" y2="528.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="544.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">LocalGov.lean</text>
+<rect x="170.0" y="534.0" width="68.2" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="245.2" y="544.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">5</text>
+<text x="520.0" y="544.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">local councils</text>
+<line x1="28.0" y1="552.0" x2="972.0" y2="552.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="568.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Citizenship.lean</text>
+<rect x="170.0" y="558.0" width="68.2" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="245.2" y="568.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">5</text>
+<text x="520.0" y="568.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">suspension of citizenship</text>
+<line x1="28.0" y1="576.0" x2="972.0" y2="576.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="592.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Rights.lean</text>
+<rect x="170.0" y="582.0" width="177.3" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="354.3" y="592.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">13</text>
+<text x="520.0" y="592.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">suspension and stated priorities</text>
+<line x1="28.0" y1="600.0" x2="972.0" y2="600.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="616.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Duties.lean</text>
+<rect x="170.0" y="606.0" width="68.2" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="245.2" y="616.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">5</text>
+<text x="520.0" y="616.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">deadlines and their consequences</text>
+<line x1="28.0" y1="624.0" x2="972.0" y2="624.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="640.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Consistency.lean</text>
+<rect x="170.0" y="630.0" width="13.6" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="190.6" y="640.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">1</text>
+<text x="520.0" y="640.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">one lawful scenario through all the rules</text>
+<line x1="28.0" y1="648.0" x2="972.0" y2="648.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<line x1="28" y1="671" x2="972" y2="671" stroke="#e7e7e7"/>
+<text x="28" y="693" font-size="11.5" fill="#666666">Counted from the sources by scripts/figures.py. Axiom audit: FundamentalLaw/Consistency.lean</text>
+</svg>

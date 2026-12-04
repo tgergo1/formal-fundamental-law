@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 826" width="1000" height="826" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="The President: a two-thirds election with a plurality fallback">
+<title>The President: a two-thirds election with a plurality fallback</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="825" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">The President: a two-thirds election with a plurality fallback</text>
+<text x="28" y="66" font-size="14" fill="#666666">Top: how the President is elected (Art. 10 and 11). Bottom: who holds the President&#x27;s powers in each situation (Art. 13(4) and 14), under</text>
+<text x="28" y="85" font-size="14" fill="#666666">the two possible readings of the text.</text>
+<rect x="28.0" y="124.0" width="214.0" height="100.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="40.0" y="146.5" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">Nomination</text>
+<text x="40.0" y="165.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Each candidate needs a fifth of</text>
+<text x="40.0" y="181.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">all MPs: 40 of 199.</text>
+<text x="40.0" y="198.4" font-size="12" fill="#666666" font-weight="400" text-anchor="start">So at most 5 candidates.</text>
+<rect x="304.0" y="124.0" width="214.0" height="100.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="304.0" y="130.0" width="4.0" height="88.0" fill="#257de0" rx="2"/>
+<text x="320.0" y="146.5" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">Round 1</text>
+<text x="320.0" y="165.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Elected with two-thirds of all</text>
+<text x="320.0" y="181.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">MPs: 133 votes.</text>
+<rect x="304.0" y="276.0" width="214.0" height="118.0" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<rect x="304.0" y="282.0" width="4.0" height="106.0" fill="#f2a600" rx="2"/>
+<text x="320.0" y="298.5" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">Round 2</text>
+<text x="320.0" y="317.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">The two leading candidates.</text>
+<text x="320.0" y="333.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">More valid votes wins, with no</text>
+<text x="320.0" y="349.4" font-size="12" fill="#666666" font-weight="400" text-anchor="start">minimum:</text>
+<text x="320.0" y="366.6" font-size="12" fill="#666666" font-weight="400" text-anchor="start">100 beat 99, and 1 beats 0.</text>
+<rect x="760.0" y="124.0" width="212.0" height="100.0" fill="#e8f1fc" rx="8" stroke="#257de0" stroke-width="1.5"/>
+<text x="866.0" y="160.0" font-size="15" fill="#191919" font-weight="650" text-anchor="middle">President elected</text>
+<text x="866.0" y="180.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">5 years, re-electable once</text>
+<text x="866.0" y="197.0" font-size="12" fill="#666666" font-weight="400" text-anchor="middle">takes office on the 8th day</text>
+<path d="M242.0,174.0 L300.0,174.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M518.0,160.0 L756.0,160.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="637.0" y="152.0" font-size="12" fill="#191919" font-weight="600" text-anchor="middle">133 or more</text>
+<path d="M411.0,224.0 L411.0,272.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="421.0" y="252.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">nobody reaches 133</text>
+<path d="M518.0,335.0 C831.2,335.0 831.2,228.0 866.0,228.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="548.0" y="319.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">a plurality is enough</text>
+<path d="M304.0,345.0 L135.0,345.0 L135.0,228.0" fill="none" stroke="#666666" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<text x="146.0" y="339.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">tie: start again,</text>
+<text x="146.0" y="366.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">no limit on repeats</text>
+<rect x="600.0" y="366.0" width="372.0" height="48.0" fill="#f6f6f4" rx="8"/>
+<text x="614.0" y="386.0" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">The two-thirds rule is only a first try.</text>
+<text x="614.0" y="403.0" font-size="12" fill="#191919" font-weight="400" text-anchor="start">A bare majority of 100 elects the President alone.</text>
+<rect x="28.0" y="410.0" width="372.0" height="48.0" fill="#fdeeee" rx="8"/>
+<circle cx="46.0" cy="434.0" r="7.5" fill="#dc3c3d"/>
+<line x1="42.9" y1="430.9" x2="49.1" y2="437.1" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="42.9" y1="437.1" x2="49.1" y2="430.9" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="62.0" y="429.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">If fewer than 40 MPs will nominate, no election</text>
+<text x="62.0" y="445.0" font-size="12" fill="#191919" font-weight="400" text-anchor="start">can be held, and the Speaker keeps acting.</text>
+<text x="28.0" y="500.0" font-size="15" fill="#191919" font-weight="650" text-anchor="start">Who holds the President&#x27;s powers?</text>
+<text x="330.0" y="530.0" font-size="11.8" fill="#191919" font-weight="600" text-anchor="start">Speaker can act,</text>
+<text x="330.0" y="545.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">literal reading of Art. 14(1)</text>
+<text x="550.0" y="530.0" font-size="11.8" fill="#191919" font-weight="600" text-anchor="start">Speaker can act,</text>
+<text x="550.0" y="545.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">suspension read as impediment</text>
+<text x="770.0" y="530.0" font-size="11.8" fill="#191919" font-weight="600" text-anchor="start">Speaker cannot act</text>
+<text x="770.0" y="545.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">either reading</text>
+<line x1="28.0" y1="556.0" x2="972.0" y2="556.0" stroke="#c2c2c2" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="590.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">In office and able to act</text>
+<circle cx="338.0" cy="593.0" r="7.5" fill="#0aac23"/>
+<path d="M334.6,593.0 L337.2,595.9 L341.6,590.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="352.0" y="597.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">President</text>
+<circle cx="558.0" cy="593.0" r="7.5" fill="#0aac23"/>
+<path d="M554.6,593.0 L557.2,595.9 L561.6,590.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="572.0" y="597.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">President</text>
+<circle cx="778.0" cy="593.0" r="7.5" fill="#0aac23"/>
+<path d="M774.6,593.0 L777.2,595.9 L781.6,590.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="792.0" y="597.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">President</text>
+<line x1="28.0" y1="616.0" x2="972.0" y2="616.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="636.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Temporarily impeded</text>
+<text x="28.0" y="652.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">found by a simple majority, Art. 14(2)</text>
+<circle cx="338.0" cy="639.0" r="7.5" fill="#0aac23"/>
+<path d="M334.6,639.0 L337.2,641.9 L341.6,636.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="352.0" y="643.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">Speaker</text>
+<circle cx="558.0" cy="639.0" r="7.5" fill="#0aac23"/>
+<path d="M554.6,639.0 L557.2,641.9 L561.6,636.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="572.0" y="643.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">Speaker</text>
+<circle cx="778.0" cy="639.0" r="7.5" fill="#dc3c3d"/>
+<line x1="774.9" y1="635.9" x2="781.1" y2="642.1" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="774.9" y1="642.1" x2="781.1" y2="635.9" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="792.0" y="643.5" font-size="13" fill="#191919" font-weight="650" text-anchor="start">nobody</text>
+<line x1="28.0" y1="662.0" x2="972.0" y2="662.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="682.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Removal proceedings pending</text>
+<text x="28.0" y="698.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">started by 133 MPs; no deadline for the Court, Art. 13</text>
+<circle cx="338.0" cy="685.0" r="7.5" fill="#dc3c3d"/>
+<line x1="334.9" y1="681.9" x2="341.1" y2="688.1" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="334.9" y1="688.1" x2="341.1" y2="681.9" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="352.0" y="689.5" font-size="13" fill="#191919" font-weight="650" text-anchor="start">nobody</text>
+<circle cx="558.0" cy="685.0" r="7.5" fill="#0aac23"/>
+<path d="M554.6,685.0 L557.2,687.9 L561.6,682.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="572.0" y="689.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">Speaker</text>
+<circle cx="778.0" cy="685.0" r="7.5" fill="#dc3c3d"/>
+<line x1="774.9" y1="681.9" x2="781.1" y2="688.1" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="774.9" y1="688.1" x2="781.1" y2="681.9" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="792.0" y="689.5" font-size="13" fill="#191919" font-weight="650" text-anchor="start">nobody</text>
+<line x1="28.0" y1="708.0" x2="972.0" y2="708.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="728.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Office vacant</text>
+<text x="28.0" y="744.0" font-size="11.2" fill="#666666" font-weight="400" text-anchor="start">death, resignation, removal, end of term</text>
+<circle cx="338.0" cy="731.0" r="7.5" fill="#0aac23"/>
+<path d="M334.6,731.0 L337.2,733.9 L341.6,728.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="352.0" y="735.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">Speaker</text>
+<circle cx="558.0" cy="731.0" r="7.5" fill="#0aac23"/>
+<path d="M554.6,731.0 L557.2,733.9 L561.6,728.3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="572.0" y="735.5" font-size="13" fill="#191919" font-weight="400" text-anchor="start">Speaker</text>
+<circle cx="778.0" cy="731.0" r="7.5" fill="#dc3c3d"/>
+<line x1="774.9" y1="727.9" x2="781.1" y2="734.1" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="774.9" y1="734.1" x2="781.1" y2="727.9" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+<text x="792.0" y="735.5" font-size="13" fill="#191919" font-weight="650" text-anchor="start">nobody</text>
+<line x1="28.0" y1="754.0" x2="972.0" y2="754.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<line x1="28" y1="773" x2="972" y2="773" stroke="#e7e7e7"/>
+<text x="28" y="795" font-size="11.5" fill="#666666">Lean: at_most_five_candidates, plurality_elects_president, round2_single_vote, round2_tie_fails, vacancy_can_persist, gap_speaker_unavailable, gap_during_removal,</text>
+<text x="28" y="810" font-size="11.5" fill="#666666">no_gap_under_generous_reading, suspension_has_no_time_limit, impediment_cheaper_than_removal</text>
+</svg>

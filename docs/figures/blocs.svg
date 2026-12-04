@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 758" width="1000" height="758" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="What a bloc of MPs can do on its own">
+<title>What a bloc of MPs can do on its own</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="757" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">What a bloc of MPs can do on its own</text>
+<text x="28" y="66" font-size="14" fill="#666666">Each row is proved for a 199-seat Parliament. The bar shows the bloc as a share of the chamber; dark bars are powers to block.</text>
+<text x="28.0" y="138.0" font-size="30" fill="#191919" font-weight="650" text-anchor="start">40</text>
+<text x="98.0" y="128.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">a fifth of all MPs</text>
+<rect x="250.0" y="124.0" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="124.0" width="54.3" height="12.0" fill="#9c9c9c" rx="6"/>
+<text x="552.0" y="129.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Nominate a candidate for President (Art. 11(2)), table a</text>
+<text x="552.0" y="146.7" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">no-confidence motion (21(1)), propose the President&#x27;s removal</text>
+<text x="552.0" y="164.3" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">(13(2)).</text>
+<line x1="28.0" y1="184.0" x2="972.0" y2="184.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="215.0" font-size="30" fill="#191919" font-weight="650" text-anchor="start">50</text>
+<text x="98.0" y="205.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">a quarter of all MPs</text>
+<rect x="250.0" y="201.0" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="201.0" width="67.8" height="12.0" fill="#9c9c9c" rx="6"/>
+<text x="552.0" y="206.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Send any law to the Constitutional Court (24(2)e), and any</text>
+<text x="552.0" y="223.7" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">amendment for a review of its procedure (24(5)b).</text>
+<line x1="28.0" y1="243.3" x2="972.0" y2="243.3" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="274.3" font-size="30" fill="#191919" font-weight="650" text-anchor="start">51</text>
+<text x="98.0" y="264.3" font-size="12" fill="#666666" font-weight="400" text-anchor="start">voting yes, only 100</text>
+<text x="98.0" y="280.9" font-size="12" fill="#666666" font-weight="400" text-anchor="start">present</text>
+<rect x="250.0" y="260.3" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="260.3" width="69.2" height="12.0" fill="#f2a600" rx="6"/>
+<text x="552.0" y="265.3" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Pass an ordinary law or the budget, dissolve Parliament, find</text>
+<text x="552.0" y="283.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">the President &quot;temporarily impeded&quot; so that the Speaker takes</text>
+<text x="552.0" y="300.6" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">over.</text>
+<line x1="28.0" y1="320.3" x2="972.0" y2="320.3" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="351.3" font-size="30" fill="#191919" font-weight="650" text-anchor="start">67</text>
+<text x="98.0" y="341.3" font-size="12" fill="#666666" font-weight="400" text-anchor="start">voting yes, only 100</text>
+<text x="98.0" y="357.9" font-size="12" fill="#666666" font-weight="400" text-anchor="start">present</text>
+<rect x="250.0" y="337.3" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="337.3" width="90.9" height="12.0" fill="#f47230" rx="6"/>
+<text x="552.0" y="342.3" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Pass a cardinal law, rewrite the standing orders, strip an MP&#x27;s</text>
+<text x="552.0" y="360.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">mandate, authorise the Government to extend a state of danger.</text>
+<line x1="28.0" y1="379.6" x2="972.0" y2="379.6" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="410.6" font-size="30" fill="#191919" font-weight="650" text-anchor="start">67</text>
+<text x="98.0" y="400.6" font-size="12" fill="#666666" font-weight="400" text-anchor="start">attending and voting no</text>
+<rect x="250.0" y="396.6" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="396.6" width="90.9" height="12.0" fill="#4a4a4a" rx="6"/>
+<text x="552.0" y="401.6" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Block all 17 decisions that need two-thirds of all MPs, including</text>
+<text x="552.0" y="419.3" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">every amendment and eight elections to office. Staying away</text>
+<text x="552.0" y="437.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">does not block anything.</text>
+<line x1="28.0" y1="456.6" x2="972.0" y2="456.6" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="487.6" font-size="30" fill="#191919" font-weight="650" text-anchor="start">100</text>
+<text x="98.0" y="477.6" font-size="12" fill="#666666" font-weight="400" text-anchor="start">everyone present, the</text>
+<text x="98.0" y="494.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">rest vote no</text>
+<rect x="250.0" y="473.6" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="473.6" width="135.7" height="12.0" fill="#00b894" rx="6"/>
+<text x="552.0" y="478.6" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Carry 12 of the 36 modelled decisions: elect the Prime Minister</text>
+<text x="552.0" y="496.3" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">and the Speaker, pass laws and budgets, and elect the</text>
+<text x="552.0" y="514.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">President in the second round.</text>
+<line x1="28.0" y1="533.6" x2="972.0" y2="533.6" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="564.6" font-size="30" fill="#191919" font-weight="650" text-anchor="start">100</text>
+<text x="98.0" y="554.6" font-size="12" fill="#666666" font-weight="400" text-anchor="start">the other 99 stay away</text>
+<rect x="250.0" y="550.6" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="550.6" width="135.7" height="12.0" fill="#f47230" rx="6"/>
+<text x="552.0" y="555.6" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Carry 19 of 36: everything above plus every decision that</text>
+<text x="552.0" y="573.3" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">needs two-thirds of those present, such as cardinal laws.</text>
+<line x1="28.0" y1="593.0" x2="972.0" y2="593.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="624.0" font-size="30" fill="#191919" font-weight="650" text-anchor="start">100</text>
+<text x="98.0" y="614.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">staying away</text>
+<rect x="250.0" y="610.0" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="610.0" width="135.7" height="12.0" fill="#4a4a4a" rx="6"/>
+<text x="552.0" y="615.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Deny Parliament its quorum (Art. 5(5)). No smaller bloc can.</text>
+<line x1="28.0" y1="651.0" x2="972.0" y2="651.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="682.0" font-size="30" fill="#191919" font-weight="650" text-anchor="start">133</text>
+<text x="98.0" y="672.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">two-thirds of all MPs</text>
+<rect x="250.0" y="668.0" width="270.0" height="12.0" fill="#f1f1ef" rx="6"/>
+<rect x="250.0" y="668.0" width="180.5" height="12.0" fill="#257de0" rx="6"/>
+<text x="552.0" y="673.0" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">Carry all 36 of 36: amend the Fundamental Law, declare a</text>
+<text x="552.0" y="690.6" font-size="12.8" fill="#191919" font-weight="400" text-anchor="start">state of war, fill every office Parliament elects.</text>
+<line x1="28.0" y1="710.3" x2="972.0" y2="710.3" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<line x1="28" y1="720" x2="972" y2="720" stroke="#e7e7e7"/>
+<text x="28" y="742" font-size="11.5" fill="#666666">Lean: minority_rights_199, tier_100_full_house, tier_100_boycott, tier_133, below_133, blocks_twoThirdsAll_iff, quorum_denial, absent_bloc_cannot_block_cardinal</text>
+</svg>

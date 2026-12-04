@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="A law on the President&#x27;s desk: four lawful paths, at most 50 days">
+<title>A law on the President&#x27;s desk: four lawful paths, at most 50 days</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="539" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">A law on the President&#x27;s desk: four lawful paths, at most 50 days</text>
+<text x="28" y="66" font-size="14" fill="#666666">The President can delay a law but cannot stop it. Lean proves these are the only four courses of action and that the days outside</text>
+<text x="28" y="85" font-size="14" fill="#666666">Parliament&#x27;s own hands never exceed 50.</text>
+<circle cx="42.0" cy="158.0" r="13" fill="#191919"/>
+<text x="42.0" y="163.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">A</text>
+<text x="64.0" y="155.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Signs</text>
+<text x="64.0" y="174.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Art. 6(3)</text>
+<rect x="331.0" y="150.0" width="41.0" height="18.0" fill="#bdbdbd" rx="3"/>
+<text x="351.5" y="163.0" font-size="11" fill="#0b0b0b" font-weight="600" text-anchor="middle">5</text>
+<rect x="374.0" y="150.0" width="41.0" height="18.0" fill="#4a4a4a" rx="3"/>
+<text x="394.5" y="163.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">5</text>
+<text x="428.0" y="164.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">signs</text>
+<text x="972.0" y="164.0" font-size="14" fill="#191919" font-weight="650" text-anchor="end">10 days</text>
+<line x1="28.0" y1="204.0" x2="972.0" y2="204.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="42.0" cy="232.0" r="13" fill="#191919"/>
+<text x="42.0" y="237.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">B</text>
+<text x="64.0" y="229.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Sends it to the Court on substance</text>
+<text x="64.0" y="248.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Art. 6(4)</text>
+<rect x="331.0" y="224.0" width="41.0" height="18.0" fill="#bdbdbd" rx="3"/>
+<text x="351.5" y="237.0" font-size="11" fill="#0b0b0b" font-weight="600" text-anchor="middle">5</text>
+<rect x="374.0" y="224.0" width="41.0" height="18.0" fill="#4a4a4a" rx="3"/>
+<text x="394.5" y="237.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">5</text>
+<rect x="417.0" y="224.0" width="256.0" height="18.0" fill="#8a8a8a" rx="3"/>
+<text x="545.0" y="237.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">Court: 30 days</text>
+<text x="686.0" y="238.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">must sign</text>
+<text x="972.0" y="238.0" font-size="14" fill="#191919" font-weight="650" text-anchor="end">40 days</text>
+<text x="64.0" y="263.9" font-size="10.8" fill="#666666" font-weight="400" text-anchor="start" font-style="italic">closed if Parliament had the law reviewed first</text>
+<line x1="28.0" y1="278.0" x2="972.0" y2="278.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="42.0" cy="306.0" r="13" fill="#191919"/>
+<text x="42.0" y="311.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">C</text>
+<text x="64.0" y="303.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Returns it to Parliament, once</text>
+<text x="64.0" y="322.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Art. 6(5)</text>
+<rect x="331.0" y="298.0" width="41.0" height="18.0" fill="#bdbdbd" rx="3"/>
+<text x="351.5" y="311.0" font-size="11" fill="#0b0b0b" font-weight="600" text-anchor="middle">5</text>
+<rect x="374.0" y="298.0" width="41.0" height="18.0" fill="#4a4a4a" rx="3"/>
+<text x="394.5" y="311.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">5</text>
+<path d="M420.0,307.0 h8 l5,-7 l8,14 l8,-14 l8,14 l5,-7 h24" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="451.0" y="330.0" font-size="10.5" fill="#666666" font-weight="400" text-anchor="middle">Parliament</text>
+<text x="451.0" y="342.0" font-size="10.5" fill="#666666" font-weight="400" text-anchor="middle">adopts it again</text>
+<rect x="487.0" y="298.0" width="41.0" height="18.0" fill="#bdbdbd" rx="3"/>
+<text x="507.5" y="311.0" font-size="11" fill="#0b0b0b" font-weight="600" text-anchor="middle">5</text>
+<rect x="530.0" y="298.0" width="41.0" height="18.0" fill="#4a4a4a" rx="3"/>
+<text x="550.5" y="311.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">5</text>
+<text x="584.0" y="312.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">must sign</text>
+<text x="972.0" y="312.0" font-size="14" fill="#191919" font-weight="650" text-anchor="end">20 days</text>
+<line x1="28.0" y1="352.0" x2="972.0" y2="352.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<circle cx="42.0" cy="380.0" r="13" fill="#191919"/>
+<text x="42.0" y="385.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">D</text>
+<text x="64.0" y="377.0" font-size="13" fill="#191919" font-weight="600" text-anchor="start">Returns it, then asks the Court to</text>
+<text x="64.0" y="394.9" font-size="13" fill="#191919" font-weight="600" text-anchor="start">check the procedure</text>
+<text x="64.0" y="414.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Art. 6(5), 6(9)</text>
+<rect x="331.0" y="372.0" width="41.0" height="18.0" fill="#bdbdbd" rx="3"/>
+<text x="351.5" y="385.0" font-size="11" fill="#0b0b0b" font-weight="600" text-anchor="middle">5</text>
+<rect x="374.0" y="372.0" width="41.0" height="18.0" fill="#4a4a4a" rx="3"/>
+<text x="394.5" y="385.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">5</text>
+<path d="M420.0,381.0 h8 l5,-7 l8,14 l8,-14 l8,14 l5,-7 h24" fill="none" stroke="#c2c2c2" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="451.0" y="404.0" font-size="10.5" fill="#666666" font-weight="400" text-anchor="middle">Parliament</text>
+<text x="451.0" y="416.0" font-size="10.5" fill="#666666" font-weight="400" text-anchor="middle">adopts it again</text>
+<rect x="487.0" y="372.0" width="41.0" height="18.0" fill="#bdbdbd" rx="3"/>
+<text x="507.5" y="385.0" font-size="11" fill="#0b0b0b" font-weight="600" text-anchor="middle">5</text>
+<rect x="530.0" y="372.0" width="41.0" height="18.0" fill="#4a4a4a" rx="3"/>
+<text x="550.5" y="385.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">5</text>
+<rect x="573.0" y="372.0" width="256.0" height="18.0" fill="#8a8a8a" rx="3"/>
+<text x="701.0" y="385.0" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">Court: 30 days</text>
+<text x="842.0" y="386.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">must sign</text>
+<text x="972.0" y="386.0" font-size="14" fill="#191919" font-weight="650" text-anchor="end">50 days</text>
+<line x1="28.0" y1="426.0" x2="972.0" y2="426.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<rect x="330.0" y="448.0" width="22.0" height="12.0" fill="#bdbdbd" rx="3"/>
+<text x="358.0" y="458.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Speaker signs (5 days)</text>
+<rect x="510.0" y="448.0" width="22.0" height="12.0" fill="#4a4a4a" rx="3"/>
+<text x="538.0" y="458.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">President decides (5 days)</text>
+<rect x="712.0" y="448.0" width="22.0" height="12.0" fill="#8a8a8a" rx="3"/>
+<text x="740.0" y="458.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Constitutional Court (30 days)</text>
+<text x="28.0" y="458.5" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">Days counted from adoption</text>
+<line x1="28" y1="487" x2="972" y2="487" stroke="#e7e7e7"/>
+<text x="28" y="509" font-size="11.5" fill="#666666">Lean: lawful_sequences, president_at_most_two_interventions, president_and_court_delay_at_most_50_days, referral_forecloses_veto,</text>
+<text x="28" y="524" font-size="11.5" fill="#666666">at_most_two_after_parliament_review</text>
+</svg>

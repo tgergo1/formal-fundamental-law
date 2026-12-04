@@ -1,0 +1,6 @@
+name = "FundamentalLaw"
+version = "0.1.0"
+defaultTargets = ["FundamentalLaw"]
+
+[[lean_lib]]
+name = "FundamentalLaw"
