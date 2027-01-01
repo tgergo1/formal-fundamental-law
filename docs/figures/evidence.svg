@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 704" width="1000" height="704" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="What the 89 findings rest on">
+<title>What the 89 findings rest on</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="703" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">What the 89 findings rest on</text>
+<text x="28" y="66" font-size="14" fill="#666666">A proof shows that a statement follows from the model. It does not show that the model reads the text correctly. Each finding is graded by</text>
+<text x="28" y="85" font-size="14" fill="#666666">which of the two carries the weight.</text>
+<line x1="28.0" y1="122.0" x2="972.0" y2="122.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="148.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">Counted from the text</text>
+<rect x="310.0" y="137.0" width="20.0" height="13.0" fill="#4a4a4a" rx="2.5"/>
+<text x="338.0" y="148.0" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">4</text>
+<text x="520.0" y="146.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">A script indexes the official text and Lean checks the claim against that</text>
+<text x="520.0" y="162.6" font-size="12" fill="#666666" font-weight="400" text-anchor="start">index. Nothing is read by hand.</text>
+<line x1="28.0" y1="177.1" x2="972.0" y2="177.1" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="203.1" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">Arithmetic of the thresholds</text>
+<rect x="310.0" y="192.1" width="50.0" height="13.0" fill="#4a4a4a" rx="2.5"/>
+<text x="368.0" y="203.1" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">10</text>
+<text x="520.0" y="201.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Follows by arithmetic from the majority each decision needs. Lean checks</text>
+<text x="520.0" y="217.7" font-size="12" fill="#666666" font-weight="400" text-anchor="start">those majorities against the wording of the text, one to one.</text>
+<line x1="28.0" y1="232.2" x2="972.0" y2="232.2" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="258.2" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">Consequence of an encoded procedure</text>
+<rect x="310.0" y="247.2" width="150.0" height="13.0" fill="#4a4a4a" rx="2.5"/>
+<text x="468.0" y="258.2" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">30</text>
+<text x="520.0" y="256.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">A procedure was written down by hand from the articles cited, and the</text>
+<text x="520.0" y="272.8" font-size="12" fill="#666666" font-weight="400" text-anchor="start">finding is a consequence of it that takes a real proof. Whether the encoding is</text>
+<text x="520.0" y="289.4" font-size="12" fill="#666666" font-weight="400" text-anchor="start">faithful is not checked by Lean.</text>
+<line x1="28.0" y1="303.9" x2="972.0" y2="303.9" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="329.9" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">Restates the encoding</text>
+<rect x="310.0" y="318.9" width="150.0" height="13.0" fill="#4a4a4a" rx="2.5"/>
+<text x="468.0" y="329.9" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">30</text>
+<text x="520.0" y="327.9" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Lean confirms only that the model says what the finding says. The evidence</text>
+<text x="520.0" y="344.5" font-size="12" fill="#666666" font-weight="400" text-anchor="start">is the article cited, as read when the model was written.</text>
+<line x1="28.0" y1="359.0" x2="972.0" y2="359.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="385.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">Holds on a stated reading</text>
+<rect x="310.0" y="374.0" width="65.0" height="13.0" fill="#4a4a4a" rx="2.5"/>
+<text x="383.0" y="385.0" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">13</text>
+<text x="520.0" y="383.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">The text allows more than one reading and the finding holds on the one it</text>
+<text x="520.0" y="399.6" font-size="12" fill="#666666" font-weight="400" text-anchor="start">names.</text>
+<line x1="28.0" y1="414.2" x2="972.0" y2="414.2" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="440.2" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">True of any system of rules</text>
+<rect x="310.0" y="429.2" width="10.0" height="13.0" fill="#4a4a4a" rx="2.5"/>
+<text x="328.0" y="440.2" font-size="12.5" fill="#191919" font-weight="650" text-anchor="start">2</text>
+<text x="520.0" y="438.2" font-size="12" fill="#666666" font-weight="400" text-anchor="start">A general fact, included for what it says about how to read the other</text>
+<text x="520.0" y="454.7" font-size="12" fill="#666666" font-weight="400" text-anchor="start">findings.</text>
+<line x1="28.0" y1="469.3" x2="972.0" y2="469.3" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="503.3" font-size="13.5" fill="#191919" font-weight="600" text-anchor="start">The 267 theorems, by what Lean had to do</text>
+<rect x="28.0" y="517.3" width="304.0" height="128.4" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="44.0" y="557.3" font-size="28" fill="#191919" font-weight="650" text-anchor="start">121</text>
+<text x="109.1" y="557.3" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">checked by computing</text>
+<text x="44.0" y="581.3" font-size="12" fill="#666666" font-weight="400" text-anchor="start">A statement with no variables: Lean</text>
+<text x="44.0" y="598.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">evaluates the definitions and compares. It</text>
+<text x="44.0" y="614.9" font-size="12" fill="#666666" font-weight="400" text-anchor="start">certifies what a table or a fixed example says.</text>
+<rect x="348.0" y="517.3" width="304.0" height="128.4" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="364.0" y="557.3" font-size="28" fill="#191919" font-weight="650" text-anchor="start">138</text>
+<text x="429.1" y="557.3" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">general statements</text>
+<text x="364.0" y="581.3" font-size="12" fill="#666666" font-weight="400" text-anchor="start">About every house size, every vote, every</text>
+<text x="364.0" y="598.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">reading or every content, proved by case</text>
+<text x="364.0" y="614.9" font-size="12" fill="#666666" font-weight="400" text-anchor="start">analysis and arithmetic.</text>
+<rect x="668.0" y="517.3" width="304.0" height="128.4" fill="#ffffff" rx="8" stroke="#c2c2c2" stroke-width="1.2"/>
+<text x="684.0" y="557.3" font-size="28" fill="#191919" font-weight="650" text-anchor="start">8</text>
+<text x="712.4" y="557.3" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">proved by induction</text>
+<text x="684.0" y="581.3" font-size="12" fill="#666666" font-weight="400" text-anchor="start">About every sequence of steps of any length:</text>
+<text x="684.0" y="598.1" font-size="12" fill="#666666" font-weight="400" text-anchor="start">careers, interventions, declarations,</text>
+<text x="684.0" y="614.9" font-size="12" fill="#666666" font-weight="400" text-anchor="start">amendments.</text>
+<line x1="28" y1="666" x2="972" y2="666" stroke="#e7e7e7"/>
+<text x="28" y="688" font-size="11.5" fill="#666666">Grades: docs/data/findings.json, assigned by hand. Theorem kinds: scripts/audit.py, counted from the Lean sources.</text>
+</svg>

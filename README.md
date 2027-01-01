@@ -7,10 +7,11 @@ The rules of the constitution are written as Lean definitions, each citing its a
 about them are stated as theorems, and the Lean kernel checks every proof. The model follows the
 consolidated text in force from 1 October 2026 (Nemzeti Jogszabálytár, `2011-4301-02-00`).
 
-![The model at a glance: 147 articles, 763 provisions, 141 cross-references, 28 threshold phrases, 248 theorems, no sorry and no added axioms](docs/figures/overview.svg)
+![The model at a glance: 147 articles, 763 provisions, 141 cross-references, 28 threshold phrases, 267 theorems, no sorry and no added axioms](docs/figures/overview.svg)
 
 **Contents**
 
+- [How much weight a finding bears](#how-much-weight-a-finding-bears)
 - [How it works](#how-it-works)
 - [Build and regenerate](#build-and-regenerate)
 - [What the model shows](#what-the-model-shows)
@@ -28,13 +29,28 @@ consolidated text in force from 1 October 2026 (Nemzeti Jogszabálytár, `2011-4
   - [Parliament, the Court, the budget, citizenship](#parliament-the-court-the-budget-citizenship)
   - [The text itself](#the-text-itself)
 - [Collisions and structural issues](#collisions-and-structural-issues)
+- [Gödel's loophole](#gödels-loophole)
 - [Repository layout](#repository-layout)
 - [Modelling choices](#modelling-choices)
 - [Limits](#limits)
 
-All 82 findings, each linked to the theorem that proves it, are in
-[docs/FINDINGS.md](docs/FINDINGS.md). The search for collisions between provisions is written up
-in full in [docs/COLLISIONS.md](docs/COLLISIONS.md).
+All 89 findings, each linked to the theorem that proves it and graded by what it rests on, are
+in [docs/FINDINGS.md](docs/FINDINGS.md). The search for collisions between provisions is written
+up in [docs/COLLISIONS.md](docs/COLLISIONS.md). A critical look at the whole project, including
+Gödel's loophole and whether Gödel's theorems apply, is in
+[docs/REEVALUATION.md](docs/REEVALUATION.md).
+
+## How much weight a finding bears
+
+A proof shows that a statement follows from the model. It does not show that the model reads the
+text correctly. Lean checks the model against the text only for the voting thresholds, the
+cross-references and the structure; everything else was read and encoded by hand. So the number
+of theorems says little, and each finding is graded by what carries its weight.
+
+![The 89 findings by basis: 4 counted from the text, 10 threshold arithmetic, 30 consequences of encoded procedures, 30 restatements of the encoding, 13 on a stated reading, 2 general facts](docs/figures/evidence.svg)
+
+No lawyer has reviewed the encodings, and cardinal Acts and case law are outside the model. Read
+the findings as precise questions put to the text, not as legal conclusions.
 
 ## How it works
 
@@ -52,6 +68,9 @@ Three things keep the model honest.
 3. **Rules are definitions, not axioms.** Nothing is assumed. `Consistency.lean` prints the axioms
    behind the main results: only Lean's standard `propext`, `Quot.sound` and `Classical.choice`,
    or none.
+
+None of the three checks that a definition reads its article correctly. That part is human
+work, and `scripts/quotes.py` covers only the phrases the sources quote verbatim.
 
 The figures on this page are generated too. `scripts/Export.lean` evaluates the Lean definitions
 and writes `docs/data/model.json`; `scripts/figures.py` draws from that file and stops with an
@@ -73,6 +92,8 @@ lake env lean --run scripts/Export.lean > docs/data/model.json   # model -> tabl
 python3 scripts/figures.py                                    # tables -> docs/figures/*.svg
 python3 scripts/findings.py                                   # docs/FINDINGS.md
 python3 scripts/collisions.py                                 # docs/COLLISIONS.md
+python3 scripts/audit.py --json                               # theorems by kind of proof
+python3 scripts/quotes.py                                     # quotations against the text
 ```
 
 The Python scripts use only the standard library.
@@ -275,15 +296,16 @@ all 1,225 pairs. The full report, with every collision and every rule, is
 
 ![Collisions between provisions: 1,225 pairs checked, 40 collisions, 23 settled by the text, 13 only by specialty, 4 left open](docs/figures/collisions.svg)
 
-- 40 pairs collide. The text itself settles 23: one provision names the other or states the
-  substitute rule. `census`, `all_collisions`
-- 13 are settled only by the maxim that the narrower rule prevails. The text never states that
-  maxim, and it contains no other rule for collisions between its own provisions.
+- 40 pairs collide. Most are ordinary exceptions and not defects. The text itself marks 23: one
+  provision names the other or states the substitute rule. `census`, `all_collisions`
+- 13 are exceptions the text does not mark. The maxim that the narrower rule prevails settles
+  them, as it does in any legal text; the Fundamental Law never states that maxim.
 - 4 are left open. A caretaker Government needs an Act's authorisation for every decree
   (22(1)), and in a state of war or emergency the Government needs none (53(1)a, 54(1)).
   Parliament must carry out a binding referendum (8(1)) and bring domestic law into line with
   treaties (Q(2)), and may not pass an Act that conflicts with the Fundamental Law (T(3)).
-  `open_collisions`
+  `open_collisions`. "Open" means open on the wording: the second pair would very likely be
+  settled in favour of the Fundamental Law by systematic interpretation.
 - Every reported collision has a situation in which both rules apply, and the verdict does not
   depend on the order of the rules. `every_collision_has_a_situation`, `order_does_not_matter`
 - The Speaker must sign within five days and must wait for the Court, which has thirty.
@@ -327,6 +349,34 @@ threshold can reach.
 - Seven closed lists or "only" clauses are extended elsewhere without a reference back.
   `leaks_census`
 
+## Gödel's loophole
+
+At his citizenship hearing in 1947 Kurt Gödel began to explain that the United States
+Constitution allowed a lawful route to dictatorship. He never wrote the argument down; the
+usual reconstruction is that the amendment article can amend itself. `Goedel.lean` tests that
+against the Hungarian text by asking which safeguards stand between the amending majority and
+content a constitution is meant to rule out: a limit on content, a forum that may apply it, and
+a lock that keeps both.
+
+![Eight designs from no safeguard to all three, with the number of amendments each leaves before protected content can be enacted; the Fundamental Law is one of the first two rows](docs/figures/goedel.svg)
+
+- The content can be enacted exactly when one of the three safeguards is missing.
+  `capture_reachable_iff`, `closed_never_captured`
+- A limit and a forum without a lock cost one extra amendment. `two_steps`, `not_in_one_step`
+- The Fundamental Law has no forum (24(5)) and no lock, and a limit only if Art. C(2) binds
+  amendments. One amendment by 133 of 199 MPs is enough on either reading. `hungary_one_step`
+- That amendment is lawful exactly when C(2) does not bind amendments. Otherwise it is unlawful
+  and still takes effect. `hungary_lawful_iff`, `hungary_lawful_route`
+- No single addition closes the loophole, and the Court that would be the forum is elected by
+  the majority that amends. `hungary_missing`, `guardian_elected_by_the_amending_majority`
+
+Gödel's incompleteness theorems are a different matter and do not apply to this model: its
+questions are finite checks and simple arithmetic, all decidable. Two results in the same spirit
+are proved instead. Every enforcement scheme has a last line that nothing enforces
+(`enforcement_has_a_last_line`), and no text states every test of its own clauses
+(`some_test_is_stated_by_no_clause`). [docs/REEVALUATION.md](docs/REEVALUATION.md) explains
+what this does and does not mean.
+
 ## Repository layout
 
 ```
@@ -341,6 +391,9 @@ scripts/findings.py        docs/data/findings.json -> docs/FINDINGS.md
 scripts/collisions.py      model.json, collision_notes.json -> docs/COLLISIONS.md
 docs/FINDINGS.md           all findings with links to their theorems
 docs/COLLISIONS.md         the collision search and the structural issues in full
+docs/REEVALUATION.md       what the project establishes and what it does not; Gödel
+scripts/audit.py           every theorem, by how it is proved -> docs/data/audit.json
+scripts/quotes.py          checks quoted Hungarian phrases against the official text
 docs/figures/              the figures on this page
 docs/data/                 exported tables and the list of findings
 ```
@@ -375,6 +428,7 @@ docs/data/                 exported tables and the list of findings
 | `Collisions.lean` | 50 rules across the text | The rules, all 40 collisions and how far the text settles each |
 | `Overlaps.lean` | 5, 21, 29–30, 36–37, 42–43, 45 | Shared functions, closed lists that leak, cheaper routes to a protected result |
 | `Paradoxes.lean` | Avowal, C, XXII, XXIII, 3–4, 20, 22, 52–55, closing 2, 39 | Self-reference, self-defeating rules, duties without an addressee |
+| `Goedel.lean` | C(2), S, 24(5) | Gödel's loophole as three safeguards; a regress; the diagonal argument |
 | `Consistency.lean` | | A full lawful scenario checked against all the rules; axiom audit |
 
 ## Modelling choices
@@ -392,6 +446,8 @@ docs/data/                 exported tables and the list of findings
 - The model encodes what the Fundamental Law itself says. Cardinal laws and the standing orders
   add detail: how vacancies are refilled, who stands in for an officeholder, the Court's quorum.
   Several findings about gaps would change once those are added.
+- Most findings rest on encodings that no lawyer has reviewed. The grading in
+  [docs/FINDINGS.md](docs/FINDINGS.md) says which.
 - The collision search covers the 50 rules it was given. It shows collisions; it does not prove
   that there are no others. "Open" means the wording gives no answer, not that no court could.
 - A finding is a property of the text as modelled. It is not a claim about how the institutions

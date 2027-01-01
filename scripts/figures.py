@@ -1440,6 +1440,7 @@ MODULE = [
     ("Collisions", "50 rules from the text, every pair checked"),
     ("Overlaps", "shared functions, closed lists, cheaper routes"),
     ("Paradoxes", "self-reference and duties that cannot be met"),
+    ("Goedel", "Gödel's loophole as three safeguards; a regress; the diagonal"),
     ("Consistency", "one lawful scenario through all the rules"),
 ]
 
@@ -1702,10 +1703,152 @@ def fig_issues():
     save(f, "issues")
 
 
+def fig_goedel():
+    G = D["goedel"]
+    names = {(False, False, False): "No safeguard",
+             (True, False, False): "A limit that nobody may apply",
+             (False, True, False): "A forum with nothing to apply",
+             (False, False, True): "A lock on nothing",
+             (True, True, False): "A limit and a forum, both repealable",
+             (True, False, True): "A locked limit that nobody may apply",
+             (False, True, True): "A locked forum with nothing to apply",
+             (True, True, True): "A limit, a forum and a lock"}
+    order = list(names)
+    des = {(d["limit"], d["forum"], d["lock"]): d for d in G["designs"]}
+    assert set(des) == set(names)
+    assert [des[k]["steps"] for k in order] == [1, 1, 1, 1, 2, 1, 1, None]
+    hu = {(h["limit"], h["forum"], h["lock"]): h for h in G["hungary"]}
+    assert set(hu) == {(False, False, False), (True, False, False)}
+    assert all(h["steps"] == 1 for h in hu.values())
+    hu_label = {"conductOnly": "the Fundamental Law, if Art. C(2) concerns conduct only",
+                "bindsAmendments": "the Fundamental Law, if Art. C(2) binds amendments"}
+    f = Fig(1000, 0, "Gödel's loophole as a question of three safeguards",
+            "Can a sequence of amendments, each adopted by the required majority, enact what the "
+            "constitution is meant to rule out? Only a limit, a forum and a lock together prevent it.",
+            "Lean: FundamentalLaw/Goedel.lean (capture_reachable_iff, designs, hungary_one_step, "
+            "hungary_lawful_iff). Limit: a clause forbids the content. Forum: a body may refuse effect "
+            "to an amendment for its content. Lock: neither may be repealed.")
+    xs = {"limit": 400, "forum": 470, "lock": 540}
+    y = 128
+    for key, x in xs.items():
+        f.text(x, y, key.upper(), 10, INK2, 650, "middle", spacing="0.5")
+    f.text(600, y, "AMENDMENTS NEEDED", 10, INK2, 650, spacing="0.5")
+    f.text(770, y, "IS THE ROUTE LAWFUL?", 10, INK2, 650, spacing="0.5")
+    y += 12
+    dark = "#4a4a4a"
+    for k in order:
+        d = des[k]
+        h = 58 if k in hu else 40
+        if d["steps"] == 1 and not d["oneStepLawful"] and d["lawfulRoute"]:
+            h = max(h, 52)
+        f.line(28, y, 972, y, GRID)
+        if k in hu:
+            f.rect(28, y + 1, 944, h - 2, SURFACE)
+        cy = y + 24
+        f.text(40, cy, names[k], 12.5, INK, 600)
+        if k in hu:
+            f.text(40, cy + 19, "This is " + hu_label[hu[k]["reading"]], 11.5, INK2)
+        for (key, x), on in zip(xs.items(), k):
+            if on:
+                f.circle(x, cy - 4, 6, dark)
+            else:
+                f.circle(x, cy - 4, 5.5, "#ffffff", AXIS, 1.5)
+        if d["steps"] is None:
+            f.mark_ok(607, cy - 4, 6.5)
+            f.text(622, cy, "no number is enough", 12, INK, 600)
+            f.text(770, cy, "there is no route", 12, INK2)
+        else:
+            for i in range(d["steps"]):
+                f.rect(600 + i * 19, cy - 11, 14, 14, dark, rx=2.5)
+            f.text(600 + d["steps"] * 19 + 6, cy, "one" if d["steps"] == 1 else "two", 12, INK, 600)
+            if d["steps"] == 2 or d["oneStepLawful"]:
+                assert d["lawfulRoute"]
+                f.text(770, cy, "yes", 12, INK2)
+            elif d["lawfulRoute"]:
+                f.wrap(770, cy - (8 if k in hu else 7), "only in two amendments; the one is unlawful "
+                       "and still takes effect", 200, 11.5, INK2, 400, 1.3)
+            else:
+                f.text(770, cy, "no, but it takes effect", 12, INK2)
+        y += h
+    f.line(28, y, 972, y, GRID)
+    y += 30
+    notes = [
+        ("One amendment, 133 of 199 votes.",
+         "The text has no forum: Art. 24(5) confines the Constitutional Court to procedure. It has "
+         "no lock: Art. S, C(2) and 24(5) can be amended like any other provision."),
+        ("Lawful, or unlawful with nobody to say so.",
+         "If Art. C(2) does not bind amendments, the step is lawful. If it does, the step is "
+         "unlawful and still takes effect, and two lawful amendments do the same: repeal C(2), "
+         "then enact what it forbade."),
+        ("No single addition closes it.",
+         "Review of content without a lock buys one amendment: the first repeals the review. The "
+         "Court itself is elected by the majority that amends."),
+    ]
+    cw = 300
+    hs = [f.wrap_height(t, cw, 12.5, 600, 1.3) + f.wrap_height(b, cw, 12, 400, 1.4) for t, b in notes]
+    for i, (t, b) in enumerate(notes):
+        x = 28 + i * (cw + 22)
+        ty = f.wrap(x, y, t, cw, 12.5, INK, 600, 1.3)
+        f.wrap(x, ty + 3, b, cw, 12, INK, 400, 1.4)
+    f.close(y + max(hs))
+    save(f, "goedel")
+
+
+def fig_evidence():
+    from findings import BASIS
+    findings = json.load(open(os.path.join(ROOT, "docs", "data", "findings.json"), encoding="utf-8"))
+    audit = json.load(open(os.path.join(ROOT, "docs", "data", "audit.json"), encoding="utf-8"))
+    assert len(audit) == N_THEOREMS, "run scripts/audit.py --json"
+    count = {k: sum(x["basis"] == k for x in findings) for k, _, _ in BASIS}
+    assert sum(count.values()) == len(findings)
+    f = Fig(1000, 0, f"What the {len(findings)} findings rest on",
+            "A proof shows that a statement follows from the model. It does not show that the model "
+            "reads the text correctly. Each finding is graded by which of the two carries the weight.",
+            "Grades: docs/data/findings.json, assigned by hand. Theorem kinds: scripts/audit.py, "
+            "counted from the Lean sources.")
+    mx = max(count.values())
+    y = 122
+    for k, label, meaning in BASIS:
+        n = count[k]
+        h = max(f.wrap_height(meaning, 452, 12, 400, 1.38), 30) + 22
+        f.line(28, y, 972, y, GRID)
+        f.text(28, y + 26, label[0].upper() + label[1:], 12.5, INK, 600)
+        f.rect(310, y + 15, max(150 * n / mx, 3), 13, "#4a4a4a", rx=2.5)
+        f.text(310 + 150 * n / mx + 8, y + 26, str(n), 12.5, INK, 650)
+        f.wrap(520, y + 24, meaning, 452, 12, INK2, 400, 1.38)
+        y += h
+    f.line(28, y, 972, y, GRID)
+    y += 34
+    kinds = {k: sum(t["kind"] == k for t in audit) for k in ("computed", "general", "induction")}
+    f.text(28, y, f"The {N_THEOREMS} theorems, by what Lean had to do", 13.5, INK, 600)
+    y += 14
+    tiles = [
+        (kinds["computed"], "checked by computing",
+         "A statement with no variables: Lean evaluates the definitions and compares. It certifies "
+         "what a table or a fixed example says."),
+        (kinds["general"], "general statements",
+         "About every house size, every vote, every reading or every content, proved by case "
+         "analysis and arithmetic."),
+        (kinds["induction"], "proved by induction",
+         "About every sequence of steps of any length: careers, interventions, declarations, "
+         "amendments."),
+    ]
+    tw_, th_ = 304, 0
+    th_ = max(f.wrap_height(b, tw_ - 32, 12, 400, 1.4) for _, _, b in tiles) + 78
+    for i, (n, label, body) in enumerate(tiles):
+        x = 28 + i * (tw_ + 16)
+        f.rect(x, y, tw_, th_, SURFACE, rx=8, stroke=AXIS, sw=1.2)
+        f.text(x + 16, y + 40, str(n), 28, INK, 650)
+        f.text(x + 16 + tw(str(n), 28, 650) + 10, y + 40, label, 12.5, INK, 600)
+        f.wrap(x + 16, y + 64, body, tw_ - 32, 12, INK2, 400, 1.4)
+    f.close(y + th_ + 4)
+    save(f, "evidence")
+
+
 FIGS = [fig_overview, fig_pipeline, fig_thresholds, fig_blocs, fig_offices, fig_powermap,
         fig_legislation, fig_president, fig_formation, fig_amendment, fig_special_order,
         fig_hierarchy, fig_coverage, fig_deadlines, fig_referendum, fig_rights, fig_crossrefs,
-        fig_collisions, fig_issues, fig_proofmap]
+        fig_collisions, fig_issues, fig_goedel, fig_evidence, fig_proofmap]
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)

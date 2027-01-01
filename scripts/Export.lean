@@ -148,6 +148,20 @@ def overlapsJ : Json := Json.mkObj [
     Json.mkObj [("stateLasts", toJson k), ("day", toJson (Paradoxes.latestFirstSitting (some (1, k))))])),
   ("latestFirstSittingNormal", toJson (Paradoxes.latestFirstSitting none))]
 
+def goedelJ : Json :=
+  let bools := [false, true]
+  Json.mkObj [
+    ("designs", toJson ((bools.flatMap fun k => bools.flatMap fun f => bools.map fun l => (l, f, k)).map
+      fun (l, f, k) => Json.mkObj [("limit", toJson l), ("forum", toJson f), ("lock", toJson k),
+        ("steps", toJson (Goedel.stepsToCapture ⟨false, l, f, k⟩)),
+        ("oneStepLawful", toJson (Goedel.lawfulStep ⟨false, l, f, k⟩ (Goedel.capture ⟨false, l, f, k⟩))),
+        ("lawfulRoute", toJson (!(l && k)))])),
+    ("hungary", toJson ([Goedel.C2Reading.bindsAmendments, .conductOnly].map fun r =>
+      let s := Goedel.hungary r
+      Json.mkObj [("reading", nm r), ("limit", toJson s.limit), ("forum", toJson s.forum),
+        ("lock", toJson s.lock), ("steps", toJson (Goedel.stepsToCapture s)),
+        ("lawful", toJson (Goedel.lawfulStep s (Goedel.capture s)))]))]
+
 def main : IO Unit :=
   IO.println <| (Json.mkObj [
     ("seats", toJson (199 : Nat)), ("decisions", decisions), ("offices", offices),
@@ -155,4 +169,4 @@ def main : IO Unit :=
     ("rights", rights), ("powers", powers), ("referendum", referendum),
     ("legislation", legislation), ("succession", succession),
     ("specialOrder", specialOrder),
-    ("collisions", collisionsJ), ("overlaps", overlapsJ)]).pretty 100
+    ("collisions", collisionsJ), ("overlaps", overlapsJ), ("goedel", goedelJ)]).pretty 100

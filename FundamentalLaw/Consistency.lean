@@ -20,6 +20,7 @@ import FundamentalLaw.Coverage
 import FundamentalLaw.Collisions
 import FundamentalLaw.Overlaps
 import FundamentalLaw.Paradoxes
+import FundamentalLaw.Goedel
 
 /-!
 # Consistency and a worked scenario
@@ -158,3 +159,10 @@ end FL.Consistency
 #print axioms FL.Paradoxes.c2_has_no_forum
 #print axioms FL.Paradoxes.outgoing_parliament_can_stay
 #print axioms FL.Paradoxes.every_duty_can_fail_lawfully
+#print axioms FL.Goedel.capture_reachable_iff
+#print axioms FL.Goedel.lawful_capture_iff
+#print axioms FL.Goedel.closed_never_captured
+#print axioms FL.Goedel.hungary_one_step
+#print axioms FL.Goedel.hungary_lawful_iff
+#print axioms FL.Goedel.enforcement_has_a_last_line
+#print axioms FL.Goedel.some_test_is_stated_by_no_clause

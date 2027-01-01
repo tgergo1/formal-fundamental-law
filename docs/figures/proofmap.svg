@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 805" width="1000" height="805" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Where the 248 theorems are">
-<title>Where the 248 theorems are</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 829" width="1000" height="829" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Where the 267 theorems are">
+<title>Where the 267 theorems are</title>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
-<rect x="0.5" y="0.5" width="999" height="804" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
-<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">Where the 248 theorems are</text>
+<rect x="0.5" y="0.5" width="999" height="828" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">Where the 267 theorems are</text>
 <text x="28" y="66" font-size="14" fill="#666666">Theorems per Lean file. Every one is checked by the Lean kernel on each build, with no sorry and no axioms beyond Lean&#x27;s standard</text>
 <text x="28" y="85" font-size="14" fill="#666666">three.</text>
 <text x="28.0" y="136.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">TextAudit.lean</text>
@@ -130,11 +130,16 @@
 <text x="463.4" y="712.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">21</text>
 <text x="520.0" y="712.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">self-reference and duties that cannot be met</text>
 <line x1="28.0" y1="720.0" x2="972.0" y2="720.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
-<text x="28.0" y="736.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Consistency.lean</text>
-<rect x="170.0" y="726.0" width="13.6" height="11.0" fill="#4a4a4a" rx="2.5"/>
-<text x="190.6" y="736.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">1</text>
-<text x="520.0" y="736.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">one lawful scenario through all the rules</text>
+<text x="28.0" y="736.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Goedel.lean</text>
+<rect x="170.0" y="726.0" width="259.1" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="436.1" y="736.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">19</text>
+<text x="520.0" y="736.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">Gödel&#x27;s loophole as three safeguards; a regress; the diagonal</text>
 <line x1="28.0" y1="744.0" x2="972.0" y2="744.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
-<line x1="28" y1="767" x2="972" y2="767" stroke="#e7e7e7"/>
-<text x="28" y="789" font-size="11.5" fill="#666666">Counted from the sources by scripts/figures.py. Axiom audit: FundamentalLaw/Consistency.lean</text>
+<text x="28.0" y="760.0" font-size="12.2" fill="#191919" font-weight="600" text-anchor="start">Consistency.lean</text>
+<rect x="170.0" y="750.0" width="13.6" height="11.0" fill="#4a4a4a" rx="2.5"/>
+<text x="190.6" y="760.0" font-size="12" fill="#191919" font-weight="650" text-anchor="start">1</text>
+<text x="520.0" y="760.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">one lawful scenario through all the rules</text>
+<line x1="28.0" y1="768.0" x2="972.0" y2="768.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<line x1="28" y1="791" x2="972" y2="791" stroke="#e7e7e7"/>
+<text x="28" y="813" font-size="11.5" fill="#666666">Counted from the sources by scripts/figures.py. Axiom audit: FundamentalLaw/Consistency.lean</text>
 </svg>

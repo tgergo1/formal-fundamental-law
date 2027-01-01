@@ -24,4 +24,5 @@ import FundamentalLaw.Deontic
 import FundamentalLaw.Collisions
 import FundamentalLaw.Overlaps
 import FundamentalLaw.Paradoxes
+import FundamentalLaw.Goedel
 import FundamentalLaw.Consistency

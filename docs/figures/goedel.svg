@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 679" width="1000" height="679" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="Gödel&#x27;s loophole as a question of three safeguards">
+<title>Gödel&#x27;s loophole as a question of three safeguards</title>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#666666"/></marker><marker id="arr-gap" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#dc3c3d"/></marker><marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker><marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#257de0"/></marker><marker id="arr-aqua" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#00b894"/></marker><marker id="arr-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#0aac23"/></marker></defs>
+<rect x="0.5" y="0.5" width="999" height="678" rx="10" fill="#ffffff" stroke="#dcdcdc"/>
+<text x="28" y="42" font-size="21" font-weight="650" fill="#191919">Gödel&#x27;s loophole as a question of three safeguards</text>
+<text x="28" y="66" font-size="14" fill="#666666">Can a sequence of amendments, each adopted by the required majority, enact what the constitution is meant to rule out? Only a limit, a</text>
+<text x="28" y="85" font-size="14" fill="#666666">forum and a lock together prevent it.</text>
+<text x="400.0" y="128.0" font-size="10" fill="#666666" font-weight="650" text-anchor="middle" letter-spacing="0.5">LIMIT</text>
+<text x="470.0" y="128.0" font-size="10" fill="#666666" font-weight="650" text-anchor="middle" letter-spacing="0.5">FORUM</text>
+<text x="540.0" y="128.0" font-size="10" fill="#666666" font-weight="650" text-anchor="middle" letter-spacing="0.5">LOCK</text>
+<text x="600.0" y="128.0" font-size="10" fill="#666666" font-weight="650" text-anchor="start" letter-spacing="0.5">AMENDMENTS NEEDED</text>
+<text x="770.0" y="128.0" font-size="10" fill="#666666" font-weight="650" text-anchor="start" letter-spacing="0.5">IS THE ROUTE LAWFUL?</text>
+<line x1="28.0" y1="140.0" x2="972.0" y2="140.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<rect x="28.0" y="141.0" width="944.0" height="56.0" fill="#ffffff"/>
+<text x="40.0" y="164.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">No safeguard</text>
+<text x="40.0" y="183.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">This is the Fundamental Law, if Art. C(2) concerns conduct only</text>
+<circle cx="400.0" cy="160.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="470.0" cy="160.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="540.0" cy="160.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="600.0" y="153.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="625.0" y="164.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">one</text>
+<text x="770.0" y="164.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">yes</text>
+<line x1="28.0" y1="198.0" x2="972.0" y2="198.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<rect x="28.0" y="199.0" width="944.0" height="56.0" fill="#ffffff"/>
+<text x="40.0" y="222.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A limit that nobody may apply</text>
+<text x="40.0" y="241.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">This is the Fundamental Law, if Art. C(2) binds amendments</text>
+<circle cx="400.0" cy="218.0" r="6" fill="#4a4a4a"/>
+<circle cx="470.0" cy="218.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="540.0" cy="218.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="600.0" y="211.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="625.0" y="222.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">one</text>
+<text x="770.0" y="214.0" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">only in two amendments; the one is</text>
+<text x="770.0" y="228.9" font-size="11.5" fill="#666666" font-weight="400" text-anchor="start">unlawful and still takes effect</text>
+<line x1="28.0" y1="256.0" x2="972.0" y2="256.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="280.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A forum with nothing to apply</text>
+<circle cx="400.0" cy="276.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="470.0" cy="276.0" r="6" fill="#4a4a4a"/>
+<circle cx="540.0" cy="276.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="600.0" y="269.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="625.0" y="280.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">one</text>
+<text x="770.0" y="280.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">yes</text>
+<line x1="28.0" y1="296.0" x2="972.0" y2="296.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="320.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A lock on nothing</text>
+<circle cx="400.0" cy="316.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="470.0" cy="316.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="540.0" cy="316.0" r="6" fill="#4a4a4a"/>
+<rect x="600.0" y="309.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="625.0" y="320.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">one</text>
+<text x="770.0" y="320.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">yes</text>
+<line x1="28.0" y1="336.0" x2="972.0" y2="336.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="360.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A limit and a forum, both repealable</text>
+<circle cx="400.0" cy="356.0" r="6" fill="#4a4a4a"/>
+<circle cx="470.0" cy="356.0" r="6" fill="#4a4a4a"/>
+<circle cx="540.0" cy="356.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<rect x="600.0" y="349.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<rect x="619.0" y="349.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="644.0" y="360.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">two</text>
+<text x="770.0" y="360.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">yes</text>
+<line x1="28.0" y1="376.0" x2="972.0" y2="376.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="400.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A locked limit that nobody may apply</text>
+<circle cx="400.0" cy="396.0" r="6" fill="#4a4a4a"/>
+<circle cx="470.0" cy="396.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="540.0" cy="396.0" r="6" fill="#4a4a4a"/>
+<rect x="600.0" y="389.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="625.0" y="400.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">one</text>
+<text x="770.0" y="400.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">no, but it takes effect</text>
+<line x1="28.0" y1="416.0" x2="972.0" y2="416.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="440.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A locked forum with nothing to apply</text>
+<circle cx="400.0" cy="436.0" r="5.5" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5"/>
+<circle cx="470.0" cy="436.0" r="6" fill="#4a4a4a"/>
+<circle cx="540.0" cy="436.0" r="6" fill="#4a4a4a"/>
+<rect x="600.0" y="429.0" width="14.0" height="14.0" fill="#4a4a4a" rx="2.5"/>
+<text x="625.0" y="440.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">one</text>
+<text x="770.0" y="440.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">yes</text>
+<line x1="28.0" y1="456.0" x2="972.0" y2="456.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="40.0" y="480.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">A limit, a forum and a lock</text>
+<circle cx="400.0" cy="476.0" r="6" fill="#4a4a4a"/>
+<circle cx="470.0" cy="476.0" r="6" fill="#4a4a4a"/>
+<circle cx="540.0" cy="476.0" r="6" fill="#4a4a4a"/>
+<circle cx="607.0" cy="476.0" r="6.5" fill="#0aac23"/>
+<path d="M604.1,476.0 L606.4,478.5 L610.1,473.7" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="622.0" y="480.0" font-size="12" fill="#191919" font-weight="600" text-anchor="start">no number is enough</text>
+<text x="770.0" y="480.0" font-size="12" fill="#666666" font-weight="400" text-anchor="start">there is no route</text>
+<line x1="28.0" y1="496.0" x2="972.0" y2="496.0" stroke="#e7e7e7" stroke-width="1" stroke-linecap="butt"/>
+<text x="28.0" y="526.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">One amendment, 133 of 199 votes.</text>
+<text x="28.0" y="545.2" font-size="12" fill="#191919" font-weight="400" text-anchor="start">The text has no forum: Art. 24(5) confines the</text>
+<text x="28.0" y="562.0" font-size="12" fill="#191919" font-weight="400" text-anchor="start">Constitutional Court to procedure. It has no lock:</text>
+<text x="28.0" y="578.8" font-size="12" fill="#191919" font-weight="400" text-anchor="start">Art. S, C(2) and 24(5) can be amended like any</text>
+<text x="28.0" y="595.6" font-size="12" fill="#191919" font-weight="400" text-anchor="start">other provision.</text>
+<text x="350.0" y="526.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">Lawful, or unlawful with nobody to say so.</text>
+<text x="350.0" y="545.2" font-size="12" fill="#191919" font-weight="400" text-anchor="start">If Art. C(2) does not bind amendments, the step is</text>
+<text x="350.0" y="562.0" font-size="12" fill="#191919" font-weight="400" text-anchor="start">lawful. If it does, the step is unlawful and still</text>
+<text x="350.0" y="578.8" font-size="12" fill="#191919" font-weight="400" text-anchor="start">takes effect, and two lawful amendments do the</text>
+<text x="350.0" y="595.6" font-size="12" fill="#191919" font-weight="400" text-anchor="start">same: repeal C(2), then enact what it forbade.</text>
+<text x="672.0" y="526.0" font-size="12.5" fill="#191919" font-weight="600" text-anchor="start">No single addition closes it.</text>
+<text x="672.0" y="545.2" font-size="12" fill="#191919" font-weight="400" text-anchor="start">Review of content without a lock buys one</text>
+<text x="672.0" y="562.0" font-size="12" fill="#191919" font-weight="400" text-anchor="start">amendment: the first repeals the review. The</text>
+<text x="672.0" y="578.8" font-size="12" fill="#191919" font-weight="400" text-anchor="start">Court itself is elected by the majority that amends.</text>
+<line x1="28" y1="626" x2="972" y2="626" stroke="#e7e7e7"/>
+<text x="28" y="648" font-size="11.5" fill="#666666">Lean: FundamentalLaw/Goedel.lean (capture_reachable_iff, designs, hungary_one_step, hungary_lawful_iff). Limit: a clause forbids the content. Forum: a body may</text>
+<text x="28" y="663" font-size="11.5" fill="#666666">refuse effect to an amendment for its content. Lock: neither may be repealed.</text>
+</svg>

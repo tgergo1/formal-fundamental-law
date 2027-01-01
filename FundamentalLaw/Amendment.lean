@@ -154,7 +154,11 @@ theorem no_single_actor_today {Body : Type} (b : Body) (v : Vote) (hs : 2 ≤ v.
   simp [current, AmendRule.allows] at h
   omega
 
-/-- From today's constitution, every constitution whatsoever is reachable in one step. -/
+/-- From today's constitution, every constitution whatsoever is reachable in one step.
+
+This is true almost by construction: `Reachable` lets a step replace everything, because the
+text names no content an amendment may not have. The theorem records that premise; it does not
+test it. `FL.Goedel` asks the sharper question of which safeguards would block the step. -/
 theorem everything_reachable {Body : Type} (n : Nat) (hn : 0 < n) (b : Body)
     (target : Constitution Body) : Reachable n (current b) target :=
   .step ⟨n, n, n⟩ rfl (by constructor <;> simp) (by simp [current, AmendRule.allows]; omega)

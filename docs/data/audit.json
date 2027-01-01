@@ -1,0 +1,3437 @@
+[
+ {
+  "name": "only_parliament_adopts",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 40,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "court_blind_to_content",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 66,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "valid_amendment_unstoppable",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 85,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "two_thirds_can_enact_anything",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 92,
+  "general": true,
+  "tactics": [
+   "omega",
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "checked_amendment_had_supermajority",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 102,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "rcases",
+   "rfl",
+   "simp",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 7,
+  "kind": "general"
+ },
+ {
+  "name": "defects_cured_by_silence",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 115,
+  "general": true,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "no_single_actor_today",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 152,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "everything_reachable",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 162,
+  "general": true,
+  "tactics": [
+   "constructor",
+   "omega",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "path_to_single_actor",
+  "file": "FundamentalLaw/Amendment.lean",
+  "line": 169,
+  "general": true,
+  "tactics": [
+   "constructor",
+   "exact",
+   "omega",
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "under_limit_reduces",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 61,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 8,
+  "kind": "general"
+ },
+ {
+  "name": "cumulative_reading_ignores_36_5",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 75,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 9,
+  "kind": "general"
+ },
+ {
+  "name": "readings_differ",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 90,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "readings_agree_below_limit",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 95,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "must_reduce_when_over",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 102,
+  "general": true,
+  "tactics": [
+   "cases",
+   "exact",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "general"
+ },
+ {
+  "name": "debt_trap_gives_dissolution",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 118,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "refine",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 8,
+  "kind": "general"
+ },
+ {
+  "name": "no_shutdown",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 139,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "no_fiscal_carve_out_in_text",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 146,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_fiscal_council_veto_in_text",
+  "file": "FundamentalLaw/Budget.lean",
+  "line": 152,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "sole_citizens_cannot_be_suspended",
+  "file": "FundamentalLaw/Citizenship.lean",
+  "line": 56,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "no_collective_or_indefinite",
+  "file": "FundamentalLaw/Citizenship.lean",
+  "line": 63,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "effects_of_suspension",
+  "file": "FundamentalLaw/Citizenship.lean",
+  "line": 70,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "dual_citizens_are_exposed",
+  "file": "FundamentalLaw/Citizenship.lean",
+  "line": 79,
+  "general": true,
+  "tactics": [
+   "decide",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "G3_consistent_only_if_deprivation_is_permanent",
+  "file": "FundamentalLaw/Citizenship.lean",
+  "line": 109,
+  "general": true,
+  "tactics": [
+   "decide",
+   "refine",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "Rule.all_complete",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 124,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "rules_count",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 126,
+  "general": false,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "all_collisions",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 362,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "census",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 409,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "open_collisions",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 424,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "every_collision_has_a_situation",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 433,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 4,
+  "kind": "computed"
+ },
+ {
+  "name": "order_does_not_matter",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 441,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "kinds_census",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 449,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "speaker_deadline_cannot_be_kept",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 469,
+  "general": true,
+  "tactics": [
+   "intro",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "court_may_take_longer",
+  "file": "FundamentalLaw/Collisions.lean",
+  "line": 475,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "scenario_lawful",
+  "file": "FundamentalLaw/Consistency.lean",
+  "line": 78,
+  "general": true,
+  "tactics": [
+   "decide",
+   "refine"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "opposition_band",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 43,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "override",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 61,
+  "general": true,
+  "tactics": [
+   "exact",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "minority_can_block_judges",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 77,
+  "general": true,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "judge_term_spans_parliaments",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 85,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_actio_popularis",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 110,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "access_of_political_actors",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 116,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "treaty_conflict_is_discretionary",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 133,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "simultaneous_exit",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 148,
+  "general": true,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "all_seats_can_fall_vacant",
+  "file": "FundamentalLaw/Court.lean",
+  "line": 155,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "modelled_articles_exist",
+  "file": "FundamentalLaw/Coverage.lean",
+  "line": 42,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "coverage",
+  "file": "FundamentalLaw/Coverage.lean",
+  "line": 48,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "toy",
+  "file": "FundamentalLaw/Deontic.lean",
+  "line": 154,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "deadlines_without_consequence",
+  "file": "FundamentalLaw/Duties.lean",
+  "line": 99,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "self_enforcing",
+  "file": "FundamentalLaw/Duties.lean",
+  "line": 107,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "unsanctioned_by_actor",
+  "file": "FundamentalLaw/Duties.lean",
+  "line": 113,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "pocket_veto_cures",
+  "file": "FundamentalLaw/Duties.lean",
+  "line": 140,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "constituent_sitting_has_no_fallback",
+  "file": "FundamentalLaw/Duties.lean",
+  "line": 151,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "closed_is_kept",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 71,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rcases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "closed_never_captured",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 80,
+  "general": true,
+  "tactics": [
+   "exact",
+   "induction"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "induction"
+ },
+ {
+  "name": "one_step",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 92,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rcases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "not_in_one_step",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 98,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rcases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "two_steps",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 106,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rcases",
+   "refine",
+   "simp",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "general"
+ },
+ {
+  "name": "capture_reachable_iff",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 116,
+  "general": true,
+  "tactics": [
+   "cases",
+   "constructor",
+   "exact",
+   "intro",
+   "rfl",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 13,
+  "kind": "general"
+ },
+ {
+  "name": "locked_limit_is_kept",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 131,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rcases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "locked_limit_never_lawfully_captured",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 139,
+  "general": true,
+  "tactics": [
+   "exact",
+   "induction"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "induction"
+ },
+ {
+  "name": "lawful_capture_iff",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 150,
+  "general": true,
+  "tactics": [
+   "cases",
+   "constructor",
+   "intro",
+   "rcases",
+   "refine",
+   "rfl",
+   "simp",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 18,
+  "kind": "general"
+ },
+ {
+  "name": "designs",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 176,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "hungary_one_step",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 201,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "hungary_lawful_iff",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 211,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "hungary_lawful_route",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 217,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "hungary_missing",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 226,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "review_without_lock_buys_one_step",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 231,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "guardian_elected_by_the_amending_majority",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 237,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "enforcement_has_a_last_line",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 261,
+  "general": true,
+  "tactics": [
+   "cases",
+   "exact",
+   "induction"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "induction"
+ },
+ {
+  "name": "every_deadline_is_a_last_line",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 272,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "some_test_is_stated_by_no_clause",
+  "file": "FundamentalLaw/Goedel.lean",
+  "line": 288,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "covered_cases",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 64,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "eight_year_limit_gap",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 73,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_confidence_same_majority_as_election",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 81,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_confidence_199",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 89,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "dissolution_only_on_triggers",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 112,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "prime_minister_is_a_nominee",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 149,
+  "general": true,
+  "tactics": [
+   "cases",
+   "exact",
+   "induction",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 8,
+  "kind": "induction"
+ },
+ {
+  "name": "president_can_force_dissolution",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 164,
+  "general": true,
+  "tactics": [
+   "refine",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "forced_dissolution_is_lawful",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 173,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "computed"
+ },
+ {
+  "name": "parliament_names_pm_only_by_no_confidence",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 181,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "limit_can_fall_mid_term",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 192,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_tenure_beyond_eight_years",
+  "file": "FundamentalLaw/Government.lean",
+  "line": 197,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "Norm.all_complete",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 34,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "hierarchy_is_strict_order",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 54,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "intro",
+   "refine",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "top_and_bottom",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 64,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "unranked_pairs",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 77,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "minister_below_two_unranked",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 83,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "cardinal_has_no_higher_rank",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 96,
+  "general": true,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "fundamental_law_stays_on_top",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 113,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "special_order_unranks_decree_and_statute",
+  "file": "FundamentalLaw/Hierarchy.lean",
+  "line": 119,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "intervention_decreases_budget",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 72,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "lawful_length_le_budget",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 84,
+  "general": true,
+  "tactics": [
+   "induction",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "induction"
+ },
+ {
+  "name": "president_at_most_two_interventions",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 97,
+  "general": true,
+  "tactics": [],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "two_interventions_possible",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 102,
+  "general": false,
+  "tactics": [
+   "decide",
+   "refine"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "at_most_two_after_parliament_review",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 109,
+  "general": true,
+  "tactics": [],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "lawful_iff",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 133,
+  "general": true,
+  "tactics": [
+   "cases",
+   "constructor",
+   "exact",
+   "induction",
+   "intro",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 11,
+  "kind": "induction"
+ },
+ {
+  "name": "lawful_sequences",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 147,
+  "general": true,
+  "tactics": [
+   "cases",
+   "constructor",
+   "decide",
+   "exact",
+   "intro",
+   "rcases",
+   "simp",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 12,
+  "kind": "general"
+ },
+ {
+  "name": "president_and_court_delay_at_most_50_days",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 165,
+  "general": true,
+  "tactics": [
+   "decide",
+   "rcases"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "fifty_days_is_reached",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 169,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "signing_within_ten_days_without_intervention",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 173,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "referral_forecloses_veto",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 177,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "intro"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "law_minimums",
+  "file": "FundamentalLaw/Legislation.lean",
+  "line": 183,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "substitution_needs_two_court_decisions",
+  "file": "FundamentalLaw/LocalGov.lean",
+  "line": 36,
+  "general": true,
+  "tactics": [
+   "exact",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "council_dissolved_against_court_opinion",
+  "file": "FundamentalLaw/LocalGov.lean",
+  "line": 57,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "dissolution_needs_government_motion",
+  "file": "FundamentalLaw/LocalGov.lean",
+  "line": 61,
+  "general": true,
+  "tactics": [
+   "exact",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "cycles_align_every_twenty_years",
+  "file": "FundamentalLaw/LocalGov.lean",
+  "line": 67,
+  "general": true,
+  "tactics": [
+   "omega"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "local_decree_lowest",
+  "file": "FundamentalLaw/LocalGov.lean",
+  "line": 71,
+  "general": true,
+  "tactics": [],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "Office.all_complete",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 45,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "two_thirds_offices",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 119,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "blockable_offices_have_no_stand_in",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 127,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "third_blocks_two_thirds_office",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 133,
+  "general": true,
+  "tactics": [
+   "decide",
+   "exact",
+   "rcases",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "general"
+ },
+ {
+  "name": "president_gatekeeps",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 151,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "double_lock",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 157,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "acting_president_is_a_simple_majority_office",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 163,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "every_fixed_term_outlasts_parliament",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 176,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "long_terms",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 183,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "renewal_census",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 192,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "silent_on_reelection",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 201,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "age_rules",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 209,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "offices_with_stand_in",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 218,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "appointments_without_parliament",
+  "file": "FundamentalLaw/Offices.lean",
+  "line": 225,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "prosecution_is_duplicated",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 86,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "two_prosecutors_two_routes",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 95,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "shared_functions",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 103,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "four_directors_of_the_defence_forces",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 111,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "leaks_census",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 152,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "two_thirds_offices_under_ordinary_acts",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 183,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "electing_and_regulating_need_different_majorities",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 189,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "some_method_always_complies",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 207,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "yardstick_set_by_the_majority_it_binds",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 211,
+  "general": false,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "third_topples_government_on_tied_vote",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 224,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "half_survives_but_does_not_elect",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 238,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "no_difference_in_an_odd_house",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 244,
+  "general": true,
+  "tactics": [
+   "by_cases",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "general"
+ },
+ {
+  "name": "standing_orders_can_entrench",
+  "file": "FundamentalLaw/Overlaps.lean",
+  "line": 262,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_literal_reading",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 53,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "three_provisions_against_the_avowal",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 59,
+  "general": true,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "third_mandate_ends_when_won",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 86,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "twelve_years_end_a_mandate_mid_term",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 93,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "sixty_seven_votes_unseat",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 98,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "closing39_presupposes_the_condition_reading",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 107,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "second_presidential_term_ends_when_won",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 123,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "eight_years_one_event_two_grounds",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 140,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_reading_without_surplus",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 146,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "intro",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "caretaker_outlasts_the_limit",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 174,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "ban_without_guaranteed_alternative",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 205,
+  "general": true,
+  "tactics": [
+   "cases",
+   "intro",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "obeyable_iff_alternative",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 210,
+  "general": true,
+  "tactics": [
+   "cases",
+   "constructor",
+   "exact",
+   "rfl",
+   "simp",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 7,
+  "kind": "general"
+ },
+ {
+  "name": "every_duty_can_fail_lawfully",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 226,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "majority_cannot_discharge_a_two_thirds_duty",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 232,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "c2_has_no_forum",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 251,
+  "general": true,
+  "tactics": [
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "dissolved_parliament_dilemma",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 283,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "outgoing_parliament_can_stay",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 305,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "first_sitting_has_no_upper_bound",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 310,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "normally_thirty_days",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 315,
+  "general": false,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "war_decree_bound_only_by_the_fundamental_law",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 337,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "normally_every_act_binds",
+  "file": "FundamentalLaw/Paradoxes.lean",
+  "line": 341,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "always_a_parliament",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 35,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "general"
+ },
+ {
+  "name": "new_parliament_within_120_days",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 45,
+  "general": true,
+  "tactics": [
+   "omega"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "regular_interval",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 51,
+  "general": true,
+  "tactics": [
+   "omega"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "career_bound",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 67,
+  "general": true,
+  "tactics": [
+   "exact",
+   "induction",
+   "omega",
+   "rcases",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 8,
+  "kind": "induction"
+ },
+ {
+  "name": "at_most_three_mandates",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 78,
+  "general": true,
+  "tactics": [
+   "omega",
+   "rcases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "three_short_parliaments",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 85,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "twelve_year_limb_needs_a_long_term",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 91,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "career_length_unbounded",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 96,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "transitional_counting_matters",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 111,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "three_dissolutions_bar_everyone",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 118,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "boycott_trap",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 148,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "boycott_trap_199",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 157,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "mandate_safe_when_present",
+  "file": "FundamentalLaw/Parliament.lean",
+  "line": 165,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "within_reach_of_a_majority",
+  "file": "FundamentalLaw/PowerMap.lean",
+  "line": 31,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "out_of_reach_of_a_majority",
+  "file": "FundamentalLaw/PowerMap.lean",
+  "line": 40,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "dividing_line",
+  "file": "FundamentalLaw/PowerMap.lean",
+  "line": 48,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "majority_president_holds_the_checks",
+  "file": "FundamentalLaw/PowerMap.lean",
+  "line": 55,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "two_thirds_fills_everything",
+  "file": "FundamentalLaw/PowerMap.lean",
+  "line": 63,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "checks_need_no_countersignature",
+  "file": "FundamentalLaw/Powers.lean",
+  "line": 78,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "countersignature_census",
+  "file": "FundamentalLaw/Powers.lean",
+  "line": 88,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "pardon_needs_no_countersignature",
+  "file": "FundamentalLaw/Powers.lean",
+  "line": 96,
+  "general": false,
+  "tactics": [
+   "decide",
+   "refine",
+   "rfl"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "refusal_only_for_countersigned",
+  "file": "FundamentalLaw/Powers.lean",
+  "line": 104,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "first_minister_can_be_appointed",
+  "file": "FundamentalLaw/Powers.lean",
+  "line": 127,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "empty_government_would_deadlock",
+  "file": "FundamentalLaw/Powers.lean",
+  "line": 132,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "max_two_terms",
+  "file": "FundamentalLaw/President.lean",
+  "line": 39,
+  "general": true,
+  "tactics": [
+   "by_cases",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "len_mul_le",
+  "file": "FundamentalLaw/President.lean",
+  "line": 52,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "at_most_five_candidates",
+  "file": "FundamentalLaw/President.lean",
+  "line": 61,
+  "general": true,
+  "tactics": [
+   "exact",
+   "omega"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "round2_single_vote",
+  "file": "FundamentalLaw/President.lean",
+  "line": 85,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "plurality_elects_president",
+  "file": "FundamentalLaw/President.lean",
+  "line": 90,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "bare_majority_elects_president",
+  "file": "FundamentalLaw/President.lean",
+  "line": 94,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "round2_tie_fails",
+  "file": "FundamentalLaw/President.lean",
+  "line": 99,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "no_gap_under_generous_reading",
+  "file": "FundamentalLaw/President.lean",
+  "line": 130,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "gap_speaker_unavailable",
+  "file": "FundamentalLaw/President.lean",
+  "line": 138,
+  "general": true,
+  "tactics": [
+   "cases",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "gap_during_removal",
+  "file": "FundamentalLaw/President.lean",
+  "line": 144,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "impediment_cheaper_than_removal",
+  "file": "FundamentalLaw/President.lean",
+  "line": 158,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "vacancy_can_persist",
+  "file": "FundamentalLaw/President.lean",
+  "line": 168,
+  "general": true,
+  "tactics": [
+   "decide",
+   "omega",
+   "refine",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "suspension_has_no_time_limit",
+  "file": "FundamentalLaw/President.lean",
+  "line": 202,
+  "general": true,
+  "tactics": [
+   "decide",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "who_acts_during_removal",
+  "file": "FundamentalLaw/President.lean",
+  "line": 208,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "removal_thresholds",
+  "file": "FundamentalLaw/President.lean",
+  "line": 214,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "removal_needs_court_finding",
+  "file": "FundamentalLaw/President.lean",
+  "line": 221,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "transitional_term_at_most_five_years",
+  "file": "FundamentalLaw/President.lean",
+  "line": 236,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "transitional_term_can_be_cut_short",
+  "file": "FundamentalLaw/President.lean",
+  "line": 242,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "new_constitution_mentioned_once",
+  "file": "FundamentalLaw/President.lean",
+  "line": 250,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "interregnum_at_most_38_days",
+  "file": "FundamentalLaw/President.lean",
+  "line": 256,
+  "general": true,
+  "tactics": [
+   "omega"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "speaker_acts_in_the_interregnum",
+  "file": "FundamentalLaw/President.lean",
+  "line": 261,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "round2_quorum_is_open",
+  "file": "FundamentalLaw/President.lean",
+  "line": 279,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "only_electors_can_force",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 45,
+  "general": true,
+  "tactics": [
+   "cases",
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 11,
+  "kind": "general"
+ },
+ {
+  "name": "rules_of_the_game_excluded",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 82,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "binding_needs_quarter",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 109,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "quarter_is_tight",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 117,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "no_show_paradox",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 122,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "boycott_always_works",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 127,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "voting_no_helps_only_a_majority",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 131,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "two_thirds_can_override_a_referendum",
+  "file": "FundamentalLaw/Referendum.lean",
+  "line": 140,
+  "general": true,
+  "tactics": [
+   "exact",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "non_suspendable_rights",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 69,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "dignity_never_suspended",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 87,
+  "general": true,
+  "tactics": [
+   "exact",
+   "rcases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "special_order_lifts_I3",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 96,
+  "general": true,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "interpretation_decides",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 103,
+  "general": true,
+  "tactics": [
+   "exact",
+   "intro",
+   "rcases",
+   "refine",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 8,
+  "kind": "general"
+ },
+ {
+  "name": "priorities_acyclic",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 135,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "no_priority_cycle_of_two",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 138,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "priorities_transitive",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 142,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "child_protection_is_top",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 147,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "child_protection_outranks_dignity",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 154,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "top_ranked_right_is_suspendable",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 160,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "life_and_child_protection_unranked",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 166,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "non_refoulement_suspendable",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 171,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "child_protection_is_a_legitimate_aim",
+  "file": "FundamentalLaw/Rights.lean",
+  "line": 187,
+  "general": true,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "war_suspends_elections_indefinitely",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 105,
+  "general": true,
+  "tactics": [
+   "decide",
+   "refine",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 6,
+  "kind": "general"
+ },
+ {
+  "name": "term_unbounded",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 114,
+  "general": true,
+  "tactics": [
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "emergency_period_bounded",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 123,
+  "general": true,
+  "tactics": [
+   "cases",
+   "intro",
+   "omega",
+   "refine",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 10,
+  "kind": "general"
+ },
+ {
+  "name": "danger_one_authorisation",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 142,
+  "general": true,
+  "tactics": [
+   "decide",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "danger_redeclaration",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 155,
+  "general": true,
+  "tactics": [
+   "exact",
+   "induction",
+   "omega",
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 10,
+  "kind": "induction"
+ },
+ {
+  "name": "danger_keeps_elections",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 169,
+  "general": false,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "ground_required",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 172,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "president_can_declare_war",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 182,
+  "general": true,
+  "tactics": [
+   "refine",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "each_of_three_can_stop_it",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 189,
+  "general": true,
+  "tactics": [
+   "cases",
+   "simp_all"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "three_people_when_presidency_vacant",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 201,
+  "general": false,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "initiation_gives_sixty_days",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 223,
+  "general": true,
+  "tactics": [
+   "decide",
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "war_and_emergency_decrees_need_no_vote",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 233,
+  "general": false,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "fundamental_law_always_applies",
+  "file": "FundamentalLaw/SpecialOrder.lean",
+  "line": 241,
+  "general": true,
+  "tactics": [
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "general"
+ },
+ {
+  "name": "structure_of_text",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 33,
+  "general": false,
+  "tactics": [
+   "decide",
+   "refine"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "repealed_slots",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 40,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "all_refs_resolve",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 49,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "refs_count",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 51,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "refs_to_repealed",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 55,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "closing_points_beyond_declared_range",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 61,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "decisions_complete",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 66,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "threshold_phrase_counts",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 71,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "every_phrase_is_modelled",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 79,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "every_qualified_decision_is_in_text",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 85,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 2,
+  "kind": "computed"
+ },
+ {
+  "name": "default_rule_decisions",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 92,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "closing_23_names_abolished_regimes",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 103,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "cardinal_census",
+  "file": "FundamentalLaw/TextAudit.lean",
+  "line": 111,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": true,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "twoThirdsAll_imp_twoThirdsPresent",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 40,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "twoThirdsPresent_imp_simple",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 45,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "twoThirdsAll_imp_absolute",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 50,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "absolute_imp_simple",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 55,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 3,
+  "kind": "general"
+ },
+ {
+  "name": "cardinal_without_absolute_majority",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 62,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "twoThirdsPresent_needs_third",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 69,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "twoThirdsPresent_third_tight",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 75,
+  "general": true,
+  "tactics": [
+   "constructor",
+   "omega",
+   "refine",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 5,
+  "kind": "general"
+ },
+ {
+  "name": "cardinal_min_199",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 84,
+  "general": true,
+  "tactics": [
+   "decide",
+   "omega",
+   "refine"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "amendment_min_199",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 93,
+  "general": true,
+  "tactics": [
+   "decide",
+   "omega",
+   "refine",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "danger_extension_67",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 102,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "self_dissolution_51",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 107,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "blocks_twoThirdsAll_iff",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 113,
+  "general": true,
+  "tactics": [
+   "cases",
+   "constructor",
+   "intro",
+   "omega",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 10,
+  "kind": "general"
+ },
+ {
+  "name": "absent_bloc_cannot_block_cardinal",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 129,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "tier_133",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 139,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "tier_100_boycott",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 146,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide",
+   "exact",
+   "rfl"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "tier_100_full_house",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 152,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "below_133",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 157,
+  "general": true,
+  "tactics": [
+   "cases",
+   "omega",
+   "rfl",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 4,
+  "kind": "general"
+ },
+ {
+  "name": "quorum_denial",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 164,
+  "general": true,
+  "tactics": [
+   "omega",
+   "simp"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ },
+ {
+  "name": "minority_rights_199",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 172,
+  "general": false,
+  "tactics": [
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 1,
+  "kind": "computed"
+ },
+ {
+  "name": "thresholds_nontrivial",
+  "file": "FundamentalLaw/Thresholds.lean",
+  "line": 179,
+  "general": true,
+  "tactics": [
+   "cases",
+   "decide"
+  ],
+  "kernel": false,
+  "lines": 2,
+  "kind": "general"
+ }
+]
