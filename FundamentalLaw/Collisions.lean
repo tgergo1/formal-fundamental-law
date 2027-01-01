@@ -177,7 +177,7 @@ def spec : Rule → S
   | .noDissolutionInWar => {
       src := "55(1)", who := .president, acts := [.dissolve], mode := .mustNot,
       cond := [⟨.warOrEmergency, true⟩], names := [.presidentMayDissolve] }
-  /- "a negyedik év április vagy május hónapjában kell megtartani" -/
+  /- "negyedik év április vagy május hónapjában kell megtartani" -/
   | .electionAfterTerm => {
       src := "2(3)", who := .state, acts := [.holdGeneralElection], mode := .must,
       cond := [⟨.termEnding, true⟩] }

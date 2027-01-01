@@ -69,6 +69,11 @@ def main():
     w(f"- **{len(found)} pairs collide.** The text itself settles {len(by['byTheText'])}. "
       f"{len(by['bySpecialty'])} are settled only by the maxim that the narrower rule prevails, "
       f"which the text never states. **{len(by['open_'])} are left open.**")
+    w("- **Most of these are not defects.** An exception that collides with its general rule is "
+      "how legal texts are written, and the specialty maxim is applied without controversy. "
+      "\"Open\" means open on the wording. Where Art. T(3) meets a referendum or a treaty, "
+      "systematic interpretation would very likely let the Fundamental Law prevail. See the "
+      "[re-evaluation](REEVALUATION.md).")
     w("- The Fundamental Law contains no rule for resolving a collision between two of its own "
       "provisions, and the Constitutional Court may review an amendment only for procedure "
       "(Art. 24(5)). Every collision that the wording does not settle is therefore settled by "

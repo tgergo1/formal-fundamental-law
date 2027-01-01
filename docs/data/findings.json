@@ -5,7 +5,8 @@
   "text": "Every one of the 141 internal cross-references resolves.",
   "theorems": [
    "all_refs_resolve"
-  ]
+  ],
+  "basis": "text"
  },
  {
   "n": 2,
@@ -13,7 +14,8 @@
   "text": "Closing point 23 refers to three special legal orders (rendkívüli állapot, megelőző védelmi helyzet, váratlan támadás) that the body of the text no longer contains.",
   "theorems": [
    "closing_23_names_abolished_regimes"
-  ]
+  ],
+  "basis": "text"
  },
  {
   "n": 3,
@@ -21,7 +23,8 @@
   "text": "Closing point 3 says the transitional rules are in points 8–26; they now run to point 39.",
   "theorems": [
    "closing_points_beyond_declared_range"
-  ]
+  ],
+  "basis": "text"
  },
  {
   "n": 4,
@@ -30,7 +33,8 @@
   "theorems": [
    "new_constitution_mentioned_once",
    "transitional_term_at_most_five_years"
-  ]
+  ],
+  "basis": "text"
  },
  {
   "n": 5,
@@ -38,7 +42,8 @@
   "text": "Only Parliament can amend. The electorate can neither propose nor vote on an amendment.",
   "theorems": [
    "only_parliament_adopts"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 6,
@@ -47,7 +52,8 @@
   "theorems": [
    "two_thirds_can_enact_anything",
    "valid_amendment_unstoppable"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 7,
@@ -55,7 +61,8 @@
   "text": "The Constitutional Court's ruling on an amendment depends only on the procedural record.",
   "theorems": [
    "court_blind_to_content"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 8,
@@ -63,7 +70,9 @@
   "text": "The amendment rule can amend itself: two lawful steps lead to a rule under which one MP amends everything.",
   "theorems": [
    "path_to_single_actor"
-  ]
+  ],
+  "basis": "encoding",
+  "note": "True almost by construction: the model lets an amendment replace anything. Findings 83 to 85 test the premise."
  },
  {
   "n": 9,
@@ -71,7 +80,8 @@
   "text": "Procedural defects are cured if nobody petitions within 30 days.",
   "theorems": [
    "defects_cured_by_silence"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 10,
@@ -80,7 +90,8 @@
   "theorems": [
    "override",
    "two_thirds_can_override_a_referendum"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 11,
@@ -88,7 +99,8 @@
   "text": "\"Two-thirds of those present\" can be 67 of 199 MPs.",
   "theorems": [
    "cardinal_min_199"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 12,
@@ -96,7 +108,8 @@
   "text": "A bare majority of 100 can do everything except the two-thirds-of-all decisions if the others stay away: cardinal laws, standing orders, stripping an MP's mandate, finding the President incapable.",
   "theorems": [
    "tier_100_boycott"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 13,
@@ -105,7 +118,8 @@
   "theorems": [
    "blocks_twoThirdsAll_iff",
    "quorum_denial"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 14,
@@ -114,7 +128,8 @@
   "theorems": [
    "boycott_trap",
    "boycott_trap_199"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 15,
@@ -122,7 +137,8 @@
   "text": "There is always a Parliament, including after dissolution.",
   "theorems": [
    "always_a_parliament"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 16,
@@ -131,7 +147,8 @@
   "theorems": [
    "at_most_three_mandates",
    "three_short_parliaments"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 17,
@@ -139,7 +156,8 @@
   "text": "The transitional rule does not say whether earlier elections count towards the three.",
   "theorems": [
    "transitional_counting_matters"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 18,
@@ -148,7 +166,8 @@
   "theorems": [
    "war_suspends_elections_indefinitely",
    "term_unbounded"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 19,
@@ -157,7 +176,8 @@
   "theorems": [
    "president_at_most_two_interventions",
    "lawful_sequences"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 20,
@@ -165,7 +185,8 @@
   "text": "The President and the Court together can delay a law by at most 50 days.",
   "theorems": [
    "president_and_court_delay_at_most_50_days"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 21,
@@ -173,7 +194,8 @@
   "text": "If the President simply does not sign, the text's remedy is removal (two-thirds), or a simple-majority finding of \"temporary impediment\".",
   "theorems": [
    "pocket_veto_cures"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 22,
@@ -181,7 +203,8 @@
   "text": "The two-thirds first round is only a first try: a plurality wins the second round, so a bare majority elects the President.",
   "theorems": [
    "plurality_elects_president"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 23,
@@ -189,7 +212,8 @@
   "text": "Whether the second round needs a quorum is open.",
   "theorems": [
    "round2_quorum_is_open"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 24,
@@ -198,7 +222,8 @@
   "theorems": [
    "at_most_five_candidates",
    "round2_single_vote"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 25,
@@ -208,7 +233,8 @@
    "gap_speaker_unavailable",
    "gap_during_removal",
    "suspension_has_no_time_limit"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 26,
@@ -216,7 +242,8 @@
   "text": "A simple majority can move the President's powers to the Speaker by finding a \"temporary impediment\".",
   "theorems": [
    "impediment_cheaper_than_removal"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 27,
@@ -225,7 +252,8 @@
   "theorems": [
    "checks_need_no_countersignature",
    "pardon_needs_no_countersignature"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 28,
@@ -234,7 +262,8 @@
   "theorems": [
    "prime_minister_is_a_nominee",
    "president_can_force_dissolution"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 29,
@@ -243,7 +272,8 @@
   "theorems": [
    "eight_year_limit_gap",
    "limit_can_fall_mid_term"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 30,
@@ -251,7 +281,8 @@
   "text": "The President has no discretionary dissolution power.",
   "theorems": [
    "dissolution_only_on_triggers"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 31,
@@ -260,7 +291,8 @@
   "theorems": [
    "blockable_offices_have_no_stand_in",
    "third_blocks_two_thirds_office"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 32,
@@ -268,7 +300,8 @@
   "text": "For five offices Parliament can only vote on the President's nominee.",
   "theorems": [
    "president_gatekeeps"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 33,
@@ -276,7 +309,8 @@
   "text": "Every fixed term outlasts the Parliament that granted it.",
   "theorems": [
    "every_fixed_term_outlasts_parliament"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 34,
@@ -284,7 +318,8 @@
   "text": "The text is silent on re-election for five two-thirds offices, including the Prosecutor General.",
   "theorems": [
    "silent_on_reelection"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 35,
@@ -293,7 +328,8 @@
   "theorems": [
    "within_reach_of_a_majority",
    "out_of_reach_of_a_majority"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 36,
@@ -301,7 +337,8 @@
   "text": "No actio popularis: individuals reach the Court only through their own case.",
   "theorems": [
    "no_actio_popularis"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 37,
@@ -309,7 +346,8 @@
   "text": "A conflict with the Fundamental Law leads to annulment; a conflict with a treaty only may.",
   "theorems": [
    "treaty_conflict_is_discretionary"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 38,
@@ -318,7 +356,8 @@
   "theorems": [
    "simultaneous_exit",
    "minority_can_block_judges"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 39,
@@ -326,7 +365,8 @@
   "text": "A state of danger: the Government alone for 30 days, then one authorisation by 67 MPs covers any extension.",
   "theorems": [
    "danger_one_authorisation"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 40,
@@ -334,7 +374,8 @@
   "text": "Nothing stops the Government from declaring a new state of danger the day after one lapses.",
   "theorems": [
    "danger_redeclaration"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 41,
@@ -342,7 +383,8 @@
   "text": "By initiating the declaration of a state of war or emergency, the Government gets statute-overriding decrees for up to 60 days without a vote.",
   "theorems": [
    "initiation_gives_sixty_days"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 42,
@@ -351,7 +393,8 @@
   "theorems": [
    "president_can_declare_war",
    "each_of_three_can_stop_it"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 43,
@@ -359,7 +402,8 @@
   "text": "The six articles that rank legal rules form a consistent strict order.",
   "theorems": [
    "hierarchy_is_strict_order"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 44,
@@ -367,7 +411,8 @@
   "text": "Two pairs are unranked: Government decree against National Bank decree, and Prime Minister's decree against ministerial decree.",
   "theorems": [
    "unranked_pairs"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 45,
@@ -376,7 +421,8 @@
   "theorems": [
    "cumulative_reading_ignores_36_5",
    "readings_differ"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 46,
@@ -384,7 +430,8 @@
   "text": "If no feasible budget lowers the debt ratio, Parliament cannot lawfully pass one, and after 31 March the President may dissolve it.",
   "theorems": [
    "debt_trap_gives_dissolution"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 47,
@@ -392,7 +439,8 @@
   "text": "A binding result needs more than a quarter of all electors on the winning side.",
   "theorems": [
    "binding_needs_quarter"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 48,
@@ -401,7 +449,8 @@
   "theorems": [
    "no_show_paradox",
    "boycott_always_works"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 49,
@@ -409,7 +458,8 @@
   "text": "The constitution, the election laws and dissolution are excluded subjects.",
   "theorems": [
    "rules_of_the_game_excluded"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 50,
@@ -418,7 +468,8 @@
   "theorems": [
    "sole_citizens_cannot_be_suspended",
    "effects_of_suspension"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 51,
@@ -426,7 +477,8 @@
   "text": "Art. G(3) is consistent with itself only if \"deprived\" means permanent loss.",
   "theorems": [
    "G3_consistent_only_if_deprivation_is_permanent"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 52,
@@ -434,7 +486,8 @@
   "text": "The priorities the text states between rights never run in a circle.",
   "theorems": [
    "priorities_acyclic"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 53,
@@ -443,7 +496,8 @@
   "theorems": [
    "child_protection_outranks_dignity",
    "top_ranked_right_is_suspendable"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 54,
@@ -451,7 +505,8 @@
   "text": "The text alone does not decide rights cases.",
   "theorems": [
    "interpretation_decides"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 55,
@@ -460,7 +515,9 @@
   "theorems": [
    "deadlines_without_consequence",
    "self_enforcing"
-  ]
+  ],
+  "basis": "encoding",
+  "note": "Some unsanctioned duty is unavoidable in any scheme (finding 87), and the general remedies of Art. 13 and 21 still apply."
  },
  {
   "n": 56,
@@ -468,7 +525,8 @@
   "text": "Only the President can convene a new Parliament's first sitting, with no fallback.",
   "theorems": [
    "constituent_sitting_has_no_fallback"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 57,
@@ -476,7 +534,9 @@
   "text": "The rules are jointly satisfiable: one scenario covering a full parliamentary term passes all of them.",
   "theorems": [
    "scenario_lawful"
-  ]
+  ],
+  "basis": "procedure",
+  "note": "One scenario passing the modelled checks. It shows the checks can be met together, not that the text is free of conflicts."
  },
  {
   "n": 58,
@@ -486,7 +546,9 @@
    "census",
    "all_collisions",
    "rules_count"
-  ]
+  ],
+  "basis": "procedure",
+  "note": "The 50 rules are a selection. Of the 40 collisions, 36 are ordinary exceptions, marked in the text or settled by the specialty canon."
  },
  {
   "n": 59,
@@ -495,7 +557,8 @@
   "theorems": [
    "every_collision_has_a_situation",
    "order_does_not_matter"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 60,
@@ -503,7 +566,8 @@
   "text": "Of the 40 collisions, 20 are contradictions (a duty against a ban, or two duties that exclude each other), 18 set a power against a ban, and 2 set a duty against discretion.",
   "theorems": [
    "kinds_census"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 61,
@@ -511,7 +575,9 @@
   "text": "Open: a caretaker Government may make decrees only on the authorisation of an Act (22(1)), while in a state of war or emergency, and after asking for one, the Government may make decrees without Parliament's authorisation (53(1)a, 54(1)). Neither provision mentions the other.",
   "theorems": [
    "open_collisions"
-  ]
+  ],
+  "basis": "procedure",
+  "note": "Open on the wording only. Whether practice or a cardinal Act settles it was not checked."
  },
  {
   "n": 62,
@@ -519,7 +585,9 @@
   "text": "Open: Parliament must carry out a binding referendum (8(1)) and must bring domestic law into line with treaties (Q(2)), and may not pass an Act that conflicts with the Fundamental Law (T(3)). The text says what gives way only for European Union law (E(2)).",
   "theorems": [
    "open_collisions"
-  ]
+  ],
+  "basis": "procedure",
+  "note": "Open on the wording only. Systematic interpretation would very likely let the Fundamental Law prevail."
  },
  {
   "n": 63,
@@ -528,7 +596,8 @@
   "theorems": [
    "all_collisions",
    "census"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 64,
@@ -537,7 +606,8 @@
   "theorems": [
    "speaker_deadline_cannot_be_kept",
    "court_may_take_longer"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 65,
@@ -546,7 +616,8 @@
   "theorems": [
    "prosecution_is_duplicated",
    "two_prosecutors_two_routes"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 66,
@@ -555,7 +626,8 @@
   "theorems": [
    "shared_functions",
    "four_directors_of_the_defence_forces"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 67,
@@ -563,7 +635,8 @@
   "text": "Seven closed lists or \"only\" clauses meet a provision that adds to them without referring back. Three need a reading to reconcile, three are special rules, and one is a gap: the rules on who leads the Government do not list the eight-year limit.",
   "theorems": [
    "leaks_census"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 68,
@@ -572,7 +645,8 @@
   "theorems": [
    "two_thirds_offices_under_ordinary_acts",
    "electing_and_regulating_need_different_majorities"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 69,
@@ -581,7 +655,9 @@
   "theorems": [
    "some_method_always_complies",
    "yardstick_set_by_the_majority_it_binds"
-  ]
+  ],
+  "basis": "encoding",
+  "note": "Holds by construction: the model allows any method. The real limit is the ordinary meaning of the words, which the model does not capture."
  },
  {
   "n": 70,
@@ -589,7 +665,8 @@
   "text": "If the Prime Minister ties confidence to a two-thirds bill, 67 of 199 MPs defeat the bill and the Government with it, although a motion of no confidence needs 100.",
   "theorems": [
    "third_topples_government_on_tied_vote"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 71,
@@ -598,7 +675,8 @@
   "theorems": [
    "half_survives_but_does_not_elect",
    "no_difference_in_an_odd_house"
-  ]
+  ],
+  "basis": "arithmetic"
  },
  {
   "n": 72,
@@ -606,7 +684,8 @@
   "text": "The standing orders, adopted by two-thirds of the MPs present (as few as 67), can require a qualified majority for nine kinds of decision that have none in the text, ordinary Acts included.",
   "theorems": [
    "standing_orders_can_entrench"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 73,
@@ -615,7 +694,9 @@
   "theorems": [
    "no_literal_reading",
    "three_provisions_against_the_avowal"
-  ]
+  ],
+  "basis": "reading",
+  "note": "Shows only that the literal reading fails. The usual reading takes the Avowal's sentence as a political declaration."
  },
  {
   "n": 74,
@@ -625,7 +706,8 @@
    "third_mandate_ends_when_won",
    "twelve_years_end_a_mandate_mid_term",
    "sixty_seven_votes_unseat"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 75,
@@ -636,7 +718,8 @@
    "closing39_presupposes_the_condition_reading",
    "second_presidential_term_ends_when_won",
    "eight_years_one_event_two_grounds"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 76,
@@ -644,7 +727,8 @@
   "text": "The eight-year limit caps the Prime Minister's mandate, not the time in office: after resigning, a caretaker stays until a successor is elected, and the text sets no time limit for that.",
   "theorems": [
    "caretaker_outlasts_the_limit"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 77,
@@ -653,7 +737,8 @@
   "theorems": [
    "ban_without_guaranteed_alternative",
    "obeyable_iff_alternative"
-  ]
+  ],
+  "basis": "encoding"
  },
  {
   "n": 78,
@@ -662,7 +747,9 @@
   "theorems": [
    "every_duty_can_fail_lawfully",
    "majority_cannot_discharge_a_two_thirds_duty"
-  ]
+  ],
+  "basis": "reading",
+  "note": "Rests on reading Art. 4(1) as making every vote of an MP lawful for that MP."
  },
  {
   "n": 79,
@@ -670,7 +757,8 @@
   "text": "Art. C(2) forbids aiming at the exclusive possession of power. An amendment handing the amending power to one actor is reachable under Art. S, and the Court, confined to procedure by 24(5), finds no violation.",
   "theorems": [
    "c2_has_no_forum"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 80,
@@ -678,7 +766,8 @@
   "text": "Art. 55(2) lets the President convene a dissolved Parliament in wartime, although such a Parliament keeps its mandate (3(1)). Either the sentence adds nothing, or whether Parliament meets is the President's choice.",
   "theorems": [
    "dissolved_parliament_dilemma"
-  ]
+  ],
+  "basis": "reading"
  },
  {
   "n": 81,
@@ -688,7 +777,8 @@
    "outgoing_parliament_can_stay",
    "first_sitting_has_no_upper_bound",
    "normally_thirty_days"
-  ]
+  ],
+  "basis": "procedure"
  },
  {
   "n": 82,
@@ -697,6 +787,82 @@
   "theorems": [
    "war_decree_bound_only_by_the_fundamental_law",
    "normally_every_act_binds"
-  ]
+  ],
+  "basis": "encoding"
+ },
+ {
+  "n": 83,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "Whether a sequence of amendments can enact protected content (exclusive power for one actor, say) depends on three safeguards: a limit on content, a forum that may apply it, and a lock that keeps both. It can be done exactly when one of the three is missing.",
+  "theorems": [
+   "capture_reachable_iff",
+   "closed_never_captured"
+  ],
+  "basis": "procedure"
+ },
+ {
+  "n": 84,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "A limit with a forum but without a lock buys one amendment: the first repeals the safeguard, the second enacts what it forbade. Of the eight possible designs only the one with all three is closed.",
+  "theorems": [
+   "two_steps",
+   "not_in_one_step",
+   "review_without_lock_buys_one_step",
+   "designs"
+  ],
+  "basis": "procedure"
+ },
+ {
+  "n": 85,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "The Fundamental Law has no forum (24(5)) and no lock, and a limit only if Art. C(2) binds amendments. On either reading one amendment by 133 of 199 MPs is enough. It is lawful exactly when C(2) does not bind amendments. Otherwise it is unlawful and no body may say so, and two lawful amendments do the same: repeal C(2), then enact what it forbade.",
+  "theorems": [
+   "hungary_one_step",
+   "hungary_lawful_iff",
+   "hungary_lawful_route",
+   "hungary_missing"
+  ],
+  "basis": "reading",
+  "note": "This is Gödel's loophole in its usual reconstruction. The text lacks at least two of the three safeguards, so no single addition closes it."
+ },
+ {
+  "n": 86,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "Leaving aside who could stop it, the protected content is lawfully reachable exactly when the limit is missing or does not protect itself. The question is settled by a finite check, so nothing here is undecidable.",
+  "theorems": [
+   "lawful_capture_iff",
+   "locked_limit_never_lawfully_captured"
+  ],
+  "basis": "procedure"
+ },
+ {
+  "n": 87,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "The forum would be the Constitutional Court, whose members are elected by the same majority that amends: two-thirds of all MPs.",
+  "theorems": [
+   "guardian_elected_by_the_amending_majority"
+  ],
+  "basis": "arithmetic"
+ },
+ {
+  "n": 88,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "Every enforcement scheme has a last line: if each duty is backed by a further duty, the backing runs in a circle or never ends. In the text no missed deadline makes a further duty fall due, so all twenty deadlines are last lines.",
+  "theorems": [
+   "enforcement_has_a_last_line",
+   "every_deadline_is_a_last_line"
+  ],
+  "basis": "general",
+  "note": "True of any system of rules. It changes how finding 55 should be read."
+ },
+ {
+  "n": 89,
+  "section": "Gödel's loophole and the limits of rules",
+  "text": "The diagonal argument behind Gödel's proof: if each clause of a text is read as a test of its clauses, some test is stated by no clause. The test of validity cannot come entirely from inside the text.",
+  "theorems": [
+   "some_test_is_stated_by_no_clause"
+  ],
+  "basis": "general",
+  "note": "An analogy with incompleteness, not an instance. The incompleteness theorems themselves do not apply to this model."
  }
 ]
